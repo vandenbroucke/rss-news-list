@@ -1,7 +1,7 @@
 # RSS-news-list (Open Data)
 A carefully curated list of news sources that provide [RSS](https://en.wikipedia.org/wiki/RSS) news feeds.
 
-> Currently the list contains **519** feed URLs from **111** distinct news sources in **28** countries, and **you can help** to add even more!
+> Currently the list contains **539** feed URLs from **131** distinct news sources in **28** countries, and **you can help** to add even more!
 
 **Contents:** [Data URLs](#data-urls) · [Data properties](#data-properties) · [Contribute](#contribute) · [News list](#news-list)
 
@@ -65,8 +65,8 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | [🇸🇪 Sweden (SWE)](#-sweden-swe) | 4 | 7 |
 | [🇨🇭 Switzerland (CHE)](#-switzerland-che) | 3 | 11 |
 | [🇺🇦 Ukraine (UKR)](#-ukraine-ukr) | 1 | 1 |
-| [🇬🇧 United Kingdom (GBR)](#-united-kingdom-gbr) | 7 | 112 |
-| [🇺🇸 United States (USA)](#-united-states-usa) | 17 | 120 |
+| [🇬🇧 United Kingdom (GBR)](#-united-kingdom-gbr) | 8 | 113 |
+| [🇺🇸 United States (USA)](#-united-states-usa) | 36 | 139 |
 
 ### 🇦🇺 Australia (AUS)
 
@@ -1273,6 +1273,15 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 
 </details>
 
+<details>
+<summary><b>Carbon Brief</b> · Carbon Brief (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.carbonbrief.org/feed/ |
+
+</details>
+
 ### 🇺🇸 United States (USA)
 
 <details>
@@ -1528,6 +1537,177 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Wellness | https://www.huffpost.com/section/healthy-living/feed |
 | Women | https://www.huffpost.com/section/women/feed |
 | World News | https://www.huffpost.com/section/world-news/feed |
+
+</details>
+
+<details>
+<summary><b>The Atlantic</b> · The Atlantic (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All | https://www.theatlantic.com/feed/all/ |
+
+</details>
+
+<details>
+<summary><b>Baltimore Banner</b> · The Baltimore Banner (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/ |
+
+</details>
+
+<details>
+<summary><b>Axios</b> · Axios (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.axios.com/feeds/feed.rss |
+
+</details>
+
+<details>
+<summary><b>Business Insider</b> · Business Insider (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All | https://feeds.businessinsider.com/custom/all |
+
+</details>
+
+<details>
+<summary><b>Courthouse News</b> · Courthouse News Service (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.courthousenews.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>Fast Company</b> · Fast Company (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.fastcompany.com/latest/rss |
+
+</details>
+
+<details>
+<summary><b>Grist</b> · Grist (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://grist.org/feed/ |
+
+</details>
+
+<details>
+<summary><b>Heatmap</b> · Heatmap News (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://heatmap.news/feeds/feed.rss |
+
+</details>
+
+<details>
+<summary><b>KFF Health News</b> · KFF Health News (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://kffhealthnews.org/feed/ |
+
+</details>
+
+<details>
+<summary><b>Live Science</b> · Live Science (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.livescience.com/feeds.xml |
+
+</details>
+
+<details>
+<summary><b>Nieman Lab</b> · Nieman Journalism Lab (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.niemanlab.org/feed/ |
+
+</details>
+
+<details>
+<summary><b>ProPublica</b> · ProPublica (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Main | https://www.propublica.org/feeds/propublica/main |
+
+</details>
+
+<details>
+<summary><b>Reason</b> · Reason (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://reason.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>SCOTUSblog</b> · SCOTUSblog (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.scotusblog.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>Stateline</b> · Stateline (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://stateline.org/feed/ |
+
+</details>
+
+<details>
+<summary><b>MIT Technology Review</b> · MIT Technology Review (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.technologyreview.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>The Intercept</b> · The Intercept (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://theintercept.com/feed/?rss |
+
+</details>
+
+<details>
+<summary><b>Tom's Hardware</b> · Tom's Hardware (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.tomshardware.com/feeds.xml |
+
+</details>
+
+<details>
+<summary><b>VTDigger</b> · VTDigger (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://vtdigger.org/feed/ |
 
 </details>
 

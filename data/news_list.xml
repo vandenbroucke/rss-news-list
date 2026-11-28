@@ -3631,3 +3631,143 @@
     <name>Actualités crypto et blockchain</name>
     <src_country>FRA</src_country>
 </518>
+<519>
+    <URL>https://www.theatlantic.com/feed/all/</URL>
+    <src_name_short>The Atlantic</src_name_short>
+    <src_name_long>The Atlantic</src_name_long>
+    <name>All</name>
+    <src_country>USA</src_country>
+</519>
+<520>
+    <URL>https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/</URL>
+    <src_name_short>Baltimore Banner</src_name_short>
+    <src_name_long>The Baltimore Banner</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</520>
+<521>
+    <URL>https://www.axios.com/feeds/feed.rss</URL>
+    <src_name_short>Axios</src_name_short>
+    <src_name_long>Axios</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</521>
+<522>
+    <URL>https://feeds.businessinsider.com/custom/all</URL>
+    <src_name_short>Business Insider</src_name_short>
+    <src_name_long>Business Insider</src_name_long>
+    <name>All</name>
+    <src_country>USA</src_country>
+</522>
+<523>
+    <URL>https://www.carbonbrief.org/feed/</URL>
+    <src_name_short>Carbon Brief</src_name_short>
+    <src_name_long>Carbon Brief</src_name_long>
+    <name>Latest</name>
+    <src_country>GBR</src_country>
+</523>
+<524>
+    <URL>https://www.courthousenews.com/feed/</URL>
+    <src_name_short>Courthouse News</src_name_short>
+    <src_name_long>Courthouse News Service</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</524>
+<525>
+    <URL>https://www.fastcompany.com/latest/rss</URL>
+    <src_name_short>Fast Company</src_name_short>
+    <src_name_long>Fast Company</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</525>
+<526>
+    <URL>https://grist.org/feed/</URL>
+    <src_name_short>Grist</src_name_short>
+    <src_name_long>Grist</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</526>
+<527>
+    <URL>https://heatmap.news/feeds/feed.rss</URL>
+    <src_name_short>Heatmap</src_name_short>
+    <src_name_long>Heatmap News</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</527>
+<528>
+    <URL>https://kffhealthnews.org/feed/</URL>
+    <src_name_short>KFF Health News</src_name_short>
+    <src_name_long>KFF Health News</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</528>
+<529>
+    <URL>https://www.livescience.com/feeds.xml</URL>
+    <src_name_short>Live Science</src_name_short>
+    <src_name_long>Live Science</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</529>
+<530>
+    <URL>https://www.niemanlab.org/feed/</URL>
+    <src_name_short>Nieman Lab</src_name_short>
+    <src_name_long>Nieman Journalism Lab</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</530>
+<531>
+    <URL>https://www.propublica.org/feeds/propublica/main</URL>
+    <src_name_short>ProPublica</src_name_short>
+    <src_name_long>ProPublica</src_name_long>
+    <name>Main</name>
+    <src_country>USA</src_country>
+</531>
+<532>
+    <URL>https://reason.com/feed/</URL>
+    <src_name_short>Reason</src_name_short>
+    <src_name_long>Reason</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</532>
+<533>
+    <URL>https://www.scotusblog.com/feed/</URL>
+    <src_name_short>SCOTUSblog</src_name_short>
+    <src_name_long>SCOTUSblog</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</533>
+<534>
+    <URL>https://stateline.org/feed/</URL>
+    <src_name_short>Stateline</src_name_short>
+    <src_name_long>Stateline</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</534>
+<535>
+    <URL>https://www.technologyreview.com/feed/</URL>
+    <src_name_short>MIT Technology Review</src_name_short>
+    <src_name_long>MIT Technology Review</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</535>
+<536>
+    <URL>https://theintercept.com/feed/?rss</URL>
+    <src_name_short>The Intercept</src_name_short>
+    <src_name_long>The Intercept</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</536>
+<537>
+    <URL>https://www.tomshardware.com/feeds.xml</URL>
+    <src_name_short>Tom's Hardware</src_name_short>
+    <src_name_long>Tom's Hardware</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</537>
+<538>
+    <URL>https://vtdigger.org/feed/</URL>
+    <src_name_short>VTDigger</src_name_short>
+    <src_name_long>VTDigger</src_name_long>
+    <name>Latest</name>
+    <src_country>USA</src_country>
+</538>
