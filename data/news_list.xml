@@ -4,6 +4,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Top Stories</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </0>
 <1>
     <URL>http://feeds.bbci.co.uk/news/world/rss.xml</URL>
@@ -11,6 +12,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>World</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </1>
 <2>
     <URL>http://feeds.bbci.co.uk/news/uk/rss.xml</URL>
@@ -18,6 +20,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>UK</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </2>
 <3>
     <URL>http://feeds.bbci.co.uk/news/business/rss.xml</URL>
@@ -25,6 +28,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Business</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </3>
 <4>
     <URL>http://feeds.bbci.co.uk/news/politics/rss.xml</URL>
@@ -32,6 +36,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Politics</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </4>
 <5>
     <URL>http://feeds.bbci.co.uk/news/health/rss.xml</URL>
@@ -39,6 +44,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Health</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </5>
 <6>
     <URL>http://feeds.bbci.co.uk/news/education/rss.xml</URL>
@@ -46,6 +52,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Education and Family</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </6>
 <7>
     <URL>http://feeds.bbci.co.uk/news/science_and_environment/rss.xml</URL>
@@ -53,6 +60,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Science and Environment</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </7>
 <8>
     <URL>http://feeds.bbci.co.uk/news/technology/rss.xml</URL>
@@ -60,6 +68,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Technology</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </8>
 <9>
     <URL>http://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml</URL>
@@ -67,6 +76,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Entertainment and Arts</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </9>
 <10>
     <URL>http://feeds.bbci.co.uk/news/world/africa/rss.xml</URL>
@@ -74,6 +84,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Africa</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </10>
 <11>
     <URL>http://feeds.bbci.co.uk/news/world/asia/rss.xml</URL>
@@ -81,6 +92,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Asia</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </11>
 <12>
     <URL>http://feeds.bbci.co.uk/news/world/europe/rss.xml</URL>
@@ -88,6 +100,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Europe</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </12>
 <13>
     <URL>http://feeds.bbci.co.uk/news/world/latin_america/rss.xml</URL>
@@ -95,6 +108,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Latin America</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </13>
 <14>
     <URL>http://feeds.bbci.co.uk/news/world/middle_east/rss.xml</URL>
@@ -102,6 +116,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Middle East</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </14>
 <15>
     <URL>http://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml</URL>
@@ -109,6 +124,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>US &amp; Canada</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </15>
 <16>
     <URL>http://feeds.bbci.co.uk/news/england/rss.xml</URL>
@@ -116,6 +132,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>England</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </16>
 <17>
     <URL>http://feeds.bbci.co.uk/news/northern_ireland/rss.xml</URL>
@@ -123,6 +140,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Northern Ireland</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </17>
 <18>
     <URL>http://feeds.bbci.co.uk/news/scotland/rss.xml</URL>
@@ -130,6 +148,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Scotland</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </18>
 <19>
     <URL>http://feeds.bbci.co.uk/news/wales/rss.xml</URL>
@@ -137,6 +156,7 @@
     <src_name_long>British Broadcasting Corporation</src_name_long>
     <name>Wales</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </19>
 <20>
     <URL>https://www.cnbc.com/id/100003114/device/rss/rss.html</URL>
@@ -144,6 +164,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Top News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </20>
 <21>
     <URL>https://www.cnbc.com/id/100727362/device/rss/rss.html</URL>
@@ -151,6 +172,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>World News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </21>
 <22>
     <URL>https://www.cnbc.com/id/15837362/device/rss/rss.html</URL>
@@ -158,6 +180,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>US News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </22>
 <23>
     <URL>https://www.cnbc.com/id/19832390/device/rss/rss.html</URL>
@@ -165,6 +188,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Asia News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </23>
 <24>
     <URL>https://www.cnbc.com/id/19794221/device/rss/rss.html</URL>
@@ -172,6 +196,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Europe News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </24>
 <25>
     <URL>https://www.cnbc.com/id/10001147/device/rss/rss.html</URL>
@@ -179,6 +204,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Business</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </25>
 <26>
     <URL>https://www.cnbc.com/id/15839135/device/rss/rss.html</URL>
@@ -186,6 +212,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Earnings</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </26>
 <27>
     <URL>https://www.cnbc.com/id/100370673/device/rss/rss.html</URL>
@@ -193,6 +220,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Commentary</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </27>
 <28>
     <URL>https://www.cnbc.com/id/20910258/device/rss/rss.html</URL>
@@ -200,6 +228,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Economy</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </28>
 <29>
     <URL>https://www.cnbc.com/id/10000664/device/rss/rss.html</URL>
@@ -207,6 +236,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Finance</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </29>
 <30>
     <URL>https://www.cnbc.com/id/19854910/device/rss/rss.html</URL>
@@ -214,6 +244,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Technology</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </30>
 <31>
     <URL>https://www.cnbc.com/id/10000113/device/rss/rss.html</URL>
@@ -221,6 +252,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Politics</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </31>
 <32>
     <URL>https://www.cnbc.com/id/10000108/device/rss/rss.html</URL>
@@ -228,6 +260,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Health Care</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </32>
 <33>
     <URL>https://www.cnbc.com/id/10000115/device/rss/rss.html</URL>
@@ -235,6 +268,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Real Estate</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </33>
 <34>
     <URL>https://www.cnbc.com/id/10001054/device/rss/rss.html</URL>
@@ -242,6 +276,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Wealth</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </34>
 <35>
     <URL>https://www.cnbc.com/id/10000101/device/rss/rss.html</URL>
@@ -249,6 +284,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Autos</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </35>
 <36>
     <URL>https://www.cnbc.com/id/19836768/device/rss/rss.html</URL>
@@ -256,6 +292,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Energy</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </36>
 <37>
     <URL>https://www.cnbc.com/id/10000110/device/rss/rss.html</URL>
@@ -263,6 +300,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Media</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </37>
 <38>
     <URL>https://www.cnbc.com/id/10000116/device/rss/rss.html</URL>
@@ -270,6 +308,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Retail</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </38>
 <39>
     <URL>https://www.cnbc.com/id/10000739/device/rss/rss.html</URL>
@@ -277,6 +316,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Travel</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </39>
 <40>
     <URL>https://www.cnbc.com/id/44877279/device/rss/rss.html</URL>
@@ -284,6 +324,7 @@
     <src_name_long>Consumer News and Business Channel</src_name_long>
     <name>Small Business</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </40>
 <41>
     <URL>http://feeds.feedburner.com/euronews/en/home/</URL>
@@ -291,6 +332,7 @@
     <src_name_long>Euronews</src_name_long>
     <name>Small Business</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </41>
 <42>
     <URL>https://www.euronews.com/rss?format=mrss&amp;level=theme&amp;name=news</URL>
@@ -298,6 +340,7 @@
     <src_name_long>Euronews</src_name_long>
     <name>News (English)</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </42>
 <43>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/World.xml</URL>
@@ -305,6 +348,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>World</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </43>
 <44>
     <URL>https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml</URL>
@@ -312,6 +356,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Africa</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </44>
 <45>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/Americas.xml</URL>
@@ -319,6 +364,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Americas</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </45>
 <46>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml</URL>
@@ -326,6 +372,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Asia Pacific</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </46>
 <47>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/Europe.xml</URL>
@@ -333,6 +380,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Europe</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </47>
 <48>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/MiddleEast.xml</URL>
@@ -340,6 +388,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Middle East</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </48>
 <49>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/US.xml</URL>
@@ -347,6 +396,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>U.S.</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </49>
 <50>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/Education.xml</URL>
@@ -354,6 +404,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Education</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </50>
 <51>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/Politics.xml</URL>
@@ -361,6 +412,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Politics</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </51>
 <52>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/NYRegion.xml</URL>
@@ -368,6 +420,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>N.Y./Region</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </52>
 <53>
     <URL>http://feeds.nytimes.com/nyt/rss/Business</URL>
@@ -375,6 +428,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Business</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </53>
 <54>
     <URL>https://rss.nytimes.com/services/xml/rss/nyt/EnergyEnvironment.xml</URL>
@@ -382,6 +436,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Energy &amp; Environment</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </54>
 <55>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/Economy.xml</URL>
@@ -389,6 +444,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Economy</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </55>
 <56>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/Dealbook.xml</URL>
@@ -396,6 +452,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>DealBook</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </56>
 <57>
     <URL>https://www.nytimes.com/services/xml/rss/nyt/MediaandAdvertising.xml</URL>
@@ -403,6 +460,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Media &amp; Advertising</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </57>
 <58>
     <URL>http://feeds.nytimes.com/nyt/rss/Technology</URL>
@@ -410,6 +468,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Technology</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </58>
 <59>
     <URL>https://rss.nytimes.com/services/xml/rss/nyt/Baseball.xml</URL>
@@ -417,6 +476,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Baseball</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </59>
 <60>
     <URL>https://rss.nytimes.com/services/xml/rss/nyt/Golf.xml</URL>
@@ -424,6 +484,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Golf</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </60>
 <61>
     <URL>https://rss.nytimes.com/services/xml/rss/nyt/Hockey.xml</URL>
@@ -431,6 +492,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Hockey</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </61>
 <62>
     <URL>https://rss.nytimes.com/services/xml/rss/nyt/Soccer.xml</URL>
@@ -438,6 +500,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Soccer</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </62>
 <63>
     <URL>https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml</URL>
@@ -445,6 +508,7 @@
     <src_name_long>New York Times</src_name_long>
     <name>Tennis</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </63>
 <64>
     <URL>https://www.spiegel.de/international/index.rss</URL>
@@ -452,6 +516,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>All News</name>
     <src_country>DEU</src_country>
+    <date_added>2019-04-11</date_added>
 </64>
 <65>
     <URL>http://www.spiegel.de/international/germany/index.rss</URL>
@@ -459,6 +524,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Germany News</name>
     <src_country>DEU</src_country>
+    <date_added>2019-04-11</date_added>
 </65>
 <66>
     <URL>http://www.spiegel.de/international/europe/index.rss</URL>
@@ -466,6 +532,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>European News</name>
     <src_country>DEU</src_country>
+    <date_added>2019-04-11</date_added>
 </66>
 <67>
     <URL>http://www.spiegel.de/international/world/index.rss</URL>
@@ -473,6 +540,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>World News</name>
     <src_country>DEU</src_country>
+    <date_added>2019-04-11</date_added>
 </67>
 <68>
     <URL>http://www.spiegel.de/international/business/index.rss</URL>
@@ -480,6 +548,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Business News</name>
     <src_country>DEU</src_country>
+    <date_added>2019-04-11</date_added>
 </68>
 <69>
     <URL>http://www.spiegel.de/international/zeitgeist/index.rss</URL>
@@ -487,6 +556,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Zeitgeist</name>
     <src_country>DEU</src_country>
+    <date_added>2019-04-11</date_added>
 </69>
 <70>
     <URL>https://www.spiegel.de/politik/index.rss</URL>
@@ -494,6 +564,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Politik</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </70>
 <71>
     <URL>https://www.spiegel.de/ausland/index.rss</URL>
@@ -501,6 +572,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Ausland</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </71>
 <72>
     <URL>https://www.spiegel.de/wirtschaft/index.rss</URL>
@@ -508,6 +580,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Wirtschaft</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </72>
 <73>
     <URL>https://www.spiegel.de/panorama/index.rss</URL>
@@ -515,6 +588,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Panorama</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </73>
 <74>
     <URL>https://www.spiegel.de/sport/index.rss</URL>
@@ -522,6 +596,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Sport</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </74>
 <75>
     <URL>https://www.spiegel.de/kultur/index.rss</URL>
@@ -529,6 +604,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Kultur</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </75>
 <76>
     <URL>https://www.spiegel.de/netzwelt/index.rss</URL>
@@ -536,6 +612,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Netzwelt</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </76>
 <77>
     <URL>https://www.spiegel.de/wissenschaft/index.rss</URL>
@@ -543,6 +620,7 @@
     <src_name_long>Spiegel Online</src_name_long>
     <name>Wissenschaft</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </77>
 <78>
     <URL>https://news.google.com/news/rss/headlines/section/topic/WORLD?ned=us&amp;hl=en</URL>
@@ -550,6 +628,7 @@
     <src_name_long>Google News</src_name_long>
     <name>World</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </78>
 <79>
     <URL>https://www.buzzfeed.com/world.xml</URL>
@@ -557,6 +636,7 @@
     <src_name_long>BuzzFeed News</src_name_long>
     <name>World</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </79>
 <80>
     <URL>http://www.aljazeera.com/xml/rss/all.xml</URL>
@@ -564,6 +644,7 @@
     <src_name_long>Al Jazeera News</src_name_long>
     <name>All News</name>
     <src_country>QAT</src_country>
+    <date_added>2019-04-11</date_added>
 </80>
 <81>
     <URL>https://defence-blog.com/feed/</URL>
@@ -571,6 +652,7 @@
     <src_name_long>Defence Blog</src_name_long>
     <name>All News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </81>
 <82>
     <URL>https://www.theguardian.com/world/rss</URL>
@@ -578,6 +660,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>World News</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </82>
 <83>
     <URL>https://www.theguardian.com/uk-news/rss</URL>
@@ -585,6 +668,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>UK news</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </83>
 <84>
     <URL>https://www.theguardian.com/world/europe-news/rss</URL>
@@ -592,6 +676,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>Europe</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </84>
 <85>
     <URL>https://www.theguardian.com/politics/rss</URL>
@@ -599,6 +684,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>Politics</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </85>
 <86>
     <URL>https://www.theguardian.com/business/rss</URL>
@@ -606,6 +692,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>Business</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </86>
 <87>
     <URL>https://www.theguardian.com/technology/rss</URL>
@@ -613,6 +700,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>Technology</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </87>
 <88>
     <URL>https://www.theguardian.com/environment/rss</URL>
@@ -620,6 +708,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>Environment</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </88>
 <89>
     <URL>https://www.theguardian.com/science/rss</URL>
@@ -627,6 +716,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>Science</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </89>
 <90>
     <URL>https://www.theguardian.com/sport/rss</URL>
@@ -634,6 +724,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>Sport</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </90>
 <91>
     <URL>https://www.theguardian.com/culture/rss</URL>
@@ -641,6 +732,7 @@
     <src_name_long>The Guardian</src_name_long>
     <name>Culture</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </91>
 <92>
     <URL>http://timesofindia.indiatimes.com/rssfeedstopstories.cms</URL>
@@ -648,6 +740,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Top Stories</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </92>
 <93>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/1221656.cms</URL>
@@ -655,6 +748,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Most Recent Stories</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </93>
 <94>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms</URL>
@@ -662,6 +756,7 @@
     <src_name_long>India Times</src_name_long>
     <name>India</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </94>
 <95>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/296589292.cms</URL>
@@ -669,6 +764,7 @@
     <src_name_long>India Times</src_name_long>
     <name>World</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </95>
 <96>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/7098551.cms</URL>
@@ -676,6 +772,7 @@
     <src_name_long>India Times</src_name_long>
     <name>NRI</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </96>
 <97>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/1898055.cms</URL>
@@ -683,6 +780,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Business</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </97>
 <98>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/4719161.cms</URL>
@@ -690,6 +788,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Cricket</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </98>
 <99>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/4719148.cms</URL>
@@ -697,6 +796,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Sports</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </99>
 <100>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/3908999.cms</URL>
@@ -704,6 +804,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Health</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </100>
 <101>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms</URL>
@@ -711,6 +812,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Science</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </101>
 <102>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/2647163.cms</URL>
@@ -718,6 +820,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Environment</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </102>
 <103>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/5880659.cms</URL>
@@ -725,6 +828,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Tech</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </103>
 <104>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/913168846.cms</URL>
@@ -732,6 +836,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Education</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </104>
 <105>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/1945062111.cms</URL>
@@ -739,6 +844,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Sunday TOI</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </105>
 <106>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/784865811.cms</URL>
@@ -746,6 +852,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Opinion</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </106>
 <107>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/1081479906.cms</URL>
@@ -753,6 +860,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Entertainment</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </107>
 <108>
     <URL>http://timesofindia.indiatimes.com/rssfeeds/2886704.cms</URL>
@@ -760,6 +868,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Life &amp; Style</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </108>
 <109>
     <URL>http://timesofindia.indiatimes.com/rssfeedmostread.cms</URL>
@@ -767,6 +876,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Most Read</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </109>
 <110>
     <URL>http://timesofindia.indiatimes.com/rssfeedmostcommented.cms</URL>
@@ -774,6 +884,7 @@
     <src_name_long>India Times</src_name_long>
     <name>Most Commented</name>
     <src_country>IND</src_country>
+    <date_added>2019-04-11</date_added>
 </110>
 <111>
     <URL>http://www.independent.co.uk/news/world/rss</URL>
@@ -781,6 +892,7 @@
     <src_name_long>The Independent</src_name_long>
     <name>World News</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </111>
 <112>
     <URL>https://www.independent.co.uk/news/uk/rss</URL>
@@ -788,6 +900,7 @@
     <src_name_long>The Independent</src_name_long>
     <name>UK</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </112>
 <113>
     <URL>https://www.independent.co.uk/news/world/europe/rss</URL>
@@ -795,6 +908,7 @@
     <src_name_long>The Independent</src_name_long>
     <name>Europe</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </113>
 <114>
     <URL>https://www.independent.co.uk/news/business/rss</URL>
@@ -802,6 +916,7 @@
     <src_name_long>The Independent</src_name_long>
     <name>Business</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </114>
 <115>
     <URL>https://www.independent.co.uk/sport/rss</URL>
@@ -809,6 +924,7 @@
     <src_name_long>The Independent</src_name_long>
     <name>Sport</name>
     <src_country>GBR</src_country>
+    <date_added>2026-10-21</date_added>
 </115>
 <116>
     <URL>http://www.npr.org/rss/rss.php?id=1004</URL>
@@ -816,6 +932,7 @@
     <src_name_long>National Public Radio</src_name_long>
     <name>World News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </116>
 <117>
     <URL>https://www.express.co.uk/posts/rss/77/news</URL>
@@ -823,6 +940,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>News</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </117>
 <118>
     <URL>https://www.express.co.uk/posts/rss/1/uk</URL>
@@ -830,6 +948,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>UK</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </118>
 <119>
     <URL>https://www.express.co.uk/posts/rss/78/world</URL>
@@ -837,6 +956,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>World</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </119>
 <120>
     <URL>https://www.express.co.uk/posts/rss/80/weird</URL>
@@ -844,6 +964,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Weird</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </120>
 <121>
     <URL>https://www.express.co.uk/posts/rss/106/royal</URL>
@@ -851,6 +972,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Royal</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </121>
 <122>
     <URL>https://www.express.co.uk/posts/rss/139/politics</URL>
@@ -858,6 +980,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Politics</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </122>
 <123>
     <URL>https://www.express.co.uk/posts/rss/151/science</URL>
@@ -865,6 +988,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Science</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </123>
 <124>
     <URL>https://www.express.co.uk/posts/rss/153/weather</URL>
@@ -872,6 +996,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Weather</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </124>
 <125>
     <URL>https://www.express.co.uk/posts/rss/128/nature</URL>
@@ -879,6 +1004,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Nature</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </125>
 <126>
     <URL>https://www.express.co.uk/posts/rss/141/history</URL>
@@ -886,6 +1012,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>History</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </126>
 <127>
     <URL>https://www.express.co.uk/posts/rss/140/obituaries</URL>
@@ -893,6 +1020,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Obituaries</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </127>
 <128>
     <URL>https://www.express.co.uk/posts/rss/149/clarificationsandcorrections</URL>
@@ -900,6 +1028,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Clarifications and Corrections</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </128>
 <129>
     <URL>https://www.express.co.uk/posts/rss/152/showbiztv</URL>
@@ -907,6 +1036,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Showbiz &amp; TV</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </129>
 <130>
     <URL>https://www.express.co.uk/posts/rss/79/celebritynews</URL>
@@ -914,6 +1044,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Celebrity News</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </130>
 <131>
     <URL>https://www.express.co.uk/posts/rss/20/tvradio</URL>
@@ -921,6 +1052,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>TV &amp; Radio</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </131>
 <132>
     <URL>https://www.express.co.uk/posts/rss/65/sport</URL>
@@ -928,6 +1060,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Sport</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </132>
 <133>
     <URL>https://www.express.co.uk/posts/rss/67/football</URL>
@@ -935,6 +1068,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Football</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </133>
 <134>
     <URL>https://www.express.co.uk/posts/rss/72/tennis</URL>
@@ -942,6 +1076,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Tennis</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </134>
 <135>
     <URL>https://www.express.co.uk/posts/rss/73/f1</URL>
@@ -949,6 +1084,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>F1</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </135>
 <136>
     <URL>https://www.express.co.uk/posts/rss/69/rugby</URL>
@@ -956,6 +1092,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Rugby</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </136>
 <137>
     <URL>https://www.express.co.uk/posts/rss/102/boxing</URL>
@@ -963,6 +1100,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Boxing</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </137>
 <138>
     <URL>https://www.express.co.uk/posts/rss/71/golf</URL>
@@ -970,6 +1108,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Golf</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </138>
 <139>
     <URL>https://www.express.co.uk/posts/rss/172/nfl</URL>
@@ -977,6 +1116,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>NFL</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </139>
 <140>
     <URL>https://www.express.co.uk/posts/rss/167/ufc</URL>
@@ -984,6 +1124,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>UFC</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </140>
 <141>
     <URL>https://www.express.co.uk/posts/rss/68/cricket</URL>
@@ -991,6 +1132,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Cricket</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </141>
 <142>
     <URL>https://www.express.co.uk/posts/rss/4/other</URL>
@@ -998,6 +1140,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Other</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </142>
 <143>
     <URL>https://www.express.co.uk/posts/rss/170/nba</URL>
@@ -1005,6 +1148,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>NBA</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </143>
 <144>
     <URL>https://www.express.co.uk/posts/rss/74/racing</URL>
@@ -1012,6 +1156,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Racing</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </144>
 <145>
     <URL>https://www.express.co.uk/posts/rss/41/expresscomment</URL>
@@ -1019,6 +1164,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Express Comment</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </145>
 <146>
     <URL>https://www.express.co.uk/posts/rss/21/finance</URL>
@@ -1026,6 +1172,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Finance</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </146>
 <147>
     <URL>https://www.express.co.uk/posts/rss/22/citybusiness</URL>
@@ -1033,6 +1180,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>City &amp; Business</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </147>
 <148>
     <URL>https://www.express.co.uk/posts/rss/23/personalfinance</URL>
@@ -1040,6 +1188,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Personal Finance</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </148>
 <149>
     <URL>https://www.express.co.uk/posts/rss/17/thecrusader</URL>
@@ -1047,6 +1196,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>The Crusader</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </149>
 <150>
     <URL>https://www.express.co.uk/posts/rss/50/retirement</URL>
@@ -1054,6 +1204,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Retirement</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </150>
 <151>
     <URL>https://www.express.co.uk/posts/rss/132/travel</URL>
@@ -1061,6 +1212,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Travel</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </151>
 <152>
     <URL>https://www.express.co.uk/posts/rss/135/cruise</URL>
@@ -1068,6 +1220,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Cruise</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </152>
 <153>
     <URL>https://www.express.co.uk/posts/rss/133/activityholidays</URL>
@@ -1075,6 +1228,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Activity Holidays</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </153>
 <154>
     <URL>https://www.express.co.uk/posts/rss/134/beachholidays</URL>
@@ -1082,6 +1236,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Beach Holidays</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </154>
 <155>
     <URL>https://www.express.co.uk/posts/rss/136/shortcitybreaks</URL>
@@ -1089,6 +1244,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Short &amp; City breaks</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </155>
 <156>
     <URL>https://www.express.co.uk/posts/rss/25/travelnews</URL>
@@ -1096,6 +1252,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Travel News</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </156>
 <157>
     <URL>https://www.express.co.uk/posts/rss/18/entertainment</URL>
@@ -1103,6 +1260,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Entertainment</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </157>
 <158>
     <URL>https://www.express.co.uk/posts/rss/143/gaming</URL>
@@ -1110,6 +1268,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Gaming</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </158>
 <159>
     <URL>https://www.express.co.uk/posts/rss/38/theatre</URL>
@@ -1117,6 +1276,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Theatre</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </159>
 <160>
     <URL>https://www.express.co.uk/posts/rss/36/films</URL>
@@ -1124,6 +1284,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Films</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </160>
 <161>
     <URL>https://www.express.co.uk/posts/rss/39/books</URL>
@@ -1131,6 +1292,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Books</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </161>
 <162>
     <URL>https://www.express.co.uk/posts/rss/35/music</URL>
@@ -1138,6 +1300,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Music</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </162>
 <163>
     <URL>https://www.express.co.uk/posts/rss/8/lifestyle</URL>
@@ -1145,6 +1308,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Life &amp; Style</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </163>
 <164>
     <URL>https://www.express.co.uk/posts/rss/130/life</URL>
@@ -1152,6 +1316,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Life</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </164>
 <165>
     <URL>https://www.express.co.uk/posts/rss/12/style</URL>
@@ -1159,6 +1324,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Style</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </165>
 <166>
     <URL>https://www.express.co.uk/posts/rss/11/health</URL>
@@ -1166,6 +1332,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Health</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </166>
 <167>
     <URL>https://www.express.co.uk/posts/rss/24/cars</URL>
@@ -1173,6 +1340,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Cars</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </167>
 <168>
     <URL>https://www.express.co.uk/posts/rss/13/garden</URL>
@@ -1180,6 +1348,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Garden</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </168>
 <169>
     <URL>https://www.express.co.uk/posts/rss/51/property</URL>
@@ -1187,6 +1356,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Property</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </169>
 <170>
     <URL>https://www.express.co.uk/posts/rss/14/food</URL>
@@ -1194,6 +1364,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Food</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </170>
 <171>
     <URL>https://www.express.co.uk/posts/rss/59/tech</URL>
@@ -1201,6 +1372,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Tech</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </171>
 <172>
     <URL>https://www.express.co.uk/posts/rss/126/diets</URL>
@@ -1208,6 +1380,7 @@
     <src_name_long>Daily Express</src_name_long>
     <name>Diets</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </172>
 <173>
     <URL>http://www.mirror.co.uk/news/world-news/rss.xml</URL>
@@ -1215,6 +1388,7 @@
     <src_name_long>Daily Mirror</src_name_long>
     <name>World News</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </173>
 <174>
     <URL>http://www.cbc.ca/cmlink/rss-world</URL>
@@ -1222,6 +1396,7 @@
     <src_name_long>Canadian Broadcasting Corporation</src_name_long>
     <name>World News</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </174>
 <175>
     <URL>http://feeds2.feedburner.com/time/topstories</URL>
@@ -1229,6 +1404,7 @@
     <src_name_long>Time</src_name_long>
     <name>Top Stories</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </175>
 <176>
     <URL>http://feeds2.feedburner.com/time/mostemailed</URL>
@@ -1236,6 +1412,7 @@
     <src_name_long>Time</src_name_long>
     <name>Most Emailed</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </176>
 <177>
     <URL>http://feeds.feedburner.com/time/newsfeed</URL>
@@ -1243,6 +1420,7 @@
     <src_name_long>Time</src_name_long>
     <name>NewsFeed</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </177>
 <178>
     <URL>http://feeds2.feedburner.com/time/nation</URL>
@@ -1250,6 +1428,7 @@
     <src_name_long>Time</src_name_long>
     <name>U.S.</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </178>
 <179>
     <URL>http://feeds.feedburner.com/timeblogs/swampland</URL>
@@ -1257,6 +1436,7 @@
     <src_name_long>Time</src_name_long>
     <name>Swampland</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </179>
 <180>
     <URL>http://feeds2.feedburner.com/time/business</URL>
@@ -1264,6 +1444,7 @@
     <src_name_long>Time</src_name_long>
     <name>Business</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </180>
 <181>
     <URL>http://feeds.feedburner.com/timeblogs/nerd_world</URL>
@@ -1271,6 +1452,7 @@
     <src_name_long>Time</src_name_long>
     <name>Techland</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </181>
 <182>
     <URL>http://feeds.feedburner.com/time/healthland</URL>
@@ -1278,6 +1460,7 @@
     <src_name_long>Time</src_name_long>
     <name>Healthland</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </182>
 <183>
     <URL>http://feeds2.feedburner.com/time/scienceandhealth</URL>
@@ -1285,6 +1468,7 @@
     <src_name_long>Time</src_name_long>
     <name>Science</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </183>
 <184>
     <URL>http://feeds2.feedburner.com/time/entertainment</URL>
@@ -1292,6 +1476,7 @@
     <src_name_long>Time</src_name_long>
     <name>Entertainment</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </184>
 <185>
     <URL>https://www.cbsnews.com/latest/rss/main</URL>
@@ -1299,6 +1484,7 @@
     <src_name_long>CBS</src_name_long>
     <name>Top Stories</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </185>
 <186>
     <URL>https://www.cbsnews.com/latest/rss/us</URL>
@@ -1306,6 +1492,7 @@
     <src_name_long>CBS</src_name_long>
     <name>U.S.</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </186>
 <187>
     <URL>https://www.cbsnews.com/latest/rss/politics</URL>
@@ -1313,6 +1500,7 @@
     <src_name_long>CBS</src_name_long>
     <name>Politics</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </187>
 <188>
     <URL>https://www.cbsnews.com/latest/rss/world</URL>
@@ -1320,6 +1508,7 @@
     <src_name_long>CBS</src_name_long>
     <name>World</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </188>
 <189>
     <URL>https://www.cbsnews.com/latest/rss/tech</URL>
@@ -1327,6 +1516,7 @@
     <src_name_long>CBS</src_name_long>
     <name>SciTech</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </189>
 <190>
     <URL>https://www.cbsnews.com/latest/rss/health</URL>
@@ -1334,6 +1524,7 @@
     <src_name_long>CBS</src_name_long>
     <name>Health</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </190>
 <191>
     <URL>https://www.cbsnews.com/latest/rss/entertainment</URL>
@@ -1341,6 +1532,7 @@
     <src_name_long>CBS</src_name_long>
     <name>Entertainment</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </191>
 <192>
     <URL>https://www.cbsnews.com/latest/rss/moneywatch</URL>
@@ -1348,6 +1540,7 @@
     <src_name_long>CBS</src_name_long>
     <name>MoneyWatch</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </192>
 <193>
     <URL>https://www.cbsnews.com/feeds/rss/opinion.rss</URL>
@@ -1355,6 +1548,7 @@
     <src_name_long>CBS</src_name_long>
     <name>Opinion</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </193>
 <194>
     <URL>http://feeds.abcnews.com/abcnews/topstories</URL>
@@ -1362,6 +1556,7 @@
     <src_name_long>American Broadcasting Company News</src_name_long>
     <name>Breaking News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </194>
 <195>
     <URL>http://www.vox.com/rss/index.xml</URL>
@@ -1369,6 +1564,7 @@
     <src_name_long>Vox News</src_name_long>
     <name>World News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </195>
 <196>
     <URL>https://feeds.skynews.com/feeds/rss/home.xml</URL>
@@ -1376,6 +1572,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>Home</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </196>
 <197>
     <URL>https://feeds.skynews.com/feeds/rss/uk.xml</URL>
@@ -1383,6 +1580,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>UK</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </197>
 <198>
     <URL>https://feeds.skynews.com/feeds/rss/world.xml</URL>
@@ -1390,6 +1588,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>World</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </198>
 <199>
     <URL>https://feeds.skynews.com/feeds/rss/us.xml</URL>
@@ -1397,6 +1596,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>US</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </199>
 <200>
     <URL>https://feeds.skynews.com/feeds/rss/business.xml</URL>
@@ -1404,6 +1604,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>Business</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </200>
 <201>
     <URL>https://feeds.skynews.com/feeds/rss/politics.xml</URL>
@@ -1411,6 +1612,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>Politics</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </201>
 <202>
     <URL>http://feeds.skynews.com/feeds/rss/technology.xml</URL>
@@ -1418,6 +1620,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>Technology</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </202>
 <203>
     <URL>https://feeds.skynews.com/feeds/rss/entertainment.xml</URL>
@@ -1425,6 +1628,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>Entertainment</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </203>
 <204>
     <URL>https://feeds.skynews.com/feeds/rss/strange.xml</URL>
@@ -1432,6 +1636,7 @@
     <src_name_long>Sky News</src_name_long>
     <name>Strange News</name>
     <src_country>GBR</src_country>
+    <date_added>2019-04-11</date_added>
 </204>
 <205>
     <URL>https://www.smh.com.au/rss/feed.xml</URL>
@@ -1439,6 +1644,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Latest News</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </205>
 <206>
     <URL>https://www.smh.com.au/rss/politics/federal.xml</URL>
@@ -1446,6 +1652,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Federal Politics</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </206>
 <207>
     <URL>https://www.smh.com.au/rss/national/nsw.xml</URL>
@@ -1453,6 +1660,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>NSW News</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </207>
 <208>
     <URL>https://www.smh.com.au/rss/world.xml</URL>
@@ -1460,6 +1668,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>World</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </208>
 <209>
     <URL>https://www.smh.com.au/rss/national.xml</URL>
@@ -1467,6 +1676,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>National</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </209>
 <210>
     <URL>https://www.smh.com.au/rss/business.xml</URL>
@@ -1474,6 +1684,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Business</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </210>
 <211>
     <URL>https://www.smh.com.au/rss/technology.xml</URL>
@@ -1481,6 +1692,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Technology</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </211>
 <212>
     <URL>https://www.smh.com.au/rss/environment.xml</URL>
@@ -1488,6 +1700,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Environment</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </212>
 <213>
     <URL>https://www.smh.com.au/rss/lifestyle.xml</URL>
@@ -1495,6 +1708,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Lifestyle</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </213>
 <214>
     <URL>https://www.smh.com.au/rss/sport.xml</URL>
@@ -1502,6 +1716,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Sport</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </214>
 <215>
     <URL>https://www.smh.com.au/rss/sport/nrl.xml</URL>
@@ -1509,6 +1724,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Rugby League</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </215>
 <216>
     <URL>https://www.smh.com.au/rss/sport/rugby-union.xml</URL>
@@ -1516,6 +1732,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>Rugby Union</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </216>
 <217>
     <URL>https://www.smh.com.au/rss/sport/afl.xml</URL>
@@ -1523,6 +1740,7 @@
     <src_name_long>Sydney Morning Herald</src_name_long>
     <name>AFL</name>
     <src_country>AUS</src_country>
+    <date_added>2019-04-11</date_added>
 </217>
 <218>
     <URL>https://www.rawstory.com/category/world/feed/</URL>
@@ -1530,6 +1748,7 @@
     <src_name_long>Raw Story</src_name_long>
     <name>World News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </218>
 <219>
     <URL>https://globalnews.ca/canada/feed/</URL>
@@ -1537,6 +1756,7 @@
     <src_name_long>Global News</src_name_long>
     <name>Canada</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </219>
 <220>
     <URL>https://globalnews.ca/world/feed/</URL>
@@ -1544,6 +1764,7 @@
     <src_name_long>Global News</src_name_long>
     <name>World</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </220>
 <221>
     <URL>https://globalnews.ca/politics/feed/</URL>
@@ -1551,6 +1772,7 @@
     <src_name_long>Global News</src_name_long>
     <name>Politics</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </221>
 <222>
     <URL>https://globalnews.ca/money/feed/</URL>
@@ -1558,6 +1780,7 @@
     <src_name_long>Global News</src_name_long>
     <name>Money</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </222>
 <223>
     <URL>https://globalnews.ca/health/feed/</URL>
@@ -1565,6 +1788,7 @@
     <src_name_long>Global News</src_name_long>
     <name>Health</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </223>
 <224>
     <URL>https://globalnews.ca/entertainment/feed/</URL>
@@ -1572,6 +1796,7 @@
     <src_name_long>Global News</src_name_long>
     <name>Entertainment</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </224>
 <225>
     <URL>https://globalnews.ca/environment/feed/</URL>
@@ -1579,6 +1804,7 @@
     <src_name_long>Global News</src_name_long>
     <name>Environment</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </225>
 <226>
     <URL>https://globalnews.ca/tech/feed/</URL>
@@ -1586,6 +1812,7 @@
     <src_name_long>Global News</src_name_long>
     <name>Tech</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </226>
 <227>
     <URL>https://globalnews.ca/sports/feed/</URL>
@@ -1593,6 +1820,7 @@
     <src_name_long>Global News</src_name_long>
     <name>Sports</name>
     <src_country>CAN</src_country>
+    <date_added>2019-04-11</date_added>
 </227>
 <228>
     <URL>https://www.washingtontimes.com/rss/headlines/culture/</URL>
@@ -1600,6 +1828,7 @@
     <src_name_long>Washington Times</src_name_long>
     <name>Culture</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </228>
 <229>
     <URL>https://www.washingtontimes.com/rss/headlines/opinion/</URL>
@@ -1607,6 +1836,7 @@
     <src_name_long>Washington Times</src_name_long>
     <name>Opinion</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </229>
 <230>
     <URL>https://www.washingtontimes.com/rss/headlines/sports/</URL>
@@ -1614,6 +1844,7 @@
     <src_name_long>Washington Times</src_name_long>
     <name>Sports</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </230>
 <231>
     <URL>https://www.washingtontimes.com/rss/headlines/advocacy/</URL>
@@ -1621,6 +1852,7 @@
     <src_name_long>Washington Times</src_name_long>
     <name>Advocacy</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </231>
 <232>
     <URL>https://www.washingtontimes.com/rss/headlines/news/</URL>
@@ -1628,6 +1860,7 @@
     <src_name_long>Washington Times</src_name_long>
     <name>All News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </232>
 <233>
     <URL>https://www.france24.com/en/rss</URL>
@@ -1635,6 +1868,7 @@
     <src_name_long>France 24</src_name_long>
     <name>World</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </233>
 <234>
     <URL>https://www.france24.com/en/europe/rss</URL>
@@ -1642,6 +1876,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Europe</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </234>
 <235>
     <URL>https://www.france24.com/en/france/rss</URL>
@@ -1649,6 +1884,7 @@
     <src_name_long>France 24</src_name_long>
     <name>France</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </235>
 <236>
     <URL>https://www.france24.com/en/africa/rss</URL>
@@ -1656,6 +1892,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Africa</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </236>
 <237>
     <URL>https://www.france24.com/en/middle-east/rss</URL>
@@ -1663,6 +1900,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Middle East</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </237>
 <238>
     <URL>https://www.france24.com/en/americas/rss</URL>
@@ -1670,6 +1908,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Americas</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </238>
 <239>
     <URL>https://www.france24.com/en/asia-pacific/rss</URL>
@@ -1677,6 +1916,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Asia/Pacific</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </239>
 <240>
     <URL>https://www.france24.com/en/business/rss</URL>
@@ -1684,6 +1924,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Business/Tech</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </240>
 <241>
     <URL>https://www.france24.com/en/sport/rss</URL>
@@ -1691,6 +1932,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Sports</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </241>
 <242>
     <URL>https://www.france24.com/en/culture/rss</URL>
@@ -1698,6 +1940,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Culture</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </242>
 <243>
     <URL>https://www.france24.com/en/earth/rss</URL>
@@ -1705,6 +1948,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Earth</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </243>
 <244>
     <URL>https://www.france24.com/en/health/rss</URL>
@@ -1712,6 +1956,7 @@
     <src_name_long>France 24</src_name_long>
     <name>Health</name>
     <src_country>FRA</src_country>
+    <date_added>2019-04-11</date_added>
 </244>
 <245>
     <URL>https://www.seattletimes.com/seattle-news/feed/</URL>
@@ -1719,6 +1964,7 @@
     <src_name_long>The Seattle Times</src_name_long>
     <name>All Seatle News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </245>
 <246>
     <URL>https://www.seattletimes.com/nation-world/feed/</URL>
@@ -1726,6 +1972,7 @@
     <src_name_long>The Seattle Times</src_name_long>
     <name>All Nation and World</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </246>
 <247>
     <URL>https://www.seattletimes.com/business/feed/</URL>
@@ -1733,6 +1980,7 @@
     <src_name_long>The Seattle Times</src_name_long>
     <name>All Business</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </247>
 <248>
     <URL>https://www.seattletimes.com/sports/feed/</URL>
@@ -1740,6 +1988,7 @@
     <src_name_long>The Seattle Times</src_name_long>
     <name>All Sports</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </248>
 <249>
     <URL>https://www.seattletimes.com/entertainment/feed/</URL>
@@ -1747,6 +1996,7 @@
     <src_name_long>The Seattle Times</src_name_long>
     <name>All Entertainment</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </249>
 <250>
     <URL>https://www.seattletimes.com/life/feed/</URL>
@@ -1754,6 +2004,7 @@
     <src_name_long>The Seattle Times</src_name_long>
     <name>All Life</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </250>
 <251>
     <URL>https://www.seattletimes.com/opinion/feed/</URL>
@@ -1761,6 +2012,7 @@
     <src_name_long>The Seattle Times</src_name_long>
     <name>All Opinion</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </251>
 <252>
     <URL>https://www.channelnewsasia.com/rssfeeds/8395986</URL>
@@ -1768,6 +2020,7 @@
     <src_name_long>Channel News Asia</src_name_long>
     <name>Latest News</name>
     <src_country>SGP</src_country>
+    <date_added>2019-04-11</date_added>
 </252>
 <253>
     <URL>https://www.channelnewsasia.com/rssfeeds/8395744</URL>
@@ -1775,6 +2028,7 @@
     <src_name_long>Channel News Asia</src_name_long>
     <name>Asia</name>
     <src_country>SGP</src_country>
+    <date_added>2019-04-11</date_added>
 </253>
 <254>
     <URL>https://www.channelnewsasia.com/rssfeeds/8395954</URL>
@@ -1782,6 +2036,7 @@
     <src_name_long>Channel News Asia</src_name_long>
     <name>Business</name>
     <src_country>SGP</src_country>
+    <date_added>2019-04-11</date_added>
 </254>
 <255>
     <URL>https://www.channelnewsasia.com/rssfeeds/8396082</URL>
@@ -1789,6 +2044,7 @@
     <src_name_long>Channel News Asia</src_name_long>
     <name>Singapore</name>
     <src_country>SGP</src_country>
+    <date_added>2019-04-11</date_added>
 </255>
 <256>
     <URL>https://www.channelnewsasia.com/rssfeeds/8395838</URL>
@@ -1796,6 +2052,7 @@
     <src_name_long>Channel News Asia</src_name_long>
     <name>Sport</name>
     <src_country>SGP</src_country>
+    <date_added>2019-04-11</date_added>
 </256>
 <257>
     <URL>https://www.channelnewsasia.com/rssfeeds/8395884</URL>
@@ -1803,6 +2060,7 @@
     <src_name_long>Channel News Asia</src_name_long>
     <name>World</name>
     <src_country>SGP</src_country>
+    <date_added>2019-04-11</date_added>
 </257>
 <258>
     <URL>https://www1.cbn.com/rss-cbn-articles-cbnnews.xml</URL>
@@ -1810,6 +2068,7 @@
     <src_name_long>CBN News</src_name_long>
     <name>RSS</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </258>
 <259>
     <URL>https://www1.cbn.com/rss-cbn-news-insideisrael.xml</URL>
@@ -1817,6 +2076,7 @@
     <src_name_long>CBN News</src_name_long>
     <name>RSS - Inside Israel</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </259>
 <260>
     <URL>https://www1.cbn.com/rss-cbn-news-politics.xml</URL>
@@ -1824,6 +2084,7 @@
     <src_name_long>CBN News</src_name_long>
     <name>RSS - Politics</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </260>
 <261>
     <URL>https://www1.cbn.com/rss-cbn-news-christianworldnews.xml</URL>
@@ -1831,6 +2092,7 @@
     <src_name_long>CBN News</src_name_long>
     <name>RSS - Christian World News</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </261>
 <262>
     <URL>https://www1.cbn.com/rss-cbn-news-health.xml</URL>
@@ -1838,6 +2100,7 @@
     <src_name_long>CBN News</src_name_long>
     <name>RSS - Health and Science</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </262>
 <263>
     <URL>https://www1.cbn.com/rss-cbn-news-finance.xml</URL>
@@ -1845,6 +2108,7 @@
     <src_name_long>CBN News</src_name_long>
     <name>RSS - Finance</name>
     <src_country>USA</src_country>
+    <date_added>2019-04-11</date_added>
 </263>
 <264>
     <URL>https://feeds.breakingnews.ie/bntopstories</URL>
@@ -1852,6 +2116,7 @@
     <src_name_long>Breaking News</src_name_long>
     <name>TopStories</name>
     <src_country>IRL</src_country>
+    <date_added>2019-04-11</date_added>
 </264>
 <265>
     <URL>http://feeds.breakingnews.ie/bnireland</URL>
@@ -1859,6 +2124,7 @@
     <src_name_long>Breaking News</src_name_long>
     <name>Ireland</name>
     <src_country>IRL</src_country>
+    <date_added>2019-04-11</date_added>
 </265>
 <266>
     <URL>http://feeds.breakingnews.ie/bnworld</URL>
@@ -1866,6 +2132,7 @@
     <src_name_long>Breaking News</src_name_long>
     <name>World</name>
     <src_country>IRL</src_country>
+    <date_added>2019-04-11</date_added>
 </266>
 <267>
     <URL>https://feeds.breakingnews.ie/bnbusiness</URL>
@@ -1873,6 +2140,7 @@
     <src_name_long>Breaking News</src_name_long>
     <name>Business</name>
     <src_country>IRL</src_country>
+    <date_added>2019-04-11</date_added>
 </267>
 <268>
     <URL>http://feeds.breakingnews.ie/bndiscover</URL>
@@ -1880,6 +2148,7 @@
     <src_name_long>Breaking News</src_name_long>
     <name>#Discover</name>
     <src_country>IRL</src_country>
+    <date_added>2019-04-11</date_added>
 </268>
 <269>
     <URL>https://www.vrt.be/vrtnieuws/en.rss.articles.xml</URL>
@@ -1887,6 +2156,7 @@
     <src_name_long>VRT NWS</src_name_long>
     <name>All News</name>
     <src_country>BEL</src_country>
+    <date_added>2019-04-11</date_added>
 </269>
 <270>
     <URL>https://www.vrt.be/vrtnws/nl.rss.articles.xml</URL>
@@ -1894,6 +2164,7 @@
     <src_name_long>VRT NWS</src_name_long>
     <name>Nieuws (Nederlands)</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </270>
 <271>
     <URL>https://www.economist.com/the-world-this-week/rss.xml</URL>
@@ -1901,6 +2172,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>World News</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </271>
 <272>
     <URL>https://www.economist.com/europe/rss.xml</URL>
@@ -1908,6 +2180,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>Europe</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </272>
 <273>
     <URL>https://www.economist.com/britain/rss.xml</URL>
@@ -1915,6 +2188,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>Britain</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </273>
 <274>
     <URL>https://www.economist.com/united-states/rss.xml</URL>
@@ -1922,6 +2196,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>United States</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </274>
 <275>
     <URL>https://www.economist.com/the-americas/rss.xml</URL>
@@ -1929,6 +2204,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>The Americas</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </275>
 <276>
     <URL>https://www.economist.com/middle-east-and-africa/rss.xml</URL>
@@ -1936,6 +2212,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>Middle East and Africa</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </276>
 <277>
     <URL>https://www.economist.com/asia/rss.xml</URL>
@@ -1943,6 +2220,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>Asia</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </277>
 <278>
     <URL>https://www.economist.com/china/rss.xml</URL>
@@ -1950,6 +2228,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>China</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </278>
 <279>
     <URL>https://www.economist.com/international/rss.xml</URL>
@@ -1957,6 +2236,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>International</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </279>
 <280>
     <URL>https://www.economist.com/business/rss.xml</URL>
@@ -1964,6 +2244,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>Business</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </280>
 <281>
     <URL>https://www.economist.com/science-and-technology/rss.xml</URL>
@@ -1971,6 +2252,7 @@
     <src_name_long>The Economist</src_name_long>
     <name>Science and technology</name>
     <src_country>GBR</src_country>
+    <date_added>2019-07-29</date_added>
 </281>
 <282>
     <URL>http://feeds.foxnews.com/foxnews/latest</URL>
@@ -1978,6 +2260,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Latest Headlines</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </282>
 <283>
     <URL>http://feeds.foxnews.com/foxnews/most-popular</URL>
@@ -1985,6 +2268,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Most Popular</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </283>
 <284>
     <URL>http://feeds.foxnews.com/foxnews/entertainment</URL>
@@ -1992,6 +2276,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Entertainment</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </284>
 <285>
     <URL>http://feeds.foxnews.com/foxnews/health</URL>
@@ -1999,6 +2284,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Health</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </285>
 <286>
     <URL>http://feeds.foxnews.com/foxnews/section/lifestyle</URL>
@@ -2006,6 +2292,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Lifestyle</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </286>
 <287>
     <URL>http://feeds.foxnews.com/foxnews/opinion</URL>
@@ -2013,6 +2300,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Opinion</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </287>
 <288>
     <URL>http://feeds.foxnews.com/foxnews/politics</URL>
@@ -2020,6 +2308,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Politics</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </288>
 <289>
     <URL>http://feeds.foxnews.com/foxnews/science</URL>
@@ -2027,6 +2316,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Science</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </289>
 <290>
     <URL>http://feeds.foxnews.com/foxnews/tech</URL>
@@ -2034,6 +2324,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Tech</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </290>
 <291>
     <URL>http://feeds.foxnews.com/foxnews/internal/travel/mixed</URL>
@@ -2041,6 +2332,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>Travel</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </291>
 <292>
     <URL>http://feeds.foxnews.com/foxnews/national</URL>
@@ -2048,6 +2340,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>U.S.</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </292>
 <293>
     <URL>http://feeds.foxnews.com/foxnews/world</URL>
@@ -2055,6 +2348,7 @@
     <src_name_long>Fox News</src_name_long>
     <name>World</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </293>
 <294>
     <URL>http://feeds.nbcnews.com/nbcnews/public/news</URL>
@@ -2062,6 +2356,7 @@
     <src_name_long>NBC News</src_name_long>
     <name>All</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </294>
 <295>
     <URL>https://www.huffpost.com/section/celebrity/feed</URL>
@@ -2069,6 +2364,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Celebrity</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </295>
 <296>
     <URL>https://www.huffpost.com/section/entertainment/feed</URL>
@@ -2076,6 +2372,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Entertainment</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </296>
 <297>
     <URL>https://www.huffpost.com/section/green/feed</URL>
@@ -2083,6 +2380,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Environment</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </297>
 <298>
     <URL>https://www.huffpost.com/section/health/feed</URL>
@@ -2090,6 +2388,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Health</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </298>
 <299>
     <URL>https://www.huffpost.com/section/huffpost-personal/feed</URL>
@@ -2097,6 +2396,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>HuffPost Personal</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </299>
 <300>
     <URL>https://www.huffpost.com/section/media/feed</URL>
@@ -2104,6 +2404,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Media</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </300>
 <301>
     <URL>https://www.huffpost.com/section/money/feed</URL>
@@ -2111,6 +2412,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Money</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </301>
 <302>
     <URL>https://www.huffpost.com/section/politics/feed</URL>
@@ -2118,6 +2420,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Politics</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </302>
 <303>
     <URL>https://www.huffpost.com/section/relationships/feed</URL>
@@ -2125,6 +2428,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Relationships</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </303>
 <304>
     <URL>https://www.huffpost.com/section/religion/feed</URL>
@@ -2132,6 +2436,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Religion</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </304>
 <305>
     <URL>https://www.huffpost.com/section/science/feed</URL>
@@ -2139,6 +2444,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Science</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </305>
 <306>
     <URL>https://www.huffpost.com/section/sports/feed</URL>
@@ -2146,6 +2452,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Sports</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </306>
 <307>
     <URL>https://www.huffpost.com/section/style/feed</URL>
@@ -2153,6 +2460,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Style &amp; Beauty</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </307>
 <308>
     <URL>https://www.huffpost.com/section/tv/feed</URL>
@@ -2160,6 +2468,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>TV &amp; Film</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </308>
 <309>
     <URL>https://www.huffpost.com/section/technology/feed</URL>
@@ -2167,6 +2476,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Tech</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </309>
 <310>
     <URL>https://www.huffpost.com/section/travel/feed</URL>
@@ -2174,6 +2484,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Travel</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </310>
 <311>
     <URL>https://www.huffpost.com/section/us-news/feed</URL>
@@ -2181,6 +2492,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>U.S. News</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </311>
 <312>
     <URL>https://www.huffpost.com/section/weird-news/feed</URL>
@@ -2188,6 +2500,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Weird News</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </312>
 <313>
     <URL>https://www.huffpost.com/section/healthy-living/feed</URL>
@@ -2195,6 +2508,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Wellness</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </313>
 <314>
     <URL>https://www.huffpost.com/section/women/feed</URL>
@@ -2202,6 +2516,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>Women</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </314>
 <315>
     <URL>https://www.huffpost.com/section/world-news/feed</URL>
@@ -2209,6 +2524,7 @@
     <src_name_long>Huffington Post</src_name_long>
     <name>World News</name>
     <src_country>USA</src_country>
+    <date_added>2019-07-29</date_added>
 </315>
 <316>
     <URL>https://joho-todai.com/pinterest-rss/</URL>
@@ -2216,6 +2532,7 @@
     <src_name_long>情報の灯台 (Joho no Todai)</src_name_long>
     <name>All posts (Japanese; short excerpts)</name>
     <src_country>JPN</src_country>
+    <date_added>2026-10-12</date_added>
 </316>
 <317>
     <URL>https://www.lemonde.fr/rss/une.xml</URL>
@@ -2223,6 +2540,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>À la une</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </317>
 <318>
     <URL>https://www.lemonde.fr/international/rss_full.xml</URL>
@@ -2230,6 +2548,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>International</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </318>
 <319>
     <URL>https://www.lemonde.fr/europe/rss_full.xml</URL>
@@ -2237,6 +2556,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Europe</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </319>
 <320>
     <URL>https://www.lemonde.fr/politique/rss_full.xml</URL>
@@ -2244,6 +2564,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Politique</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </320>
 <321>
     <URL>https://www.lemonde.fr/economie/rss_full.xml</URL>
@@ -2251,6 +2572,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Économie</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </321>
 <322>
     <URL>https://www.lemonde.fr/societe/rss_full.xml</URL>
@@ -2258,6 +2580,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Société</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </322>
 <323>
     <URL>https://www.lemonde.fr/culture/rss_full.xml</URL>
@@ -2265,6 +2588,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Culture</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </323>
 <324>
     <URL>https://www.lemonde.fr/sport/rss_full.xml</URL>
@@ -2272,6 +2596,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Sport</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </324>
 <325>
     <URL>https://www.lemonde.fr/sciences/rss_full.xml</URL>
@@ -2279,6 +2604,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Sciences</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </325>
 <326>
     <URL>https://www.lemonde.fr/pixels/rss_full.xml</URL>
@@ -2286,6 +2612,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Pixels</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </326>
 <327>
     <URL>https://www.lemonde.fr/planete/rss_full.xml</URL>
@@ -2293,6 +2620,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>Planète</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </327>
 <328>
     <URL>https://www.lemonde.fr/en/rss/une.xml</URL>
@@ -2300,6 +2628,7 @@
     <src_name_long>Le Monde</src_name_long>
     <name>English</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </328>
 <329>
     <URL>https://www.lefigaro.fr/rss/figaro_actualites.xml</URL>
@@ -2307,6 +2636,7 @@
     <src_name_long>Le Figaro</src_name_long>
     <name>Actualités</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </329>
 <330>
     <URL>https://www.lefigaro.fr/rss/figaro_politique.xml</URL>
@@ -2314,6 +2644,7 @@
     <src_name_long>Le Figaro</src_name_long>
     <name>Politique</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </330>
 <331>
     <URL>https://www.lefigaro.fr/rss/figaro_international.xml</URL>
@@ -2321,6 +2652,7 @@
     <src_name_long>Le Figaro</src_name_long>
     <name>International</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </331>
 <332>
     <URL>https://www.lefigaro.fr/rss/figaro_economie.xml</URL>
@@ -2328,6 +2660,7 @@
     <src_name_long>Le Figaro</src_name_long>
     <name>Économie</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </332>
 <333>
     <URL>https://www.lefigaro.fr/rss/figaro_sport.xml</URL>
@@ -2335,6 +2668,7 @@
     <src_name_long>Le Figaro</src_name_long>
     <name>Sport</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </333>
 <334>
     <URL>https://www.lefigaro.fr/rss/figaro_culture.xml</URL>
@@ -2342,6 +2676,7 @@
     <src_name_long>Le Figaro</src_name_long>
     <name>Culture</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </334>
 <335>
     <URL>https://www.lefigaro.fr/rss/figaro_sciences.xml</URL>
@@ -2349,6 +2684,7 @@
     <src_name_long>Le Figaro</src_name_long>
     <name>Sciences</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </335>
 <336>
     <URL>https://www.francetvinfo.fr/titres.rss</URL>
@@ -2356,6 +2692,7 @@
     <src_name_long>franceinfo (France Télévisions)</src_name_long>
     <name>Les titres</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </336>
 <337>
     <URL>https://www.francetvinfo.fr/monde.rss</URL>
@@ -2363,6 +2700,7 @@
     <src_name_long>franceinfo (France Télévisions)</src_name_long>
     <name>Monde</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </337>
 <338>
     <URL>https://www.francetvinfo.fr/politique.rss</URL>
@@ -2370,6 +2708,7 @@
     <src_name_long>franceinfo (France Télévisions)</src_name_long>
     <name>Politique</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </338>
 <339>
     <URL>https://www.francetvinfo.fr/economie.rss</URL>
@@ -2377,6 +2716,7 @@
     <src_name_long>franceinfo (France Télévisions)</src_name_long>
     <name>Économie</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </339>
 <340>
     <URL>https://www.francetvinfo.fr/sports.rss</URL>
@@ -2384,6 +2724,7 @@
     <src_name_long>franceinfo (France Télévisions)</src_name_long>
     <name>Sports</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </340>
 <341>
     <URL>https://www.francetvinfo.fr/culture.rss</URL>
@@ -2391,6 +2732,7 @@
     <src_name_long>franceinfo (France Télévisions)</src_name_long>
     <name>Culture</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </341>
 <342>
     <URL>https://www.francetvinfo.fr/sante.rss</URL>
@@ -2398,6 +2740,7 @@
     <src_name_long>franceinfo (France Télévisions)</src_name_long>
     <name>Santé</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </342>
 <343>
     <URL>https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml</URL>
@@ -2405,6 +2748,7 @@
     <src_name_long>Libération</src_name_long>
     <name>All articles</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </343>
 <344>
     <URL>https://www.20minutes.fr/feeds/rss-une.xml</URL>
@@ -2412,6 +2756,7 @@
     <src_name_long>20 Minutes</src_name_long>
     <name>À la une</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </344>
 <345>
     <URL>https://www.rfi.fr/en/rss</URL>
@@ -2419,6 +2764,7 @@
     <src_name_long>Radio France Internationale</src_name_long>
     <name>English</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </345>
 <346>
     <URL>https://www.rfi.fr/fr/rss</URL>
@@ -2426,6 +2772,7 @@
     <src_name_long>Radio France Internationale</src_name_long>
     <name>Français</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-21</date_added>
 </346>
 <347>
     <URL>https://rss.dw.com/rdf/rss-en-all</URL>
@@ -2433,6 +2780,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>All</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </347>
 <348>
     <URL>https://rss.dw.com/rdf/rss-en-top</URL>
@@ -2440,6 +2788,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>Top stories</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </348>
 <349>
     <URL>https://rss.dw.com/rdf/rss-en-world</URL>
@@ -2447,6 +2796,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>World</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </349>
 <350>
     <URL>https://rss.dw.com/rdf/rss-en-eu</URL>
@@ -2454,6 +2804,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>Europe</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </350>
 <351>
     <URL>https://rss.dw.com/rdf/rss-en-ger</URL>
@@ -2461,6 +2812,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>Germany</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </351>
 <352>
     <URL>https://rss.dw.com/rdf/rss-en-bus</URL>
@@ -2468,6 +2820,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>Business</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </352>
 <353>
     <URL>https://rss.dw.com/rdf/rss-en-cul</URL>
@@ -2475,6 +2828,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>Culture</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </353>
 <354>
     <URL>https://rss.dw.com/rdf/rss-en-sports</URL>
@@ -2482,6 +2836,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>Sports</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </354>
 <355>
     <URL>https://rss.dw.com/rdf/rss-de-all</URL>
@@ -2489,6 +2844,7 @@
     <src_name_long>Deutsche Welle</src_name_long>
     <name>Nachrichten (Deutsch)</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </355>
 <356>
     <URL>https://www.tagesschau.de/index~rss2.xml</URL>
@@ -2496,6 +2852,7 @@
     <src_name_long>Tagesschau (ARD)</src_name_long>
     <name>Startseite</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </356>
 <357>
     <URL>https://www.tagesschau.de/inland/index~rss2.xml</URL>
@@ -2503,6 +2860,7 @@
     <src_name_long>Tagesschau (ARD)</src_name_long>
     <name>Inland</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </357>
 <358>
     <URL>https://www.tagesschau.de/ausland/index~rss2.xml</URL>
@@ -2510,6 +2868,7 @@
     <src_name_long>Tagesschau (ARD)</src_name_long>
     <name>Ausland</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </358>
 <359>
     <URL>https://www.tagesschau.de/wirtschaft/index~rss2.xml</URL>
@@ -2517,6 +2876,7 @@
     <src_name_long>Tagesschau (ARD)</src_name_long>
     <name>Wirtschaft</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </359>
 <360>
     <URL>https://www.tagesschau.de/wissen/index~rss2.xml</URL>
@@ -2524,6 +2884,7 @@
     <src_name_long>Tagesschau (ARD)</src_name_long>
     <name>Wissen</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </360>
 <361>
     <URL>https://www.tagesschau.de/investigativ/index~rss2.xml</URL>
@@ -2531,6 +2892,7 @@
     <src_name_long>Tagesschau (ARD)</src_name_long>
     <name>Investigativ</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </361>
 <362>
     <URL>https://newsfeed.zeit.de/index</URL>
@@ -2538,6 +2900,7 @@
     <src_name_long>Die Zeit</src_name_long>
     <name>Startseite</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </362>
 <363>
     <URL>https://newsfeed.zeit.de/politik/index</URL>
@@ -2545,6 +2908,7 @@
     <src_name_long>Die Zeit</src_name_long>
     <name>Politik</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </363>
 <364>
     <URL>https://newsfeed.zeit.de/wirtschaft/index</URL>
@@ -2552,6 +2916,7 @@
     <src_name_long>Die Zeit</src_name_long>
     <name>Wirtschaft</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </364>
 <365>
     <URL>https://newsfeed.zeit.de/gesellschaft/index</URL>
@@ -2559,6 +2924,7 @@
     <src_name_long>Die Zeit</src_name_long>
     <name>Gesellschaft</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </365>
 <366>
     <URL>https://newsfeed.zeit.de/digital/index</URL>
@@ -2566,6 +2932,7 @@
     <src_name_long>Die Zeit</src_name_long>
     <name>Digital</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </366>
 <367>
     <URL>https://newsfeed.zeit.de/sport/index</URL>
@@ -2573,6 +2940,7 @@
     <src_name_long>Die Zeit</src_name_long>
     <name>Sport</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </367>
 <368>
     <URL>https://www.faz.net/rss/aktuell/</URL>
@@ -2580,6 +2948,7 @@
     <src_name_long>Frankfurter Allgemeine Zeitung</src_name_long>
     <name>Aktuell</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </368>
 <369>
     <URL>https://www.faz.net/rss/aktuell/politik/</URL>
@@ -2587,6 +2956,7 @@
     <src_name_long>Frankfurter Allgemeine Zeitung</src_name_long>
     <name>Politik</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </369>
 <370>
     <URL>https://www.faz.net/rss/aktuell/wirtschaft/</URL>
@@ -2594,6 +2964,7 @@
     <src_name_long>Frankfurter Allgemeine Zeitung</src_name_long>
     <name>Wirtschaft</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </370>
 <371>
     <URL>https://www.faz.net/rss/aktuell/feuilleton/</URL>
@@ -2601,6 +2972,7 @@
     <src_name_long>Frankfurter Allgemeine Zeitung</src_name_long>
     <name>Feuilleton</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </371>
 <372>
     <URL>https://www.faz.net/rss/aktuell/sport/</URL>
@@ -2608,6 +2980,7 @@
     <src_name_long>Frankfurter Allgemeine Zeitung</src_name_long>
     <name>Sport</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </372>
 <373>
     <URL>https://www.faz.net/rss/aktuell/wissen/</URL>
@@ -2615,6 +2988,7 @@
     <src_name_long>Frankfurter Allgemeine Zeitung</src_name_long>
     <name>Wissen</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </373>
 <374>
     <URL>https://rss.sueddeutsche.de/rss/Topthemen</URL>
@@ -2622,6 +2996,7 @@
     <src_name_long>Süddeutsche Zeitung</src_name_long>
     <name>Topthemen</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </374>
 <375>
     <URL>https://rss.sueddeutsche.de/rss/Politik</URL>
@@ -2629,6 +3004,7 @@
     <src_name_long>Süddeutsche Zeitung</src_name_long>
     <name>Politik</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </375>
 <376>
     <URL>https://rss.sueddeutsche.de/rss/Wirtschaft</URL>
@@ -2636,6 +3012,7 @@
     <src_name_long>Süddeutsche Zeitung</src_name_long>
     <name>Wirtschaft</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </376>
 <377>
     <URL>https://rss.sueddeutsche.de/rss/Sport</URL>
@@ -2643,6 +3020,7 @@
     <src_name_long>Süddeutsche Zeitung</src_name_long>
     <name>Sport</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </377>
 <378>
     <URL>https://rss.sueddeutsche.de/rss/Kultur</URL>
@@ -2650,6 +3028,7 @@
     <src_name_long>Süddeutsche Zeitung</src_name_long>
     <name>Kultur</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </378>
 <379>
     <URL>https://www.welt.de/feeds/topnews.rss</URL>
@@ -2657,6 +3036,7 @@
     <src_name_long>Die Welt</src_name_long>
     <name>Topnews</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </379>
 <380>
     <URL>https://www.welt.de/feeds/section/politik.rss</URL>
@@ -2664,6 +3044,7 @@
     <src_name_long>Die Welt</src_name_long>
     <name>Politik</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </380>
 <381>
     <URL>https://www.welt.de/feeds/section/wirtschaft.rss</URL>
@@ -2671,6 +3052,7 @@
     <src_name_long>Die Welt</src_name_long>
     <name>Wirtschaft</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </381>
 <382>
     <URL>https://www.welt.de/feeds/section/sport.rss</URL>
@@ -2678,6 +3060,7 @@
     <src_name_long>Die Welt</src_name_long>
     <name>Sport</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </382>
 <383>
     <URL>https://www.handelsblatt.com/contentexport/feed/top-themen</URL>
@@ -2685,6 +3068,7 @@
     <src_name_long>Handelsblatt</src_name_long>
     <name>Top-Themen</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </383>
 <384>
     <URL>https://www.n-tv.de/rss</URL>
@@ -2692,6 +3076,7 @@
     <src_name_long>n-tv</src_name_long>
     <name>Nachrichten</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </384>
 <385>
     <URL>https://www.heise.de/rss/heise-atom.xml</URL>
@@ -2699,6 +3084,7 @@
     <src_name_long>heise online</src_name_long>
     <name>News</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </385>
 <386>
     <URL>https://www.heise.de/rss/heise-top-atom.xml</URL>
@@ -2706,6 +3092,7 @@
     <src_name_long>heise online</src_name_long>
     <name>Top-News</name>
     <src_country>DEU</src_country>
+    <date_added>2026-10-21</date_added>
 </386>
 <387>
     <URL>https://www.ansa.it/sito/ansait_rss.xml</URL>
@@ -2713,6 +3100,7 @@
     <src_name_long>Agenzia Nazionale Stampa Associata</src_name_long>
     <name>Ultima ora</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </387>
 <388>
     <URL>https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml</URL>
@@ -2720,6 +3108,7 @@
     <src_name_long>Agenzia Nazionale Stampa Associata</src_name_long>
     <name>Top news</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </388>
 <389>
     <URL>https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml</URL>
@@ -2727,6 +3116,7 @@
     <src_name_long>Agenzia Nazionale Stampa Associata</src_name_long>
     <name>Mondo</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </389>
 <390>
     <URL>https://www.ansa.it/sito/notizie/politica/politica_rss.xml</URL>
@@ -2734,6 +3124,7 @@
     <src_name_long>Agenzia Nazionale Stampa Associata</src_name_long>
     <name>Politica</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </390>
 <391>
     <URL>https://www.ansa.it/sito/notizie/economia/economia_rss.xml</URL>
@@ -2741,6 +3132,7 @@
     <src_name_long>Agenzia Nazionale Stampa Associata</src_name_long>
     <name>Economia</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </391>
 <392>
     <URL>https://www.ansa.it/sito/notizie/sport/sport_rss.xml</URL>
@@ -2748,6 +3140,7 @@
     <src_name_long>Agenzia Nazionale Stampa Associata</src_name_long>
     <name>Sport</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </392>
 <393>
     <URL>https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml</URL>
@@ -2755,6 +3148,7 @@
     <src_name_long>Agenzia Nazionale Stampa Associata</src_name_long>
     <name>Cultura</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </393>
 <394>
     <URL>https://www.ansa.it/english/news/english_nr_rss.xml</URL>
@@ -2762,6 +3156,7 @@
     <src_name_long>Agenzia Nazionale Stampa Associata</src_name_long>
     <name>English</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </394>
 <395>
     <URL>https://www.repubblica.it/rss/homepage/rss2.0.xml</URL>
@@ -2769,6 +3164,7 @@
     <src_name_long>La Repubblica</src_name_long>
     <name>Homepage</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </395>
 <396>
     <URL>https://www.repubblica.it/rss/esteri/rss2.0.xml</URL>
@@ -2776,6 +3172,7 @@
     <src_name_long>La Repubblica</src_name_long>
     <name>Esteri</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </396>
 <397>
     <URL>https://www.repubblica.it/rss/politica/rss2.0.xml</URL>
@@ -2783,6 +3180,7 @@
     <src_name_long>La Repubblica</src_name_long>
     <name>Politica</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </397>
 <398>
     <URL>https://www.repubblica.it/rss/economia/rss2.0.xml</URL>
@@ -2790,6 +3188,7 @@
     <src_name_long>La Repubblica</src_name_long>
     <name>Economia</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </398>
 <399>
     <URL>https://www.ilsole24ore.com/rss/italia.xml</URL>
@@ -2797,6 +3196,7 @@
     <src_name_long>Il Sole 24 Ore</src_name_long>
     <name>Italia</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </399>
 <400>
     <URL>https://www.ilsole24ore.com/rss/mondo.xml</URL>
@@ -2804,6 +3204,7 @@
     <src_name_long>Il Sole 24 Ore</src_name_long>
     <name>Mondo</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </400>
 <401>
     <URL>https://www.ilsole24ore.com/rss/economia.xml</URL>
@@ -2811,6 +3212,7 @@
     <src_name_long>Il Sole 24 Ore</src_name_long>
     <name>Economia</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </401>
 <402>
     <URL>https://www.ilsole24ore.com/rss/finanza.xml</URL>
@@ -2818,6 +3220,7 @@
     <src_name_long>Il Sole 24 Ore</src_name_long>
     <name>Finanza</name>
     <src_country>ITA</src_country>
+    <date_added>2026-10-21</date_added>
 </402>
 <403>
     <URL>https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada</URL>
@@ -2825,6 +3228,7 @@
     <src_name_long>El País</src_name_long>
     <name>Portada</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </403>
 <404>
     <URL>https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada</URL>
@@ -2832,6 +3236,7 @@
     <src_name_long>El País</src_name_long>
     <name>Internacional</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </404>
 <405>
     <URL>https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada</URL>
@@ -2839,6 +3244,7 @@
     <src_name_long>El País</src_name_long>
     <name>España</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </405>
 <406>
     <URL>https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada</URL>
@@ -2846,6 +3252,7 @@
     <src_name_long>El País</src_name_long>
     <name>Economía</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </406>
 <407>
     <URL>https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/deportes/portada</URL>
@@ -2853,6 +3260,7 @@
     <src_name_long>El País</src_name_long>
     <name>Deportes</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </407>
 <408>
     <URL>https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada</URL>
@@ -2860,6 +3268,7 @@
     <src_name_long>El País</src_name_long>
     <name>Cultura</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </408>
 <409>
     <URL>https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada</URL>
@@ -2867,6 +3276,7 @@
     <src_name_long>El País</src_name_long>
     <name>Tecnología</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </409>
 <410>
     <URL>https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada</URL>
@@ -2874,6 +3284,7 @@
     <src_name_long>El País</src_name_long>
     <name>English</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </410>
 <411>
     <URL>https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml</URL>
@@ -2881,6 +3292,7 @@
     <src_name_long>El Mundo</src_name_long>
     <name>Portada</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </411>
 <412>
     <URL>https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml</URL>
@@ -2888,6 +3300,7 @@
     <src_name_long>El Mundo</src_name_long>
     <name>España</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </412>
 <413>
     <URL>https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml</URL>
@@ -2895,6 +3308,7 @@
     <src_name_long>El Mundo</src_name_long>
     <name>Internacional</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </413>
 <414>
     <URL>https://e00-elmundo.uecdn.es/elmundo/rss/economia.xml</URL>
@@ -2902,6 +3316,7 @@
     <src_name_long>El Mundo</src_name_long>
     <name>Economía</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </414>
 <415>
     <URL>https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml</URL>
@@ -2909,6 +3324,7 @@
     <src_name_long>El Mundo</src_name_long>
     <name>Cultura</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </415>
 <416>
     <URL>https://www.abc.es/rss/2.0/portada/</URL>
@@ -2916,6 +3332,7 @@
     <src_name_long>ABC (España)</src_name_long>
     <name>Portada</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </416>
 <417>
     <URL>https://www.abc.es/rss/2.0/espana/</URL>
@@ -2923,6 +3340,7 @@
     <src_name_long>ABC (España)</src_name_long>
     <name>España</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </417>
 <418>
     <URL>https://www.abc.es/rss/2.0/internacional/</URL>
@@ -2930,6 +3348,7 @@
     <src_name_long>ABC (España)</src_name_long>
     <name>Internacional</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </418>
 <419>
     <URL>https://www.abc.es/rss/2.0/economia/</URL>
@@ -2937,6 +3356,7 @@
     <src_name_long>ABC (España)</src_name_long>
     <name>Economía</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </419>
 <420>
     <URL>https://www.abc.es/rss/2.0/deportes/</URL>
@@ -2944,6 +3364,7 @@
     <src_name_long>ABC (España)</src_name_long>
     <name>Deportes</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </420>
 <421>
     <URL>https://www.lavanguardia.com/rss/home.xml</URL>
@@ -2951,6 +3372,7 @@
     <src_name_long>La Vanguardia</src_name_long>
     <name>Home</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </421>
 <422>
     <URL>https://www.lavanguardia.com/rss/internacional.xml</URL>
@@ -2958,6 +3380,7 @@
     <src_name_long>La Vanguardia</src_name_long>
     <name>Internacional</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </422>
 <423>
     <URL>https://www.lavanguardia.com/rss/politica.xml</URL>
@@ -2965,6 +3388,7 @@
     <src_name_long>La Vanguardia</src_name_long>
     <name>Política</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </423>
 <424>
     <URL>https://www.lavanguardia.com/rss/economia.xml</URL>
@@ -2972,6 +3396,7 @@
     <src_name_long>La Vanguardia</src_name_long>
     <name>Economía</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </424>
 <425>
     <URL>https://www.lavanguardia.com/rss/deportes.xml</URL>
@@ -2979,6 +3404,7 @@
     <src_name_long>La Vanguardia</src_name_long>
     <name>Deportes</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </425>
 <426>
     <URL>https://www.20minutos.es/rss/</URL>
@@ -2986,6 +3412,7 @@
     <src_name_long>20minutos</src_name_long>
     <name>Portada</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </426>
 <427>
     <URL>https://www.eldiario.es/rss/</URL>
@@ -2993,6 +3420,7 @@
     <src_name_long>elDiario.es</src_name_long>
     <name>Portada</name>
     <src_country>ESP</src_country>
+    <date_added>2026-10-21</date_added>
 </427>
 <428>
     <URL>https://feeds.nos.nl/nosnieuwsalgemeen</URL>
@@ -3000,6 +3428,7 @@
     <src_name_long>Nederlandse Omroep Stichting</src_name_long>
     <name>Algemeen</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </428>
 <429>
     <URL>https://feeds.nos.nl/nosnieuwsbinnenland</URL>
@@ -3007,6 +3436,7 @@
     <src_name_long>Nederlandse Omroep Stichting</src_name_long>
     <name>Binnenland</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </429>
 <430>
     <URL>https://feeds.nos.nl/nosnieuwsbuitenland</URL>
@@ -3014,6 +3444,7 @@
     <src_name_long>Nederlandse Omroep Stichting</src_name_long>
     <name>Buitenland</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </430>
 <431>
     <URL>https://feeds.nos.nl/nosnieuwspolitiek</URL>
@@ -3021,6 +3452,7 @@
     <src_name_long>Nederlandse Omroep Stichting</src_name_long>
     <name>Politiek</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </431>
 <432>
     <URL>https://feeds.nos.nl/nosnieuwseconomie</URL>
@@ -3028,6 +3460,7 @@
     <src_name_long>Nederlandse Omroep Stichting</src_name_long>
     <name>Economie</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </432>
 <433>
     <URL>https://feeds.nos.nl/nosnieuwstech</URL>
@@ -3035,6 +3468,7 @@
     <src_name_long>Nederlandse Omroep Stichting</src_name_long>
     <name>Tech</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </433>
 <434>
     <URL>https://feeds.nos.nl/nosnieuwscultuurenmedia</URL>
@@ -3042,6 +3476,7 @@
     <src_name_long>Nederlandse Omroep Stichting</src_name_long>
     <name>Cultuur en media</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </434>
 <435>
     <URL>https://feeds.nos.nl/nossportalgemeen</URL>
@@ -3049,6 +3484,7 @@
     <src_name_long>Nederlandse Omroep Stichting</src_name_long>
     <name>Sport</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </435>
 <436>
     <URL>https://www.nu.nl/rss/Algemeen</URL>
@@ -3056,6 +3492,7 @@
     <src_name_long>NU.nl</src_name_long>
     <name>Algemeen</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </436>
 <437>
     <URL>https://www.nu.nl/rss/Binnenland</URL>
@@ -3063,6 +3500,7 @@
     <src_name_long>NU.nl</src_name_long>
     <name>Binnenland</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </437>
 <438>
     <URL>https://www.nu.nl/rss/Buitenland</URL>
@@ -3070,6 +3508,7 @@
     <src_name_long>NU.nl</src_name_long>
     <name>Buitenland</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </438>
 <439>
     <URL>https://www.nu.nl/rss/Economie</URL>
@@ -3077,6 +3516,7 @@
     <src_name_long>NU.nl</src_name_long>
     <name>Economie</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </439>
 <440>
     <URL>https://www.nu.nl/rss/Sport</URL>
@@ -3084,6 +3524,7 @@
     <src_name_long>NU.nl</src_name_long>
     <name>Sport</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </440>
 <441>
     <URL>https://www.nu.nl/rss/Tech</URL>
@@ -3091,6 +3532,7 @@
     <src_name_long>NU.nl</src_name_long>
     <name>Tech</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </441>
 <442>
     <URL>https://www.volkskrant.nl/voorpagina/rss.xml</URL>
@@ -3098,6 +3540,7 @@
     <src_name_long>de Volkskrant</src_name_long>
     <name>Voorpagina</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </442>
 <443>
     <URL>https://www.trouw.nl/voorpagina/rss.xml</URL>
@@ -3105,6 +3548,7 @@
     <src_name_long>Trouw</src_name_long>
     <name>Voorpagina</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </443>
 <444>
     <URL>https://www.nrc.nl/rss/</URL>
@@ -3112,6 +3556,7 @@
     <src_name_long>NRC</src_name_long>
     <name>Alle artikelen</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </444>
 <445>
     <URL>https://www.dutchnews.nl/feed/</URL>
@@ -3119,6 +3564,7 @@
     <src_name_long>DutchNews.nl</src_name_long>
     <name>All news</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </445>
 <446>
     <URL>https://www.rtlnieuws.nl/rss.xml</URL>
@@ -3126,6 +3572,7 @@
     <src_name_long>RTL Nieuws</src_name_long>
     <name>Nieuws</name>
     <src_country>NLD</src_country>
+    <date_added>2026-10-21</date_added>
 </446>
 <447>
     <URL>https://www.hln.be/home/rss.xml</URL>
@@ -3133,6 +3580,7 @@
     <src_name_long>Het Laatste Nieuws</src_name_long>
     <name>Home</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </447>
 <448>
     <URL>https://www.demorgen.be/in-het-nieuws/rss.xml</URL>
@@ -3140,6 +3588,7 @@
     <src_name_long>De Morgen</src_name_long>
     <name>In het nieuws</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </448>
 <449>
     <URL>https://www.7sur7.be/home/rss.xml</URL>
@@ -3147,6 +3596,7 @@
     <src_name_long>7sur7</src_name_long>
     <name>Home</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </449>
 <450>
     <URL>https://www.lesoir.be/rss2/2/cible_principale</URL>
@@ -3154,6 +3604,7 @@
     <src_name_long>Le Soir</src_name_long>
     <name>À la une</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </450>
 <451>
     <URL>https://rss.rtbf.be/article/rss/highlight_rtbfinfo_info.xml?source=internal</URL>
@@ -3161,6 +3612,7 @@
     <src_name_long>Radio-télévision belge de la Communauté française</src_name_long>
     <name>Info</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </451>
 <452>
     <URL>https://www.lalibre.be/arc/outboundfeeds/rss/?outputType=xml</URL>
@@ -3168,6 +3620,7 @@
     <src_name_long>La Libre Belgique</src_name_long>
     <name>All articles</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </452>
 <453>
     <URL>https://www.politico.eu/feed/</URL>
@@ -3175,6 +3628,7 @@
     <src_name_long>Politico Europe</src_name_long>
     <name>All news</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </453>
 <454>
     <URL>https://www.euractiv.com/feed/</URL>
@@ -3182,6 +3636,7 @@
     <src_name_long>Euractiv</src_name_long>
     <name>All news</name>
     <src_country>BEL</src_country>
+    <date_added>2026-10-21</date_added>
 </454>
 <455>
     <URL>https://www.rte.ie/feeds/rss/?index=/news/</URL>
@@ -3189,6 +3644,7 @@
     <src_name_long>Raidió Teilifís Éireann</src_name_long>
     <name>News</name>
     <src_country>IRL</src_country>
+    <date_added>2026-10-21</date_added>
 </455>
 <456>
     <URL>https://www.rte.ie/feeds/rss/?index=/sport/</URL>
@@ -3196,6 +3652,7 @@
     <src_name_long>Raidió Teilifís Éireann</src_name_long>
     <name>Sport</name>
     <src_country>IRL</src_country>
+    <date_added>2026-10-21</date_added>
 </456>
 <457>
     <URL>https://www.rte.ie/feeds/rss/?index=/news/business/</URL>
@@ -3203,6 +3660,7 @@
     <src_name_long>Raidió Teilifís Éireann</src_name_long>
     <name>Business</name>
     <src_country>IRL</src_country>
+    <date_added>2026-10-21</date_added>
 </457>
 <458>
     <URL>https://www.rte.ie/feeds/rss/?index=/entertainment/</URL>
@@ -3210,6 +3668,7 @@
     <src_name_long>Raidió Teilifís Éireann</src_name_long>
     <name>Entertainment</name>
     <src_country>IRL</src_country>
+    <date_added>2026-10-21</date_added>
 </458>
 <459>
     <URL>https://www.independent.ie/rss</URL>
@@ -3217,6 +3676,7 @@
     <src_name_long>Irish Independent</src_name_long>
     <name>All news</name>
     <src_country>IRL</src_country>
+    <date_added>2026-10-21</date_added>
 </459>
 <460>
     <URL>https://www.irishexaminer.com/feed/35-top_news.xml</URL>
@@ -3224,6 +3684,7 @@
     <src_name_long>Irish Examiner</src_name_long>
     <name>Top news</name>
     <src_country>IRL</src_country>
+    <date_added>2026-10-21</date_added>
 </460>
 <461>
     <URL>https://feeds.feedburner.com/PublicoRSS</URL>
@@ -3231,6 +3692,7 @@
     <src_name_long>Público</src_name_long>
     <name>Últimas</name>
     <src_country>PRT</src_country>
+    <date_added>2026-10-21</date_added>
 </461>
 <462>
     <URL>https://www.rtp.pt/noticias/rss</URL>
@@ -3238,6 +3700,7 @@
     <src_name_long>Rádio e Televisão de Portugal</src_name_long>
     <name>Notícias</name>
     <src_country>PRT</src_country>
+    <date_added>2026-10-21</date_added>
 </462>
 <463>
     <URL>https://observador.pt/feed/</URL>
@@ -3245,6 +3708,7 @@
     <src_name_long>Observador</src_name_long>
     <name>Últimas</name>
     <src_country>PRT</src_country>
+    <date_added>2026-10-21</date_added>
 </463>
 <464>
     <URL>https://rss.orf.at/news.xml</URL>
@@ -3252,6 +3716,7 @@
     <src_name_long>Österreichischer Rundfunk</src_name_long>
     <name>News</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </464>
 <465>
     <URL>https://rss.orf.at/sport.xml</URL>
@@ -3259,6 +3724,7 @@
     <src_name_long>Österreichischer Rundfunk</src_name_long>
     <name>Sport</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </465>
 <466>
     <URL>https://rss.orf.at/science.xml</URL>
@@ -3266,6 +3732,7 @@
     <src_name_long>Österreichischer Rundfunk</src_name_long>
     <name>Science</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </466>
 <467>
     <URL>https://www.derstandard.at/rss</URL>
@@ -3273,6 +3740,7 @@
     <src_name_long>Der Standard</src_name_long>
     <name>Alle</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </467>
 <468>
     <URL>https://www.derstandard.at/rss/inland</URL>
@@ -3280,6 +3748,7 @@
     <src_name_long>Der Standard</src_name_long>
     <name>Inland</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </468>
 <469>
     <URL>https://www.derstandard.at/rss/international</URL>
@@ -3287,6 +3756,7 @@
     <src_name_long>Der Standard</src_name_long>
     <name>International</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </469>
 <470>
     <URL>https://www.derstandard.at/rss/wirtschaft</URL>
@@ -3294,6 +3764,7 @@
     <src_name_long>Der Standard</src_name_long>
     <name>Wirtschaft</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </470>
 <471>
     <URL>https://www.derstandard.at/rss/sport</URL>
@@ -3301,6 +3772,7 @@
     <src_name_long>Der Standard</src_name_long>
     <name>Sport</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </471>
 <472>
     <URL>https://www.diepresse.com/rss/</URL>
@@ -3308,6 +3780,7 @@
     <src_name_long>Die Presse</src_name_long>
     <name>Alle</name>
     <src_country>AUT</src_country>
+    <date_added>2026-10-21</date_added>
 </472>
 <473>
     <URL>https://www.srf.ch/news/bnf/rss/1646</URL>
@@ -3315,6 +3788,7 @@
     <src_name_long>Schweizer Radio und Fernsehen</src_name_long>
     <name>News</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </473>
 <474>
     <URL>https://www.srf.ch/news/bnf/rss/1890</URL>
@@ -3322,6 +3796,7 @@
     <src_name_long>Schweizer Radio und Fernsehen</src_name_long>
     <name>Schweiz</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </474>
 <475>
     <URL>https://www.srf.ch/news/bnf/rss/1922</URL>
@@ -3329,6 +3804,7 @@
     <src_name_long>Schweizer Radio und Fernsehen</src_name_long>
     <name>International</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </475>
 <476>
     <URL>https://www.srf.ch/news/bnf/rss/1926</URL>
@@ -3336,6 +3812,7 @@
     <src_name_long>Schweizer Radio und Fernsehen</src_name_long>
     <name>Wirtschaft</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </476>
 <477>
     <URL>https://www.nzz.ch/recent.rss</URL>
@@ -3343,6 +3820,7 @@
     <src_name_long>Neue Zürcher Zeitung</src_name_long>
     <name>Neueste</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </477>
 <478>
     <URL>https://www.nzz.ch/international.rss</URL>
@@ -3350,6 +3828,7 @@
     <src_name_long>Neue Zürcher Zeitung</src_name_long>
     <name>International</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </478>
 <479>
     <URL>https://www.nzz.ch/schweiz.rss</URL>
@@ -3357,6 +3836,7 @@
     <src_name_long>Neue Zürcher Zeitung</src_name_long>
     <name>Schweiz</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </479>
 <480>
     <URL>https://www.nzz.ch/wirtschaft.rss</URL>
@@ -3364,6 +3844,7 @@
     <src_name_long>Neue Zürcher Zeitung</src_name_long>
     <name>Wirtschaft</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </480>
 <481>
     <URL>https://www.nzz.ch/feuilleton.rss</URL>
@@ -3371,6 +3852,7 @@
     <src_name_long>Neue Zürcher Zeitung</src_name_long>
     <name>Feuilleton</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </481>
 <482>
     <URL>https://www.nzz.ch/sport.rss</URL>
@@ -3378,6 +3860,7 @@
     <src_name_long>Neue Zürcher Zeitung</src_name_long>
     <name>Sport</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </482>
 <483>
     <URL>https://www.letemps.ch/articles.rss</URL>
@@ -3385,6 +3868,7 @@
     <src_name_long>Le Temps</src_name_long>
     <name>Articles</name>
     <src_country>CHE</src_country>
+    <date_added>2026-10-21</date_added>
 </483>
 <484>
     <URL>https://notesfrompoland.com/feed/</URL>
@@ -3392,6 +3876,7 @@
     <src_name_long>Notes from Poland</src_name_long>
     <name>All news</name>
     <src_country>POL</src_country>
+    <date_added>2026-10-21</date_added>
 </484>
 <485>
     <URL>https://tvn24.pl/najnowsze.xml</URL>
@@ -3399,6 +3884,7 @@
     <src_name_long>TVN24</src_name_long>
     <name>Najnowsze</name>
     <src_country>POL</src_country>
+    <date_added>2026-10-21</date_added>
 </485>
 <486>
     <URL>https://www.rp.pl/rss_main</URL>
@@ -3406,6 +3892,7 @@
     <src_name_long>Rzeczpospolita</src_name_long>
     <name>Najnowsze</name>
     <src_country>POL</src_country>
+    <date_added>2026-10-21</date_added>
 </486>
 <487>
     <URL>https://www.svt.se/nyheter/rss.xml</URL>
@@ -3413,6 +3900,7 @@
     <src_name_long>Sveriges Television</src_name_long>
     <name>Nyheter</name>
     <src_country>SWE</src_country>
+    <date_added>2026-10-21</date_added>
 </487>
 <488>
     <URL>https://www.svt.se/nyheter/inrikes/rss.xml</URL>
@@ -3420,6 +3908,7 @@
     <src_name_long>Sveriges Television</src_name_long>
     <name>Inrikes</name>
     <src_country>SWE</src_country>
+    <date_added>2026-10-21</date_added>
 </488>
 <489>
     <URL>https://www.svt.se/nyheter/utrikes/rss.xml</URL>
@@ -3427,6 +3916,7 @@
     <src_name_long>Sveriges Television</src_name_long>
     <name>Utrikes</name>
     <src_country>SWE</src_country>
+    <date_added>2026-10-21</date_added>
 </489>
 <490>
     <URL>https://www.svt.se/sport/rss.xml</URL>
@@ -3434,6 +3924,7 @@
     <src_name_long>Sveriges Television</src_name_long>
     <name>Sport</name>
     <src_country>SWE</src_country>
+    <date_added>2026-10-21</date_added>
 </490>
 <491>
     <URL>https://www.dn.se/rss/</URL>
@@ -3441,6 +3932,7 @@
     <src_name_long>Dagens Nyheter</src_name_long>
     <name>Senaste</name>
     <src_country>SWE</src_country>
+    <date_added>2026-10-21</date_added>
 </491>
 <492>
     <URL>https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/</URL>
@@ -3448,6 +3940,7 @@
     <src_name_long>Aftonbladet</src_name_long>
     <name>Senaste nytt</name>
     <src_country>SWE</src_country>
+    <date_added>2026-10-21</date_added>
 </492>
 <493>
     <URL>https://api.sr.se/api/rss/program/83</URL>
@@ -3455,6 +3948,7 @@
     <src_name_long>Sveriges Radio</src_name_long>
     <name>Ekot</name>
     <src_country>SWE</src_country>
+    <date_added>2026-10-21</date_added>
 </493>
 <494>
     <URL>https://www.nrk.no/toppsaker.rss</URL>
@@ -3462,6 +3956,7 @@
     <src_name_long>Norsk rikskringkasting</src_name_long>
     <name>Toppsaker</name>
     <src_country>NOR</src_country>
+    <date_added>2026-10-21</date_added>
 </494>
 <495>
     <URL>https://www.nrk.no/nyheter/siste.rss</URL>
@@ -3469,6 +3964,7 @@
     <src_name_long>Norsk rikskringkasting</src_name_long>
     <name>Siste nytt</name>
     <src_country>NOR</src_country>
+    <date_added>2026-10-21</date_added>
 </495>
 <496>
     <URL>https://www.nrk.no/urix/toppsaker.rss</URL>
@@ -3476,6 +3972,7 @@
     <src_name_long>Norsk rikskringkasting</src_name_long>
     <name>Urix (utenriks)</name>
     <src_country>NOR</src_country>
+    <date_added>2026-10-21</date_added>
 </496>
 <497>
     <URL>https://www.nrk.no/sport/toppsaker.rss</URL>
@@ -3483,6 +3980,7 @@
     <src_name_long>Norsk rikskringkasting</src_name_long>
     <name>Sport</name>
     <src_country>NOR</src_country>
+    <date_added>2026-10-21</date_added>
 </497>
 <498>
     <URL>https://www.vg.no/rss/feed/</URL>
@@ -3490,6 +3988,7 @@
     <src_name_long>Verdens Gang</src_name_long>
     <name>Forsiden</name>
     <src_country>NOR</src_country>
+    <date_added>2026-10-21</date_added>
 </498>
 <499>
     <URL>https://www.aftenposten.no/rss</URL>
@@ -3497,6 +3996,7 @@
     <src_name_long>Aftenposten</src_name_long>
     <name>Siste</name>
     <src_country>NOR</src_country>
+    <date_added>2026-10-21</date_added>
 </499>
 <500>
     <URL>https://www.dr.dk/nyheder/service/feeds/allenyheder</URL>
@@ -3504,6 +4004,7 @@
     <src_name_long>Danmarks Radio</src_name_long>
     <name>Alle nyheder</name>
     <src_country>DNK</src_country>
+    <date_added>2026-10-21</date_added>
 </500>
 <501>
     <URL>https://www.dr.dk/nyheder/service/feeds/indland</URL>
@@ -3511,6 +4012,7 @@
     <src_name_long>Danmarks Radio</src_name_long>
     <name>Indland</name>
     <src_country>DNK</src_country>
+    <date_added>2026-10-21</date_added>
 </501>
 <502>
     <URL>https://www.dr.dk/nyheder/service/feeds/udland</URL>
@@ -3518,6 +4020,7 @@
     <src_name_long>Danmarks Radio</src_name_long>
     <name>Udland</name>
     <src_country>DNK</src_country>
+    <date_added>2026-10-21</date_added>
 </502>
 <503>
     <URL>https://www.dr.dk/nyheder/service/feeds/penge</URL>
@@ -3525,6 +4028,7 @@
     <src_name_long>Danmarks Radio</src_name_long>
     <name>Penge</name>
     <src_country>DNK</src_country>
+    <date_added>2026-10-21</date_added>
 </503>
 <504>
     <URL>https://www.dr.dk/nyheder/service/feeds/sporten</URL>
@@ -3532,6 +4036,7 @@
     <src_name_long>Danmarks Radio</src_name_long>
     <name>Sporten</name>
     <src_country>DNK</src_country>
+    <date_added>2026-10-21</date_added>
 </504>
 <505>
     <URL>https://politiken.dk/rss/senestenyt.rss</URL>
@@ -3539,6 +4044,7 @@
     <src_name_long>Politiken</src_name_long>
     <name>Seneste nyt</name>
     <src_country>DNK</src_country>
+    <date_added>2026-10-21</date_added>
 </505>
 <506>
     <URL>https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss</URL>
@@ -3546,6 +4052,7 @@
     <src_name_long>Yleisradio</src_name_long>
     <name>Pääuutiset</name>
     <src_country>FIN</src_country>
+    <date_added>2026-10-21</date_added>
 </506>
 <507>
     <URL>https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS</URL>
@@ -3553,6 +4060,7 @@
     <src_name_long>Yleisradio</src_name_long>
     <name>News (English)</name>
     <src_country>FIN</src_country>
+    <date_added>2026-10-21</date_added>
 </507>
 <508>
     <URL>https://www.hs.fi/rss/tuoreimmat.xml</URL>
@@ -3560,6 +4068,7 @@
     <src_name_long>Helsingin Sanomat</src_name_long>
     <name>Tuoreimmat</name>
     <src_country>FIN</src_country>
+    <date_added>2026-10-21</date_added>
 </508>
 <509>
     <URL>https://ct24.ceskatelevize.cz/rss/hlavni-zpravy</URL>
@@ -3567,6 +4076,7 @@
     <src_name_long>ČT24 (Česká televize)</src_name_long>
     <name>Hlavní zprávy</name>
     <src_country>CZE</src_country>
+    <date_added>2026-10-21</date_added>
 </509>
 <510>
     <URL>https://www.irozhlas.cz/rss/irozhlas</URL>
@@ -3574,6 +4084,7 @@
     <src_name_long>iROZHLAS (Český rozhlas)</src_name_long>
     <name>Zprávy</name>
     <src_country>CZE</src_country>
+    <date_added>2026-10-21</date_added>
 </510>
 <511>
     <URL>https://hungarytoday.hu/feed/</URL>
@@ -3581,6 +4092,7 @@
     <src_name_long>Hungary Today</src_name_long>
     <name>All news</name>
     <src_country>HUN</src_country>
+    <date_added>2026-10-21</date_added>
 </511>
 <512>
     <URL>https://telex.hu/rss</URL>
@@ -3588,6 +4100,7 @@
     <src_name_long>Telex</src_name_long>
     <name>Friss</name>
     <src_country>HUN</src_country>
+    <date_added>2026-10-21</date_added>
 </512>
 <513>
     <URL>https://www.digi24.ro/rss</URL>
@@ -3595,6 +4108,7 @@
     <src_name_long>Digi24</src_name_long>
     <name>Ultimele știri</name>
     <src_country>ROU</src_country>
+    <date_added>2026-10-21</date_added>
 </513>
 <514>
     <URL>https://www.romania-insider.com/feed</URL>
@@ -3602,6 +4116,7 @@
     <src_name_long>Romania Insider</src_name_long>
     <name>All news</name>
     <src_country>ROU</src_country>
+    <date_added>2026-10-21</date_added>
 </514>
 <515>
     <URL>https://www.pravda.com.ua/eng/rss/</URL>
@@ -3609,6 +4124,7 @@
     <src_name_long>Ukrainska Pravda (English)</src_name_long>
     <name>All news</name>
     <src_country>UKR</src_country>
+    <date_added>2026-10-21</date_added>
 </515>
 <516>
     <URL>https://balkaninsight.com/feed/</URL>
@@ -3616,6 +4132,7 @@
     <src_name_long>Balkan Insight (BIRN)</src_name_long>
     <name>All news</name>
     <src_country>SRB</src_country>
+    <date_added>2026-10-21</date_added>
 </516>
 <517>
     <URL>https://lagazetteia.fr/feed/</URL>
@@ -3623,6 +4140,7 @@
     <src_name_long>La Gazette IA</src_name_long>
     <name>Actualités en intelligence artificielle</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-24</date_added>
 </517>
 <518>
     <URL>https://lagazettecrypto.fr/feed/</URL>
@@ -3630,6 +4148,7 @@
     <src_name_long>La Gazette Crypto</src_name_long>
     <name>Actualités crypto et blockchain</name>
     <src_country>FRA</src_country>
+    <date_added>2026-10-24</date_added>
 </518>
 <519>
     <URL>https://www.theatlantic.com/feed/all/</URL>
@@ -3637,6 +4156,7 @@
     <src_name_long>The Atlantic</src_name_long>
     <name>All</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </519>
 <520>
     <URL>https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/</URL>
@@ -3644,6 +4164,7 @@
     <src_name_long>The Baltimore Banner</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </520>
 <521>
     <URL>https://www.axios.com/feeds/feed.rss</URL>
@@ -3651,6 +4172,7 @@
     <src_name_long>Axios</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </521>
 <522>
     <URL>https://feeds.businessinsider.com/custom/all</URL>
@@ -3658,6 +4180,7 @@
     <src_name_long>Business Insider</src_name_long>
     <name>All</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </522>
 <523>
     <URL>https://www.carbonbrief.org/feed/</URL>
@@ -3665,6 +4188,7 @@
     <src_name_long>Carbon Brief</src_name_long>
     <name>Latest</name>
     <src_country>GBR</src_country>
+    <date_added>2026-11-28</date_added>
 </523>
 <524>
     <URL>https://www.courthousenews.com/feed/</URL>
@@ -3672,6 +4196,7 @@
     <src_name_long>Courthouse News Service</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </524>
 <525>
     <URL>https://www.fastcompany.com/latest/rss</URL>
@@ -3679,6 +4204,7 @@
     <src_name_long>Fast Company</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </525>
 <526>
     <URL>https://grist.org/feed/</URL>
@@ -3686,6 +4212,7 @@
     <src_name_long>Grist</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </526>
 <527>
     <URL>https://heatmap.news/feeds/feed.rss</URL>
@@ -3693,6 +4220,7 @@
     <src_name_long>Heatmap News</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </527>
 <528>
     <URL>https://kffhealthnews.org/feed/</URL>
@@ -3700,6 +4228,7 @@
     <src_name_long>KFF Health News</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </528>
 <529>
     <URL>https://www.livescience.com/feeds.xml</URL>
@@ -3707,6 +4236,7 @@
     <src_name_long>Live Science</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </529>
 <530>
     <URL>https://www.niemanlab.org/feed/</URL>
@@ -3714,6 +4244,7 @@
     <src_name_long>Nieman Journalism Lab</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </530>
 <531>
     <URL>https://www.propublica.org/feeds/propublica/main</URL>
@@ -3721,6 +4252,7 @@
     <src_name_long>ProPublica</src_name_long>
     <name>Main</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </531>
 <532>
     <URL>https://reason.com/feed/</URL>
@@ -3728,6 +4260,7 @@
     <src_name_long>Reason</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </532>
 <533>
     <URL>https://www.scotusblog.com/feed/</URL>
@@ -3735,6 +4268,7 @@
     <src_name_long>SCOTUSblog</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </533>
 <534>
     <URL>https://stateline.org/feed/</URL>
@@ -3742,6 +4276,7 @@
     <src_name_long>Stateline</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </534>
 <535>
     <URL>https://www.technologyreview.com/feed/</URL>
@@ -3749,6 +4284,7 @@
     <src_name_long>MIT Technology Review</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </535>
 <536>
     <URL>https://theintercept.com/feed/?rss</URL>
@@ -3756,6 +4292,7 @@
     <src_name_long>The Intercept</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </536>
 <537>
     <URL>https://www.tomshardware.com/feeds.xml</URL>
@@ -3763,6 +4300,7 @@
     <src_name_long>Tom's Hardware</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </537>
 <538>
     <URL>https://vtdigger.org/feed/</URL>
@@ -3770,4 +4308,5 @@
     <src_name_long>VTDigger</src_name_long>
     <name>Latest</name>
     <src_country>USA</src_country>
+    <date_added>2026-11-28</date_added>
 </538>

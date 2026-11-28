@@ -3,7 +3,12 @@ A carefully curated list of news sources that provide [RSS](https://en.wikipedia
 
 > Currently the list contains **{URL_count}** feed URLs from **{source_count}** distinct news sources in **{country_count}** countries, and **you can help** to add even more!
 
-**Contents:** [Data URLs](#data-urls) · [Data properties](#data-properties) · [Contribute](#contribute) · [News list](#news-list)
+**Contents:** [Growth](#growth) · [Data URLs](#data-urls) · [Data properties](#data-properties) · [Contribute](#contribute) · [News list](#news-list)
+
+## Growth
+Number of feed URLs in the list over time:
+
+{growth_chart}
 
 ## Data URLs
 Download the full list in your preferred format, straight from your browser or any other project:
@@ -25,12 +30,14 @@ Every entry in the list has the following properties:
 | `src_name_long` | Long name of the source | `British Broadcasting Corporation` |
 | `name` | Name of the RSS feed | `Top Stories` |
 | `src_country` | [ISO 3166-1 alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) country code | `GBR` |
+| `date_added` | Date the feed was added to the list (`YYYY-MM-DD`) | `2019-04-11` |
 
 ## Contribute
 Contributions (adding, updating & deleting news sources) are welcome as pull requests.
 
 - Only pull requests that change `data/root.json` will be considered.
 - Please state where your information comes from, so it can be validated.
+- Give every new entry a `date_added` property with the date of your pull request (`YYYY-MM-DD`).
 
 Thank you!
 

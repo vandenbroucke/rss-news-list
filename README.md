@@ -3,7 +3,17 @@ A carefully curated list of news sources that provide [RSS](https://en.wikipedia
 
 > Currently the list contains **539** feed URLs from **131** distinct news sources in **28** countries, and **you can help** to add even more!
 
-**Contents:** [Data URLs](#data-urls) · [Data properties](#data-properties) · [Contribute](#contribute) · [News list](#news-list)
+**Contents:** [Growth](#growth) · [Data URLs](#data-urls) · [Data properties](#data-properties) · [Contribute](#contribute) · [News list](#news-list)
+
+## Growth
+Number of feed URLs in the list over time:
+
+```mermaid
+xychart-beta
+    x-axis ["2019-04-11", "2019-07-29", "2026-10-12", "2026-10-21", "2026-10-24", "2026-11-08", "2026-11-28"]
+    y-axis "Feeds" 0 --> 600
+    line [376, 457, 458, 517, 519, 519, 539]
+```
 
 ## Data URLs
 Download the full list in your preferred format, straight from your browser or any other project:
@@ -25,12 +35,14 @@ Every entry in the list has the following properties:
 | `src_name_long` | Long name of the source | `British Broadcasting Corporation` |
 | `name` | Name of the RSS feed | `Top Stories` |
 | `src_country` | [ISO 3166-1 alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) country code | `GBR` |
+| `date_added` | Date the feed was added to the list (`YYYY-MM-DD`) | `2019-04-11` |
 
 ## Contribute
 Contributions (adding, updating & deleting news sources) are welcome as pull requests.
 
 - Only pull requests that change `data/root.json` will be considered.
 - Please state where your information comes from, so it can be validated.
+- Give every new entry a `date_added` property with the date of your pull request (`YYYY-MM-DD`).
 
 Thank you!
 

@@ -9,6 +9,7 @@ const   fs = require('fs'),
 const   input_path = "./data/root.json",
         output_file_name="news_list",
         output_path="./data/",
+        history_path="./data/history.json",
         input_template_path="./docs/template.md",
         output_template_path="./README.md";
 
@@ -175,6 +176,55 @@ function generate_news_list_markdown(input_js){
 }
 
 /**
+ * Records today's feed count in the history file when it differs from the last recorded count.
+ * Several runs on the same day keep only the last count of that day.
+ * @param {Array} input_js Array of objects containing RSS news source information.
+ * @returns {Array} History entries ({date, feed_count}) sorted by date.
+ */
+function update_history(input_js){
+    let history = fs.existsSync(history_path) ? JSON.parse(fs.readFileSync(history_path,"utf-8")) : [],
+        today = new Date().toISOString().slice(0,10),
+        last = history[history.length-1];
+
+    if (!last || last.feed_count !== input_js.length) {
+        if (last && last.date === today) history.pop();
+        history.push({ date: today, feed_count: input_js.length });
+        fs.writeFileSync(history_path, JSON.stringify(history,null,2)+"\n");
+    }
+    return history;
+}
+
+/**
+ * Generates a Mermaid line chart (rendered natively by GitHub) of the number of feeds over time.
+ * @param {Array} history History entries ({date, feed_count}) sorted by date.
+ */
+function generate_growth_chart_markdown(history){
+    let max = Math.max(...history.map(h => h.feed_count)),
+        y_max = Math.ceil(max*1.1/100)*100;
+
+    return [
+        "```mermaid",
+        "xychart-beta",
+        "    x-axis [" + history.map(h => `"${h.date}"`).join(", ") + "]",
+        `    y-axis "Feeds" 0 --> ${y_max}`,
+        "    line [" + history.map(h => h.feed_count).join(", ") + "]",
+        "```"
+    ].join("\n");
+}
+
+/**
+ * Warns about entries without a date_added property, so they can be fixed before merging.
+ * @param {Array} input_js Array of objects containing RSS news source information.
+ */
+function check_date_added(input_js){
+    let missing = input_js.filter(s => !/^\d{4}-\d{2}-\d{2}$/.test(s.date_added || ""));
+    if (missing.length) {
+        console.warn(`Warning: ${missing.length} entries have no valid date_added (YYYY-MM-DD):`);
+        missing.forEach(s => console.warn(`  ${s.src_name_short} - ${s.name} (${s.URL})`));
+    }
+}
+
+/**
  * Processes an array of news sources to provide metrics and format into a readable documentation file.
  * @param {Array} input_js Array of objects containing RSS news source information.
  */
@@ -190,6 +240,7 @@ function generate_documentation(input_js){
             URL_count:URL_count,
             source_count:source_count,
             country_count:group_by_country(input_js).length,
+            growth_chart:generate_growth_chart_markdown(update_history(input_js)),
             country_overview:generate_country_overview_markdown(input_js),
             news_list:generate_news_list_markdown(input_js)
         })            
@@ -215,6 +266,7 @@ function get_metrics_from_list(input_js){
 fs.readFile(input_path,function(err,root_data){
     if(err)throw err;    
     let json_root_data =  JSON.parse(root_data);
+    check_date_added(json_root_data);
     generate_data_files(json_root_data);
     generate_documentation(json_root_data);
 });
