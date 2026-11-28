@@ -4310,5 +4310,1005 @@
     "name": "Latest",
     "src_country": "USA",
     "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://dohanews.co/feed/",
+    "src_name_short": "DohaNews",
+    "src_name_long": "Doha News",
+    "name": "All news",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.gulf-times.com/rssFeed/8",
+    "src_name_short": "GulfTimes",
+    "src_name_long": "Gulf Times",
+    "name": "Qatar",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.gulf-times.com/rssFeed/2",
+    "src_name_short": "GulfTimes",
+    "src_name_long": "Gulf Times",
+    "name": "Business",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.gulf-times.com/rssFeed/3",
+    "src_name_short": "GulfTimes",
+    "src_name_long": "Gulf Times",
+    "name": "Sport",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.gulf-times.com/rssFeed/6",
+    "src_name_short": "GulfTimes",
+    "src_name_long": "Gulf Times",
+    "name": "Region",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.gulf-times.com/rssFeed/9",
+    "src_name_short": "GulfTimes",
+    "src_name_long": "Gulf Times",
+    "name": "International",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.qatar-tribune.com/rssFeed/0",
+    "src_name_short": "QatarTribune",
+    "src_name_long": "Qatar Tribune",
+    "name": "Latest news",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.qatar-tribune.com/rssFeed/63",
+    "src_name_short": "QatarTribune",
+    "src_name_long": "Qatar Tribune",
+    "name": "Nation",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+    "src_name_short": "AlJazeeraArabic",
+    "src_name_long": "الجزيرة نت (Al Jazeera Arabic)",
+    "name": "أخبار (All news)",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://al-sharq.com/rss/latestNews",
+    "src_name_short": "AlSharq",
+    "src_name_long": "الشرق (Al-Sharq)",
+    "name": "آخر الأخبار (Latest news)",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://alarab.qa/rss/latestNews",
+    "src_name_short": "AlArab",
+    "src_name_long": "العرب (Al Arab)",
+    "name": "آخر الأخبار (Latest news)",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.lusailnews.net/rss/latestNews",
+    "src_name_short": "Lusail",
+    "src_name_long": "لوسيل (Lusail News)",
+    "name": "آخر الأخبار (Latest news)",
+    "src_country": "QAT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.japantimes.co.jp/feed/",
+    "src_name_short": "JapanTimes",
+    "src_name_long": "The Japan Times",
+    "name": "Latest articles",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://japantoday.com/feed",
+    "src_name_short": "JapanToday",
+    "src_name_long": "Japan Today",
+    "name": "All news",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://soranews24.com/feed/",
+    "src_name_short": "SoraNews24",
+    "src_name_long": "SoraNews24",
+    "name": "All news",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
+    "src_name_short": "Asahi",
+    "src_name_long": "朝日新聞 (Asahi Shimbun)",
+    "name": "ニュース (Headlines)",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://mainichi.jp/rss/etc/mainichi-flash.rss",
+    "src_name_short": "Mainichi",
+    "src_name_long": "毎日新聞 (Mainichi Shimbun)",
+    "name": "ニュース速報 (Breaking news)",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://mainichi.jp/rss/etc/opinion.rss",
+    "src_name_short": "Mainichi",
+    "src_name_long": "毎日新聞 (Mainichi Shimbun)",
+    "name": "社説・解説・コラム (Opinion)",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://mainichi.jp/rss/etc/mainichi-sports.rss",
+    "src_name_short": "Mainichi",
+    "src_name_long": "毎日新聞 (Mainichi Shimbun)",
+    "name": "スポーツ (Sports)",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml",
+    "src_name_short": "ITmedia",
+    "src_name_long": "ITmedia",
+    "name": "総合記事一覧 (All articles)",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+    "src_name_short": "ITmedia",
+    "src_name_long": "ITmedia",
+    "name": "ITmedia NEWS",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://gigazine.net/news/rss_2.0/",
+    "src_name_short": "GIGAZINE",
+    "src_name_long": "GIGAZINE",
+    "name": "News",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.nikkansports.com/baseball/atom.xml",
+    "src_name_short": "NikkanSports",
+    "src_name_long": "日刊スポーツ (Nikkan Sports)",
+    "name": "野球 (Baseball)",
+    "src_country": "JPN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://kyivindependent.com/news-archive/rss/",
+    "src_name_short": "KyivIndependent",
+    "src_name_long": "The Kyiv Independent",
+    "name": "News",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.kyivpost.com/feed",
+    "src_name_short": "KyivPost",
+    "src_name_long": "Kyiv Post",
+    "name": "All news",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://euromaidanpress.com/feed/",
+    "src_name_short": "EuromaidanPress",
+    "src_name_long": "Euromaidan Press",
+    "name": "All news",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.unian.ua/rss",
+    "src_name_short": "UNIAN",
+    "src_name_long": "УНІАН (UNIAN)",
+    "name": "Новини (All news)",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://news.liga.net/ua/all/rss.xml",
+    "src_name_short": "LIGA",
+    "src_name_long": "ЛІГА.net (LIGA.net)",
+    "name": "Новини (News)",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://biz.liga.net/ua/all/rss.xml",
+    "src_name_short": "LIGA",
+    "src_name_long": "ЛІГА.net (LIGA.net)",
+    "name": "Бізнес (Business)",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://finance.liga.net/ua/export/all/rss.xml",
+    "src_name_short": "LIGA",
+    "src_name_long": "ЛІГА.net (LIGA.net)",
+    "name": "Фінанси (Finance)",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://zn.ua/ukr/rss/full/",
+    "src_name_short": "ZN",
+    "src_name_long": "Дзеркало тижня (ZN.ua)",
+    "name": "Всі новини (All news)",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.rbc.ua/static/rss/all.ukr.rss.xml",
+    "src_name_short": "RBC-Ukraine",
+    "src_name_long": "РБК-Україна (RBC-Ukraine)",
+    "name": "Всі новини (All news)",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.ukrinform.net/rss/block-lastnews",
+    "src_name_short": "Ukrinform",
+    "src_name_long": "Ukrinform",
+    "name": "Latest news",
+    "src_country": "UKR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.b92.net/feed/",
+    "src_name_short": "B92",
+    "src_name_long": "B92",
+    "name": "Najnovije",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://n1info.rs/feed/",
+    "src_name_short": "N1",
+    "src_name_long": "N1 Srbija",
+    "name": "Najnovije",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.danas.rs/feed/",
+    "src_name_short": "Danas",
+    "src_name_long": "Danas",
+    "name": "Najnovije",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.politika.rs/rss/",
+    "src_name_short": "Politika",
+    "src_name_long": "Политика (Politika)",
+    "name": "Најновије (Latest)",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://nova.rs/feed/",
+    "src_name_short": "Nova",
+    "src_name_long": "Nova.rs",
+    "name": "Najnovije",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://insajder.net/feed.xml",
+    "src_name_short": "Insajder",
+    "src_name_long": "Insajder",
+    "name": "Najnovije vesti",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.cenzolovka.rs/feed/",
+    "src_name_short": "Cenzolovka",
+    "src_name_long": "Cenzolovka",
+    "name": "Najnovije",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://vreme.com/feed/",
+    "src_name_short": "Vreme",
+    "src_name_long": "Vreme",
+    "name": "Najnovije",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.juznevesti.com/feed/",
+    "src_name_short": "JuzneVesti",
+    "src_name_long": "Južne vesti",
+    "name": "Najnovije",
+    "src_country": "SRB",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
+    "src_name_short": "iDNES",
+    "src_name_long": "iDNES.cz",
+    "name": "Zpravodaj",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.novinky.cz/rss",
+    "src_name_short": "Novinky",
+    "src_name_long": "Novinky.cz",
+    "name": "Nejnovější",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://zpravy.aktualne.cz/rss/",
+    "src_name_short": "Aktualne",
+    "src_name_long": "Aktuálně.cz",
+    "name": "Zprávy",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.seznamzpravy.cz/rss",
+    "src_name_short": "SeznamZpravy",
+    "src_name_long": "Seznam Zprávy",
+    "name": "Nejnovější",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.denik.cz/rss/vse.xml",
+    "src_name_short": "Denik",
+    "src_name_long": "Deník.cz",
+    "name": "Vše",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://hn.cz/?m=rss",
+    "src_name_short": "HN",
+    "src_name_long": "Hospodářské noviny",
+    "name": "Vše",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.echo24.cz/rss/s",
+    "src_name_short": "Echo24",
+    "src_name_long": "Echo24",
+    "name": "Nejnovější",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.forum24.cz/feed",
+    "src_name_short": "Forum24",
+    "src_name_long": "FORUM 24",
+    "name": "Nejnovější",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://english.radio.cz/rcz-rss/en",
+    "src_name_short": "RadioPrague",
+    "src_name_long": "Radio Prague International",
+    "name": "Latest articles (English)",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.expats.cz/feed/",
+    "src_name_short": "Expats.cz",
+    "src_name_long": "Expats.cz",
+    "name": "Latest news",
+    "src_country": "CZE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://index.hu/24ora/rss/",
+    "src_name_short": "Index",
+    "src_name_long": "Index",
+    "name": "24 óra",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://444.hu/feed/",
+    "src_name_short": "444",
+    "src_name_long": "444",
+    "name": "Friss",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://hvg.hu/rss",
+    "src_name_short": "HVG",
+    "src_name_long": "HVG",
+    "name": "Friss",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://24.hu/feed/",
+    "src_name_short": "24.hu",
+    "src_name_long": "24.hu",
+    "name": "Friss",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.portfolio.hu/rss/all.xml",
+    "src_name_short": "Portfolio",
+    "src_name_long": "Portfolio.hu",
+    "name": "Összes hír",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://magyarnemzet.hu/publicapi/hu/rss/magyar_nemzet/articles",
+    "src_name_short": "MagyarNemzet",
+    "src_name_long": "Magyar Nemzet",
+    "name": "Friss",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.origo.hu/publicapi/hu/rss/origo/articles",
+    "src_name_short": "Origo",
+    "src_name_long": "Origo",
+    "name": "Friss",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://nepszava.hu/rss",
+    "src_name_short": "Nepszava",
+    "src_name_long": "Népszava",
+    "name": "Friss",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://dailynewshungary.com/feed/",
+    "src_name_short": "DailyNewsHungary",
+    "src_name_long": "Daily News Hungary",
+    "name": "All news",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://english.atlatszo.hu/feed/",
+    "src_name_short": "Atlatszo",
+    "src_name_long": "Átlátszó (English)",
+    "name": "All articles",
+    "src_country": "HUN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://hotnews.ro/feed",
+    "src_name_short": "HotNews",
+    "src_name_long": "HotNews.ro",
+    "name": "Ultimele știri",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.g4media.ro/feed",
+    "src_name_short": "G4Media",
+    "src_name_long": "G4Media.ro",
+    "name": "Ultimele știri",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://adevarul.ro/rss/index",
+    "src_name_short": "Adevarul",
+    "src_name_long": "Adevărul",
+    "name": "Ultimele știri",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.libertatea.ro/feed",
+    "src_name_short": "Libertatea",
+    "src_name_long": "Libertatea",
+    "name": "Ultimele știri",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://stirileprotv.ro/rss/",
+    "src_name_short": "StirileProTV",
+    "src_name_long": "Știrile ProTV",
+    "name": "Ultimele știri",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.mediafax.ro/feed",
+    "src_name_short": "Mediafax",
+    "src_name_long": "Mediafax",
+    "name": "Ultimele știri",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.zf.ro/rss",
+    "src_name_short": "ZF",
+    "src_name_long": "Ziarul Financiar",
+    "name": "Ultimele știri",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.euronews.ro/api/feed/toate-stirile",
+    "src_name_short": "EuronewsRomania",
+    "src_name_long": "Euronews România",
+    "name": "Toate știrile",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://recorder.ro/feed/",
+    "src_name_short": "Recorder",
+    "src_name_long": "Recorder",
+    "name": "Toate",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.edupedu.ro/feed/",
+    "src_name_short": "Edupedu",
+    "src_name_long": "Edupedu.ro",
+    "name": "Toate",
+    "src_country": "ROU",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.dn.pt/feed/",
+    "src_name_short": "DN",
+    "src_name_long": "Diário de Notícias",
+    "name": "Últimas",
+    "src_country": "PRT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.cmjornal.pt/rss",
+    "src_name_short": "CM",
+    "src_name_long": "Correio da Manhã",
+    "name": "Últimas",
+    "src_country": "PRT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://eco.sapo.pt/feed/",
+    "src_name_short": "ECO",
+    "src_name_long": "ECO",
+    "name": "Últimas",
+    "src_country": "PRT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.jornaldenegocios.pt/rss",
+    "src_name_short": "JornalDeNegocios",
+    "src_name_long": "Jornal de Negócios",
+    "name": "Últimas",
+    "src_country": "PRT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.sabado.pt/rss",
+    "src_name_short": "Sabado",
+    "src_name_long": "Sábado",
+    "name": "Últimas",
+    "src_country": "PRT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.noticiasaominuto.com/rss/ultima-hora",
+    "src_name_short": "NoticiasAoMinuto",
+    "src_name_long": "Notícias ao Minuto",
+    "name": "Última hora",
+    "src_country": "PRT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.theportugalnews.com/rss",
+    "src_name_short": "ThePortugalNews",
+    "src_name_long": "The Portugal News",
+    "name": "All news",
+    "src_country": "PRT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.portugalresident.com/feed/",
+    "src_name_short": "PortugalResident",
+    "src_name_long": "Portugal Resident",
+    "name": "All news",
+    "src_country": "PRT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.polsatnews.pl/rss/wszystkie.xml",
+    "src_name_short": "PolsatNews",
+    "src_name_long": "Polsat News",
+    "name": "Wszystkie",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.polsatnews.pl/rss/polska.xml",
+    "src_name_short": "PolsatNews",
+    "src_name_long": "Polsat News",
+    "name": "Polska",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.polsatnews.pl/rss/swiat.xml",
+    "src_name_short": "PolsatNews",
+    "src_name_long": "Polsat News",
+    "name": "Świat",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.htm",
+    "src_name_short": "GazetaPl",
+    "src_name_long": "Gazeta.pl",
+    "name": "Wiadomości",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml",
+    "src_name_short": "Wyborcza",
+    "src_name_long": "Gazeta Wyborcza",
+    "name": "Najnowsze",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.money.pl/rss/rss.xml",
+    "src_name_short": "MoneyPl",
+    "src_name_long": "Money.pl",
+    "name": "Najnowsze",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://wydarzenia.interia.pl/feed",
+    "src_name_short": "Interia",
+    "src_name_long": "Interia",
+    "name": "Wydarzenia",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.wnp.pl/rss/serwis_rss.xml",
+    "src_name_short": "WNP",
+    "src_name_long": "wnp.pl",
+    "name": "Wszystkie",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://oko.press/feed/",
+    "src_name_short": "OKOpress",
+    "src_name_long": "OKO.press",
+    "name": "Najnowsze",
+    "src_country": "POL",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.is.fi/rss/tuoreimmat.xml",
+    "src_name_short": "IltaSanomat",
+    "src_name_long": "Ilta-Sanomat",
+    "name": "Tuoreimmat",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.iltalehti.fi/rss.xml",
+    "src_name_short": "Iltalehti",
+    "src_name_long": "Iltalehti",
+    "name": "Tuoreimmat",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.mtvuutiset.fi/api/feed/rss/mtv_uusimmat_100",
+    "src_name_short": "MTVUutiset",
+    "src_name_long": "MTV Uutiset",
+    "name": "Uusimmat",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://feeds.kauppalehti.fi/rss/main",
+    "src_name_short": "Kauppalehti",
+    "src_name_long": "Kauppalehti",
+    "name": "Pääuutiset",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://yle.fi/rss/t/18-34837/fi",
+    "src_name_short": "Yle",
+    "src_name_long": "Yleisradio",
+    "name": "Kotimaa",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://svenska.yle.fi/rss/senaste-nytt",
+    "src_name_short": "Yle",
+    "src_name_long": "Yleisradio",
+    "name": "Svenska Yle: Senaste nytt",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.hbl.fi/feeds/feed.xml",
+    "src_name_short": "HBL",
+    "src_name_long": "Hufvudstadsbladet",
+    "name": "Senaste",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.ts.fi/rss.xml",
+    "src_name_short": "TurunSanomat",
+    "src_name_long": "Turun Sanomat",
+    "name": "Etusivu",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.verkkouutiset.fi/feed/",
+    "src_name_short": "Verkkouutiset",
+    "src_name_long": "Verkkouutiset",
+    "name": "Uusimmat",
+    "src_country": "FIN",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.straitstimes.com/news/singapore/rss.xml",
+    "src_name_short": "StraitsTimes",
+    "src_name_long": "The Straits Times",
+    "name": "Singapore",
+    "src_country": "SGP",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.straitstimes.com/news/asia/rss.xml",
+    "src_name_short": "StraitsTimes",
+    "src_name_long": "The Straits Times",
+    "name": "Asia",
+    "src_country": "SGP",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.straitstimes.com/news/world/rss.xml",
+    "src_name_short": "StraitsTimes",
+    "src_name_long": "The Straits Times",
+    "name": "World",
+    "src_country": "SGP",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.businesstimes.com.sg/rss.xml",
+    "src_name_short": "BusinessTimes",
+    "src_name_long": "The Business Times",
+    "name": "Latest",
+    "src_country": "SGP",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://mothership.sg/feed/",
+    "src_name_short": "Mothership",
+    "src_name_long": "Mothership",
+    "name": "All news",
+    "src_country": "SGP",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://theindependent.sg/feed.xml",
+    "src_name_short": "TheIndependentSG",
+    "src_name_long": "The Independent Singapore",
+    "name": "All news",
+    "src_country": "SGP",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.techinasia.com/feed/",
+    "src_name_short": "TechInAsia",
+    "src_name_long": "Tech in Asia",
+    "name": "All articles",
+    "src_country": "SGP",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.dagbladet.no/rss/",
+    "src_name_short": "Dagbladet",
+    "src_name_long": "Dagbladet",
+    "name": "Siste",
+    "src_country": "NOR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://e24.no/rss",
+    "src_name_short": "E24",
+    "src_name_long": "E24",
+    "name": "Siste nytt",
+    "src_country": "NOR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.tv2.no/rss/nyheter",
+    "src_name_short": "TV2",
+    "src_name_long": "TV 2",
+    "name": "Nyheter",
+    "src_country": "NOR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://klassekampen.no/rss",
+    "src_name_short": "Klassekampen",
+    "src_name_long": "Klassekampen",
+    "name": "Siste saker",
+    "src_country": "NOR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.adressa.no/rss",
+    "src_name_short": "Adresseavisen",
+    "src_name_long": "Adresseavisen",
+    "name": "Nyheter",
+    "src_country": "NOR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://feeds.thelocal.com/rss/builder/no",
+    "src_name_short": "TheLocalNO",
+    "src_name_long": "The Local Norway",
+    "name": "All news",
+    "src_country": "NOR",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://feeds.jp.dk/jp/seneste",
+    "src_name_short": "JyllandsPosten",
+    "src_name_long": "Jyllands-Posten",
+    "name": "Seneste",
+    "src_country": "DNK",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.berlingske.dk/content/rss",
+    "src_name_short": "Berlingske",
+    "src_name_long": "Berlingske",
+    "name": "Seneste",
+    "src_country": "DNK",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.information.dk/feed",
+    "src_name_short": "Information",
+    "src_name_long": "Dagbladet Information",
+    "name": "Nyheder",
+    "src_country": "DNK",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://borsen.dk/rss",
+    "src_name_short": "Borsen",
+    "src_name_long": "Børsen",
+    "name": "Seneste nyt",
+    "src_country": "DNK",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.altinget.dk/rss",
+    "src_name_short": "Altinget",
+    "src_name_long": "Altinget",
+    "name": "Seneste",
+    "src_country": "DNK",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://feeds.thelocal.com/rss/builder/dk",
+    "src_name_short": "TheLocalDK",
+    "src_name_long": "The Local Denmark",
+    "name": "All news",
+    "src_country": "DNK",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://feeds.expressen.se/nyheter/",
+    "src_name_short": "Expressen",
+    "src_name_long": "Expressen",
+    "name": "Nyheter",
+    "src_country": "SWE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.di.se/rss",
+    "src_name_short": "DI",
+    "src_name_long": "Dagens industri",
+    "name": "Senaste",
+    "src_country": "SWE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.sydsvenskan.se/feeds/feed.xml",
+    "src_name_short": "Sydsvenskan",
+    "src_name_long": "Sydsvenskan",
+    "name": "Senaste",
+    "src_country": "SWE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.etc.se/rss.xml",
+    "src_name_short": "ETC",
+    "src_name_long": "ETC",
+    "name": "Senaste",
+    "src_country": "SWE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://feeds.thelocal.com/rss/builder/se",
+    "src_name_short": "TheLocalSE",
+    "src_name_long": "The Local Sweden",
+    "name": "All news",
+    "src_country": "SWE",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://kurier.at/xml/rss",
+    "src_name_short": "Kurier",
+    "src_name_long": "Kurier",
+    "name": "Alle",
+    "src_country": "AUT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.kleinezeitung.at/rss/news",
+    "src_name_short": "KleineZeitung",
+    "src_name_long": "Kleine Zeitung",
+    "name": "Nachrichten",
+    "src_country": "AUT",
+    "date_added": "2026-11-28"
+  },
+  {
+    "URL": "https://www.wienerzeitung.at/rss.xml",
+    "src_name_short": "WienerZeitung",
+    "src_name_long": "Wiener Zeitung",
+    "name": "Alle",
+    "src_country": "AUT",
+    "date_added": "2026-11-28"
   }
 ]

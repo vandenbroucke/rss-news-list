@@ -1,7 +1,7 @@
 # RSS-news-list (Open Data)
 A carefully curated list of news sources that provide [RSS](https://en.wikipedia.org/wiki/RSS) news feeds.
 
-> Currently the list contains **539** feed URLs from **131** distinct news sources in **28** countries, and **you can help** to add even more!
+> Currently the list contains **664** feed URLs from **239** distinct news sources in **28** countries, and **you can help** to add even more!
 
 **Contents:** [Growth](#growth) · [Data URLs](#data-urls) · [Data properties](#data-properties) · [Contribute](#contribute) · [News list](#news-list)
 
@@ -11,8 +11,8 @@ Number of feed URLs in the list over time:
 ```mermaid
 xychart-beta
     x-axis ["2019-04-11", "2019-07-29", "2026-10-12", "2026-10-21", "2026-10-24", "2026-11-08", "2026-11-28"]
-    y-axis "Feeds" 0 --> 600
-    line [376, 457, 458, 517, 519, 519, 539]
+    y-axis "Feeds" 0 --> 800
+    line [376, 457, 458, 517, 519, 519, 664]
 ```
 
 ## Data URLs
@@ -52,31 +52,31 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Country | Sources | Feeds |
 |---------|--------:|------:|
 | [🇦🇺 Australia (AUS)](#-australia-aus) | 1 | 13 |
-| [🇦🇹 Austria (AUT)](#-austria-aut) | 3 | 9 |
+| [🇦🇹 Austria (AUT)](#-austria-aut) | 6 | 12 |
 | [🇧🇪 Belgium (BEL)](#-belgium-bel) | 9 | 10 |
 | [🇨🇦 Canada (CAN)](#-canada-can) | 2 | 10 |
-| [🇨🇿 Czechia (CZE)](#-czechia-cze) | 2 | 2 |
-| [🇩🇰 Denmark (DNK)](#-denmark-dnk) | 2 | 6 |
-| [🇫🇮 Finland (FIN)](#-finland-fin) | 2 | 3 |
+| [🇨🇿 Czechia (CZE)](#-czechia-cze) | 12 | 12 |
+| [🇩🇰 Denmark (DNK)](#-denmark-dnk) | 8 | 12 |
+| [🇫🇮 Finland (FIN)](#-finland-fin) | 9 | 12 |
 | [🇫🇷 France (FRA)](#-france-fra) | 10 | 46 |
 | [🇩🇪 Germany (DEU)](#-germany-deu) | 10 | 54 |
-| [🇭🇺 Hungary (HUN)](#-hungary-hun) | 2 | 2 |
+| [🇭🇺 Hungary (HUN)](#-hungary-hun) | 12 | 12 |
 | [🇮🇳 India (IND)](#-india-ind) | 1 | 19 |
 | [🇮🇪 Ireland (IRL)](#-ireland-irl) | 4 | 11 |
 | [🇮🇹 Italy (ITA)](#-italy-ita) | 3 | 16 |
-| [🇯🇵 Japan (JPN)](#-japan-jpn) | 1 | 1 |
+| [🇯🇵 Japan (JPN)](#-japan-jpn) | 9 | 12 |
 | [🇳🇱 Netherlands (NLD)](#-netherlands-nld) | 7 | 19 |
-| [🇳🇴 Norway (NOR)](#-norway-nor) | 3 | 6 |
-| [🇵🇱 Poland (POL)](#-poland-pol) | 3 | 3 |
-| [🇵🇹 Portugal (PRT)](#-portugal-prt) | 3 | 3 |
-| [🇶🇦 Qatar (QAT)](#-qatar-qat) | 1 | 1 |
-| [🇷🇴 Romania (ROU)](#-romania-rou) | 2 | 2 |
-| [🇷🇸 Serbia (SRB)](#-serbia-srb) | 1 | 1 |
-| [🇸🇬 Singapore (SGP)](#-singapore-sgp) | 1 | 6 |
+| [🇳🇴 Norway (NOR)](#-norway-nor) | 9 | 12 |
+| [🇵🇱 Poland (POL)](#-poland-pol) | 10 | 12 |
+| [🇵🇹 Portugal (PRT)](#-portugal-prt) | 11 | 11 |
+| [🇶🇦 Qatar (QAT)](#-qatar-qat) | 8 | 13 |
+| [🇷🇴 Romania (ROU)](#-romania-rou) | 12 | 12 |
+| [🇷🇸 Serbia (SRB)](#-serbia-srb) | 10 | 10 |
+| [🇸🇬 Singapore (SGP)](#-singapore-sgp) | 6 | 13 |
 | [🇪🇸 Spain (ESP)](#-spain-esp) | 6 | 25 |
-| [🇸🇪 Sweden (SWE)](#-sweden-swe) | 4 | 7 |
+| [🇸🇪 Sweden (SWE)](#-sweden-swe) | 9 | 12 |
 | [🇨🇭 Switzerland (CHE)](#-switzerland-che) | 3 | 11 |
-| [🇺🇦 Ukraine (UKR)](#-ukraine-ukr) | 1 | 1 |
+| [🇺🇦 Ukraine (UKR)](#-ukraine-ukr) | 9 | 11 |
 | [🇬🇧 United Kingdom (GBR)](#-united-kingdom-gbr) | 8 | 113 |
 | [🇺🇸 United States (USA)](#-united-states-usa) | 36 | 139 |
 
@@ -135,6 +135,33 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Feed | URL |
 |------|-----|
 | Alle | https://www.diepresse.com/rss/ |
+
+</details>
+
+<details>
+<summary><b>Kurier</b> · Kurier (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Alle | https://kurier.at/xml/rss |
+
+</details>
+
+<details>
+<summary><b>KleineZeitung</b> · Kleine Zeitung (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nachrichten | https://www.kleinezeitung.at/rss/news |
+
+</details>
+
+<details>
+<summary><b>WienerZeitung</b> · Wiener Zeitung (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Alle | https://www.wienerzeitung.at/rss.xml |
 
 </details>
 
@@ -270,6 +297,96 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 
 </details>
 
+<details>
+<summary><b>iDNES</b> · iDNES.cz (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Zpravodaj | https://servis.idnes.cz/rss.aspx?c=zpravodaj |
+
+</details>
+
+<details>
+<summary><b>Novinky</b> · Novinky.cz (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nejnovější | https://www.novinky.cz/rss |
+
+</details>
+
+<details>
+<summary><b>Aktualne</b> · Aktuálně.cz (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Zprávy | https://zpravy.aktualne.cz/rss/ |
+
+</details>
+
+<details>
+<summary><b>SeznamZpravy</b> · Seznam Zprávy (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nejnovější | https://www.seznamzpravy.cz/rss |
+
+</details>
+
+<details>
+<summary><b>Denik</b> · Deník.cz (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Vše | https://www.denik.cz/rss/vse.xml |
+
+</details>
+
+<details>
+<summary><b>HN</b> · Hospodářské noviny (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Vše | https://hn.cz/?m=rss |
+
+</details>
+
+<details>
+<summary><b>Echo24</b> · Echo24 (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nejnovější | https://www.echo24.cz/rss/s |
+
+</details>
+
+<details>
+<summary><b>Forum24</b> · FORUM 24 (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nejnovější | https://www.forum24.cz/feed |
+
+</details>
+
+<details>
+<summary><b>RadioPrague</b> · Radio Prague International (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest articles (English) | https://english.radio.cz/rcz-rss/en |
+
+</details>
+
+<details>
+<summary><b>Expats.cz</b> · Expats.cz (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest news | https://www.expats.cz/feed/ |
+
+</details>
+
 ### 🇩🇰 Denmark (DNK)
 
 <details>
@@ -294,15 +411,71 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 
 </details>
 
+<details>
+<summary><b>JyllandsPosten</b> · Jyllands-Posten (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Seneste | https://feeds.jp.dk/jp/seneste |
+
+</details>
+
+<details>
+<summary><b>Berlingske</b> · Berlingske (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Seneste | https://www.berlingske.dk/content/rss |
+
+</details>
+
+<details>
+<summary><b>Information</b> · Dagbladet Information (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nyheder | https://www.information.dk/feed |
+
+</details>
+
+<details>
+<summary><b>Borsen</b> · Børsen (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Seneste nyt | https://borsen.dk/rss |
+
+</details>
+
+<details>
+<summary><b>Altinget</b> · Altinget (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Seneste | https://www.altinget.dk/rss |
+
+</details>
+
+<details>
+<summary><b>TheLocalDK</b> · The Local Denmark (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://feeds.thelocal.com/rss/builder/dk |
+
+</details>
+
 ### 🇫🇮 Finland (FIN)
 
 <details>
-<summary><b>Yle</b> · Yleisradio (2 feeds)</summary>
+<summary><b>Yle</b> · Yleisradio (4 feeds)</summary>
 
 | Feed | URL |
 |------|-----|
 | Pääuutiset | https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss |
 | News (English) | https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS |
+| Kotimaa | https://yle.fi/rss/t/18-34837/fi |
+| Svenska Yle: Senaste nytt | https://svenska.yle.fi/rss/senaste-nytt |
 
 </details>
 
@@ -312,6 +485,69 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Feed | URL |
 |------|-----|
 | Tuoreimmat | https://www.hs.fi/rss/tuoreimmat.xml |
+
+</details>
+
+<details>
+<summary><b>IltaSanomat</b> · Ilta-Sanomat (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Tuoreimmat | https://www.is.fi/rss/tuoreimmat.xml |
+
+</details>
+
+<details>
+<summary><b>Iltalehti</b> · Iltalehti (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Tuoreimmat | https://www.iltalehti.fi/rss.xml |
+
+</details>
+
+<details>
+<summary><b>MTVUutiset</b> · MTV Uutiset (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Uusimmat | https://www.mtvuutiset.fi/api/feed/rss/mtv_uusimmat_100 |
+
+</details>
+
+<details>
+<summary><b>Kauppalehti</b> · Kauppalehti (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Pääuutiset | https://feeds.kauppalehti.fi/rss/main |
+
+</details>
+
+<details>
+<summary><b>HBL</b> · Hufvudstadsbladet (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Senaste | https://www.hbl.fi/feeds/feed.xml |
+
+</details>
+
+<details>
+<summary><b>TurunSanomat</b> · Turun Sanomat (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Etusivu | https://www.ts.fi/rss.xml |
+
+</details>
+
+<details>
+<summary><b>Verkkouutiset</b> · Verkkouutiset (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Uusimmat | https://www.verkkouutiset.fi/feed/ |
 
 </details>
 
@@ -582,6 +818,15 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 ### 🇭🇺 Hungary (HUN)
 
 <details>
+<summary><b>444</b> · 444 (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Friss | https://444.hu/feed/ |
+
+</details>
+
+<details>
 <summary><b>HungaryToday</b> · Hungary Today (1 feed)</summary>
 
 | Feed | URL |
@@ -596,6 +841,87 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Feed | URL |
 |------|-----|
 | Friss | https://telex.hu/rss |
+
+</details>
+
+<details>
+<summary><b>Index</b> · Index (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| 24 óra | https://index.hu/24ora/rss/ |
+
+</details>
+
+<details>
+<summary><b>HVG</b> · HVG (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Friss | https://hvg.hu/rss |
+
+</details>
+
+<details>
+<summary><b>24.hu</b> · 24.hu (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Friss | https://24.hu/feed/ |
+
+</details>
+
+<details>
+<summary><b>Portfolio</b> · Portfolio.hu (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Összes hír | https://www.portfolio.hu/rss/all.xml |
+
+</details>
+
+<details>
+<summary><b>MagyarNemzet</b> · Magyar Nemzet (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Friss | https://magyarnemzet.hu/publicapi/hu/rss/magyar_nemzet/articles |
+
+</details>
+
+<details>
+<summary><b>Origo</b> · Origo (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Friss | https://www.origo.hu/publicapi/hu/rss/origo/articles |
+
+</details>
+
+<details>
+<summary><b>Nepszava</b> · Népszava (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Friss | https://nepszava.hu/rss |
+
+</details>
+
+<details>
+<summary><b>DailyNewsHungary</b> · Daily News Hungary (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://dailynewshungary.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>Atlatszo</b> · Átlátszó (English) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All articles | https://english.atlatszo.hu/feed/ |
 
 </details>
 
@@ -726,6 +1052,81 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 
 </details>
 
+<details>
+<summary><b>JapanTimes</b> · The Japan Times (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest articles | https://www.japantimes.co.jp/feed/ |
+
+</details>
+
+<details>
+<summary><b>JapanToday</b> · Japan Today (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://japantoday.com/feed |
+
+</details>
+
+<details>
+<summary><b>SoraNews24</b> · SoraNews24 (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://soranews24.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>Asahi</b> · 朝日新聞 (Asahi Shimbun) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| ニュース (Headlines) | https://www.asahi.com/rss/asahi/newsheadlines.rdf |
+
+</details>
+
+<details>
+<summary><b>Mainichi</b> · 毎日新聞 (Mainichi Shimbun) (3 feeds)</summary>
+
+| Feed | URL |
+|------|-----|
+| ニュース速報 (Breaking news) | https://mainichi.jp/rss/etc/mainichi-flash.rss |
+| 社説・解説・コラム (Opinion) | https://mainichi.jp/rss/etc/opinion.rss |
+| スポーツ (Sports) | https://mainichi.jp/rss/etc/mainichi-sports.rss |
+
+</details>
+
+<details>
+<summary><b>ITmedia</b> · ITmedia (2 feeds)</summary>
+
+| Feed | URL |
+|------|-----|
+| 総合記事一覧 (All articles) | https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml |
+| ITmedia NEWS | https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml |
+
+</details>
+
+<details>
+<summary><b>GIGAZINE</b> · GIGAZINE (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| News | https://gigazine.net/news/rss_2.0/ |
+
+</details>
+
+<details>
+<summary><b>NikkanSports</b> · 日刊スポーツ (Nikkan Sports) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| 野球 (Baseball) | https://www.nikkansports.com/baseball/atom.xml |
+
+</details>
+
 ### 🇳🇱 Netherlands (NLD)
 
 <details>
@@ -835,6 +1236,60 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 
 </details>
 
+<details>
+<summary><b>Dagbladet</b> · Dagbladet (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Siste | https://www.dagbladet.no/rss/ |
+
+</details>
+
+<details>
+<summary><b>E24</b> · E24 (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Siste nytt | https://e24.no/rss |
+
+</details>
+
+<details>
+<summary><b>TV2</b> · TV 2 (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nyheter | https://www.tv2.no/rss/nyheter |
+
+</details>
+
+<details>
+<summary><b>Klassekampen</b> · Klassekampen (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Siste saker | https://klassekampen.no/rss |
+
+</details>
+
+<details>
+<summary><b>Adresseavisen</b> · Adresseavisen (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nyheter | https://www.adressa.no/rss |
+
+</details>
+
+<details>
+<summary><b>TheLocalNO</b> · The Local Norway (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://feeds.thelocal.com/rss/builder/no |
+
+</details>
+
 ### 🇵🇱 Poland (POL)
 
 <details>
@@ -861,6 +1316,71 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Feed | URL |
 |------|-----|
 | Najnowsze | https://www.rp.pl/rss_main |
+
+</details>
+
+<details>
+<summary><b>PolsatNews</b> · Polsat News (3 feeds)</summary>
+
+| Feed | URL |
+|------|-----|
+| Wszystkie | https://www.polsatnews.pl/rss/wszystkie.xml |
+| Polska | https://www.polsatnews.pl/rss/polska.xml |
+| Świat | https://www.polsatnews.pl/rss/swiat.xml |
+
+</details>
+
+<details>
+<summary><b>GazetaPl</b> · Gazeta.pl (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Wiadomości | https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.htm |
+
+</details>
+
+<details>
+<summary><b>Wyborcza</b> · Gazeta Wyborcza (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnowsze | https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml |
+
+</details>
+
+<details>
+<summary><b>MoneyPl</b> · Money.pl (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnowsze | https://www.money.pl/rss/rss.xml |
+
+</details>
+
+<details>
+<summary><b>Interia</b> · Interia (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Wydarzenia | https://wydarzenia.interia.pl/feed |
+
+</details>
+
+<details>
+<summary><b>WNP</b> · wnp.pl (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Wszystkie | https://www.wnp.pl/rss/serwis_rss.xml |
+
+</details>
+
+<details>
+<summary><b>OKOpress</b> · OKO.press (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnowsze | https://oko.press/feed/ |
 
 </details>
 
@@ -893,6 +1413,78 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 
 </details>
 
+<details>
+<summary><b>DN</b> · Diário de Notícias (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Últimas | https://www.dn.pt/feed/ |
+
+</details>
+
+<details>
+<summary><b>CM</b> · Correio da Manhã (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Últimas | https://www.cmjornal.pt/rss |
+
+</details>
+
+<details>
+<summary><b>ECO</b> · ECO (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Últimas | https://eco.sapo.pt/feed/ |
+
+</details>
+
+<details>
+<summary><b>JornalDeNegocios</b> · Jornal de Negócios (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Últimas | https://www.jornaldenegocios.pt/rss |
+
+</details>
+
+<details>
+<summary><b>Sabado</b> · Sábado (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Últimas | https://www.sabado.pt/rss |
+
+</details>
+
+<details>
+<summary><b>NoticiasAoMinuto</b> · Notícias ao Minuto (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Última hora | https://www.noticiasaominuto.com/rss/ultima-hora |
+
+</details>
+
+<details>
+<summary><b>ThePortugalNews</b> · The Portugal News (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://www.theportugalnews.com/rss |
+
+</details>
+
+<details>
+<summary><b>PortugalResident</b> · Portugal Resident (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://www.portugalresident.com/feed/ |
+
+</details>
+
 ### 🇶🇦 Qatar (QAT)
 
 <details>
@@ -901,6 +1493,74 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Feed | URL |
 |------|-----|
 | All News | http://www.aljazeera.com/xml/rss/all.xml |
+
+</details>
+
+<details>
+<summary><b>DohaNews</b> · Doha News (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://dohanews.co/feed/ |
+
+</details>
+
+<details>
+<summary><b>GulfTimes</b> · Gulf Times (5 feeds)</summary>
+
+| Feed | URL |
+|------|-----|
+| Qatar | https://www.gulf-times.com/rssFeed/8 |
+| Business | https://www.gulf-times.com/rssFeed/2 |
+| Sport | https://www.gulf-times.com/rssFeed/3 |
+| Region | https://www.gulf-times.com/rssFeed/6 |
+| International | https://www.gulf-times.com/rssFeed/9 |
+
+</details>
+
+<details>
+<summary><b>QatarTribune</b> · Qatar Tribune (2 feeds)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest news | https://www.qatar-tribune.com/rssFeed/0 |
+| Nation | https://www.qatar-tribune.com/rssFeed/63 |
+
+</details>
+
+<details>
+<summary><b>AlJazeeraArabic</b> · الجزيرة نت (Al Jazeera Arabic) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| أخبار (All news) | https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9 |
+
+</details>
+
+<details>
+<summary><b>AlSharq</b> · الشرق (Al-Sharq) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| آخر الأخبار (Latest news) | https://al-sharq.com/rss/latestNews |
+
+</details>
+
+<details>
+<summary><b>AlArab</b> · العرب (Al Arab) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| آخر الأخبار (Latest news) | https://alarab.qa/rss/latestNews |
+
+</details>
+
+<details>
+<summary><b>Lusail</b> · لوسيل (Lusail News) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| آخر الأخبار (Latest news) | https://www.lusailnews.net/rss/latestNews |
 
 </details>
 
@@ -924,6 +1584,96 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 
 </details>
 
+<details>
+<summary><b>HotNews</b> · HotNews.ro (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Ultimele știri | https://hotnews.ro/feed |
+
+</details>
+
+<details>
+<summary><b>G4Media</b> · G4Media.ro (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Ultimele știri | https://www.g4media.ro/feed |
+
+</details>
+
+<details>
+<summary><b>Adevarul</b> · Adevărul (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Ultimele știri | https://adevarul.ro/rss/index |
+
+</details>
+
+<details>
+<summary><b>Libertatea</b> · Libertatea (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Ultimele știri | https://www.libertatea.ro/feed |
+
+</details>
+
+<details>
+<summary><b>StirileProTV</b> · Știrile ProTV (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Ultimele știri | https://stirileprotv.ro/rss/ |
+
+</details>
+
+<details>
+<summary><b>Mediafax</b> · Mediafax (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Ultimele știri | https://www.mediafax.ro/feed |
+
+</details>
+
+<details>
+<summary><b>ZF</b> · Ziarul Financiar (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Ultimele știri | https://www.zf.ro/rss |
+
+</details>
+
+<details>
+<summary><b>EuronewsRomania</b> · Euronews România (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Toate știrile | https://www.euronews.ro/api/feed/toate-stirile |
+
+</details>
+
+<details>
+<summary><b>Recorder</b> · Recorder (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Toate | https://recorder.ro/feed/ |
+
+</details>
+
+<details>
+<summary><b>Edupedu</b> · Edupedu.ro (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Toate | https://www.edupedu.ro/feed/ |
+
+</details>
+
 ### 🇷🇸 Serbia (SRB)
 
 <details>
@@ -932,6 +1682,87 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Feed | URL |
 |------|-----|
 | All news | https://balkaninsight.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>B92</b> · B92 (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnovije | https://www.b92.net/feed/ |
+
+</details>
+
+<details>
+<summary><b>N1</b> · N1 Srbija (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnovije | https://n1info.rs/feed/ |
+
+</details>
+
+<details>
+<summary><b>Danas</b> · Danas (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnovije | https://www.danas.rs/feed/ |
+
+</details>
+
+<details>
+<summary><b>Politika</b> · Политика (Politika) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Најновије (Latest) | https://www.politika.rs/rss/ |
+
+</details>
+
+<details>
+<summary><b>Nova</b> · Nova.rs (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnovije | https://nova.rs/feed/ |
+
+</details>
+
+<details>
+<summary><b>Insajder</b> · Insajder (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnovije vesti | https://insajder.net/feed.xml |
+
+</details>
+
+<details>
+<summary><b>Cenzolovka</b> · Cenzolovka (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnovije | https://www.cenzolovka.rs/feed/ |
+
+</details>
+
+<details>
+<summary><b>Vreme</b> · Vreme (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnovije | https://vreme.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>JuzneVesti</b> · Južne vesti (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Najnovije | https://www.juznevesti.com/feed/ |
 
 </details>
 
@@ -948,6 +1779,53 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Singapore | https://www.channelnewsasia.com/rssfeeds/8396082 |
 | Sport | https://www.channelnewsasia.com/rssfeeds/8395838 |
 | World | https://www.channelnewsasia.com/rssfeeds/8395884 |
+
+</details>
+
+<details>
+<summary><b>StraitsTimes</b> · The Straits Times (3 feeds)</summary>
+
+| Feed | URL |
+|------|-----|
+| Singapore | https://www.straitstimes.com/news/singapore/rss.xml |
+| Asia | https://www.straitstimes.com/news/asia/rss.xml |
+| World | https://www.straitstimes.com/news/world/rss.xml |
+
+</details>
+
+<details>
+<summary><b>BusinessTimes</b> · The Business Times (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest | https://www.businesstimes.com.sg/rss.xml |
+
+</details>
+
+<details>
+<summary><b>Mothership</b> · Mothership (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://mothership.sg/feed/ |
+
+</details>
+
+<details>
+<summary><b>TheIndependentSG</b> · The Independent Singapore (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://theindependent.sg/feed.xml |
+
+</details>
+
+<details>
+<summary><b>TechInAsia</b> · Tech in Asia (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All articles | https://www.techinasia.com/feed/ |
 
 </details>
 
@@ -1067,6 +1945,51 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 
 </details>
 
+<details>
+<summary><b>Expressen</b> · Expressen (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Nyheter | https://feeds.expressen.se/nyheter/ |
+
+</details>
+
+<details>
+<summary><b>DI</b> · Dagens industri (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Senaste | https://www.di.se/rss |
+
+</details>
+
+<details>
+<summary><b>Sydsvenskan</b> · Sydsvenskan (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Senaste | https://www.sydsvenskan.se/feeds/feed.xml |
+
+</details>
+
+<details>
+<summary><b>ETC</b> · ETC (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Senaste | https://www.etc.se/rss.xml |
+
+</details>
+
+<details>
+<summary><b>TheLocalSE</b> · The Local Sweden (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://feeds.thelocal.com/rss/builder/se |
+
+</details>
+
 ### 🇨🇭 Switzerland (CHE)
 
 <details>
@@ -1112,6 +2035,80 @@ Feeds are grouped by country, then by source. Click a source to expand its feeds
 | Feed | URL |
 |------|-----|
 | All news | https://www.pravda.com.ua/eng/rss/ |
+
+</details>
+
+<details>
+<summary><b>KyivIndependent</b> · The Kyiv Independent (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| News | https://kyivindependent.com/news-archive/rss/ |
+
+</details>
+
+<details>
+<summary><b>KyivPost</b> · Kyiv Post (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://www.kyivpost.com/feed |
+
+</details>
+
+<details>
+<summary><b>EuromaidanPress</b> · Euromaidan Press (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| All news | https://euromaidanpress.com/feed/ |
+
+</details>
+
+<details>
+<summary><b>UNIAN</b> · УНІАН (UNIAN) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Новини (All news) | https://www.unian.ua/rss |
+
+</details>
+
+<details>
+<summary><b>LIGA</b> · ЛІГА.net (LIGA.net) (3 feeds)</summary>
+
+| Feed | URL |
+|------|-----|
+| Новини (News) | https://news.liga.net/ua/all/rss.xml |
+| Бізнес (Business) | https://biz.liga.net/ua/all/rss.xml |
+| Фінанси (Finance) | https://finance.liga.net/ua/export/all/rss.xml |
+
+</details>
+
+<details>
+<summary><b>ZN</b> · Дзеркало тижня (ZN.ua) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Всі новини (All news) | https://zn.ua/ukr/rss/full/ |
+
+</details>
+
+<details>
+<summary><b>RBC-Ukraine</b> · РБК-Україна (RBC-Ukraine) (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Всі новини (All news) | https://www.rbc.ua/static/rss/all.ukr.rss.xml |
+
+</details>
+
+<details>
+<summary><b>Ukrinform</b> · Ukrinform (1 feed)</summary>
+
+| Feed | URL |
+|------|-----|
+| Latest news | https://www.ukrinform.net/rss/block-lastnews |
 
 </details>
 
