@@ -3631,5 +3631,145 @@
     "src_name_long": "La Gazette Crypto",
     "name": "Actualités crypto et blockchain",
     "src_country": "FRA"
+  },
+  {
+    "URL": "https://www.theatlantic.com/feed/all/",
+    "src_name_short": "The Atlantic",
+    "src_name_long": "The Atlantic",
+    "name": "All",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/",
+    "src_name_short": "Baltimore Banner",
+    "src_name_long": "The Baltimore Banner",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.axios.com/feeds/feed.rss",
+    "src_name_short": "Axios",
+    "src_name_long": "Axios",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://feeds.businessinsider.com/custom/all",
+    "src_name_short": "Business Insider",
+    "src_name_long": "Business Insider",
+    "name": "All",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.carbonbrief.org/feed/",
+    "src_name_short": "Carbon Brief",
+    "src_name_long": "Carbon Brief",
+    "name": "Latest",
+    "src_country": "GBR"
+  },
+  {
+    "URL": "https://www.courthousenews.com/feed/",
+    "src_name_short": "Courthouse News",
+    "src_name_long": "Courthouse News Service",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.fastcompany.com/latest/rss",
+    "src_name_short": "Fast Company",
+    "src_name_long": "Fast Company",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://grist.org/feed/",
+    "src_name_short": "Grist",
+    "src_name_long": "Grist",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://heatmap.news/feeds/feed.rss",
+    "src_name_short": "Heatmap",
+    "src_name_long": "Heatmap News",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://kffhealthnews.org/feed/",
+    "src_name_short": "KFF Health News",
+    "src_name_long": "KFF Health News",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.livescience.com/feeds.xml",
+    "src_name_short": "Live Science",
+    "src_name_long": "Live Science",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.niemanlab.org/feed/",
+    "src_name_short": "Nieman Lab",
+    "src_name_long": "Nieman Journalism Lab",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.propublica.org/feeds/propublica/main",
+    "src_name_short": "ProPublica",
+    "src_name_long": "ProPublica",
+    "name": "Main",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://reason.com/feed/",
+    "src_name_short": "Reason",
+    "src_name_long": "Reason",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.scotusblog.com/feed/",
+    "src_name_short": "SCOTUSblog",
+    "src_name_long": "SCOTUSblog",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://stateline.org/feed/",
+    "src_name_short": "Stateline",
+    "src_name_long": "Stateline",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.technologyreview.com/feed/",
+    "src_name_short": "MIT Technology Review",
+    "src_name_long": "MIT Technology Review",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://theintercept.com/feed/?rss",
+    "src_name_short": "The Intercept",
+    "src_name_long": "The Intercept",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://www.tomshardware.com/feeds.xml",
+    "src_name_short": "Tom's Hardware",
+    "src_name_long": "Tom's Hardware",
+    "name": "Latest",
+    "src_country": "USA"
+  },
+  {
+    "URL": "https://vtdigger.org/feed/",
+    "src_name_short": "VTDigger",
+    "src_name_long": "VTDigger",
+    "name": "Latest",
+    "src_country": "USA"
   }
 ]
