@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Tajikistan (TJK)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Tajikistan (TJK)" title="Tajikistan (TJK)">
+            <outline type="rss" text="Avesta - Latest" title="Avesta - Latest" xmlUrl="https://avesta.tj/feed/"/>
+            <outline type="rss" text="Khovar - Latest" title="Khovar - Latest" xmlUrl="https://khovar.tj/feed/"/>
+            <outline type="rss" text="Asia-Plus - Latest" title="Asia-Plus - Latest" xmlUrl="https://asiaplustj.info/ru/rss"/>
+            <outline type="rss" text="Asia-Plus - English" title="Asia-Plus - English" xmlUrl="https://asiaplustj.info/en/rss"/>
+        </outline>
+    </body>
+</opml>

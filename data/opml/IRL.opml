@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Ireland (IRL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Ireland (IRL)" title="Ireland (IRL)">
+            <outline type="rss" text="Breaking News - TopStories" title="Breaking News - TopStories" xmlUrl="https://feeds.breakingnews.ie/bntopstories"/>
+            <outline type="rss" text="Breaking News - Ireland" title="Breaking News - Ireland" xmlUrl="http://feeds.breakingnews.ie/bnireland"/>
+            <outline type="rss" text="Breaking News - World" title="Breaking News - World" xmlUrl="http://feeds.breakingnews.ie/bnworld"/>
+            <outline type="rss" text="Breaking News - Business" title="Breaking News - Business" xmlUrl="https://feeds.breakingnews.ie/bnbusiness"/>
+            <outline type="rss" text="Breaking News - #Discover" title="Breaking News - #Discover" xmlUrl="http://feeds.breakingnews.ie/bndiscover"/>
+            <outline type="rss" text="Raidió Teilifís Éireann - News" title="Raidió Teilifís Éireann - News" xmlUrl="https://www.rte.ie/feeds/rss/?index=/news/"/>
+            <outline type="rss" text="Raidió Teilifís Éireann - Sport" title="Raidió Teilifís Éireann - Sport" xmlUrl="https://www.rte.ie/feeds/rss/?index=/sport/"/>
+            <outline type="rss" text="Raidió Teilifís Éireann - Business" title="Raidió Teilifís Éireann - Business" xmlUrl="https://www.rte.ie/feeds/rss/?index=/news/business/"/>
+            <outline type="rss" text="Raidió Teilifís Éireann - Entertainment" title="Raidió Teilifís Éireann - Entertainment" xmlUrl="https://www.rte.ie/feeds/rss/?index=/entertainment/"/>
+            <outline type="rss" text="Irish Independent - All news" title="Irish Independent - All news" xmlUrl="https://www.independent.ie/rss"/>
+            <outline type="rss" text="Irish Examiner - Top news" title="Irish Examiner - Top news" xmlUrl="https://www.irishexaminer.com/feed/35-top_news.xml"/>
+        </outline>
+    </body>
+</opml>

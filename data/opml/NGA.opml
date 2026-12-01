@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Nigeria (NGA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Nigeria (NGA)" title="Nigeria (NGA)">
+            <outline type="rss" text="Premium Times - Latest" title="Premium Times - Latest" xmlUrl="https://www.premiumtimesng.com/feed"/>
+            <outline type="rss" text="The Punch - Latest" title="The Punch - Latest" xmlUrl="https://punchng.com/feed/"/>
+            <outline type="rss" text="Vanguard - Latest" title="Vanguard - Latest" xmlUrl="https://www.vanguardngr.com/feed/"/>
+            <outline type="rss" text="Vanguard - Politics" title="Vanguard - Politics" xmlUrl="https://www.vanguardngr.com/category/politics/feed/"/>
+            <outline type="rss" text="Daily Trust - Latest" title="Daily Trust - Latest" xmlUrl="https://dailytrust.com/feed/"/>
+            <outline type="rss" text="BusinessDay - Latest" title="BusinessDay - Latest" xmlUrl="https://businessday.ng/feed/"/>
+            <outline type="rss" text="ThisDay - Latest" title="ThisDay - Latest" xmlUrl="https://www.thisdaylive.com/feed/"/>
+            <outline type="rss" text="Daily Post - Latest" title="Daily Post - Latest" xmlUrl="https://dailypost.ng/feed/"/>
+            <outline type="rss" text="Channels Television - Latest" title="Channels Television - Latest" xmlUrl="https://www.channelstv.com/feed/"/>
+            <outline type="rss" text="Nairametrics - Latest" title="Nairametrics - Latest" xmlUrl="https://nairametrics.com/feed/"/>
+            <outline type="rss" text="Leadership - Latest" title="Leadership - Latest" xmlUrl="https://leadership.ng/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Costa Rica (CRI)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Costa Rica (CRI)" title="Costa Rica (CRI)">
+            <outline type="rss" text="The Tico Times - Latest" title="The Tico Times - Latest" xmlUrl="https://ticotimes.net/feed"/>
+            <outline type="rss" text="La Nación - Latest" title="La Nación - Latest" xmlUrl="https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Semanario Universidad - Latest" title="Semanario Universidad - Latest" xmlUrl="https://semanariouniversidad.com/feed/"/>
+            <outline type="rss" text="Q Costa Rica - Latest" title="Q Costa Rica - Latest" xmlUrl="https://qcostarica.com/feed/"/>
+            <outline type="rss" text="El Financiero - Latest" title="El Financiero - Latest" xmlUrl="https://www.elfinancierocr.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Delfino.cr - Latest" title="Delfino.cr - Latest" xmlUrl="https://delfino.cr/feed"/>
+            <outline type="rss" text="La Teja - Latest" title="La Teja - Latest" xmlUrl="https://www.lateja.cr/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="El Mundo CR - Latest" title="El Mundo CR - Latest" xmlUrl="https://www.elmundo.cr/feed/"/>
+            <outline type="rss" text="El Observador - Latest" title="El Observador - Latest" xmlUrl="https://observador.cr/feed/"/>
+            <outline type="rss" text="AM Prensa - Latest" title="AM Prensa - Latest" xmlUrl="https://amprensa.com/feed/"/>
+        </outline>
+    </body>
+</opml>

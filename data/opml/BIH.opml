@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Bosnia and Herzegovina (BIH)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Bosnia and Herzegovina (BIH)" title="Bosnia and Herzegovina (BIH)">
+            <outline type="rss" text="Sarajevo Times - Latest" title="Sarajevo Times - Latest" xmlUrl="https://sarajevotimes.com/feed/"/>
+            <outline type="rss" text="Dnevni avaz - Latest" title="Dnevni avaz - Latest" xmlUrl="https://avaz.ba/rss"/>
+            <outline type="rss" text="N1 Bosna i Hercegovina - Latest" title="N1 Bosna i Hercegovina - Latest" xmlUrl="https://n1info.ba/feed/"/>
+            <outline type="rss" text="Istraga.ba - Latest" title="Istraga.ba - Latest" xmlUrl="https://istraga.ba/feed/"/>
+            <outline type="rss" text="Faktor.ba - Latest" title="Faktor.ba - Latest" xmlUrl="https://faktor.ba/rss"/>
+            <outline type="rss" text="Radio Sarajevo - Latest" title="Radio Sarajevo - Latest" xmlUrl="https://radiosarajevo.ba/rss"/>
+            <outline type="rss" text="Fokus.ba - Latest" title="Fokus.ba - Latest" xmlUrl="https://www.fokus.ba/feed/"/>
+            <outline type="rss" text="Capital.ba - Latest" title="Capital.ba - Latest" xmlUrl="https://www.capital.ba/feed/"/>
+        </outline>
+    </body>
+</opml>

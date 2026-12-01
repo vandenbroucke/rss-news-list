@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Iran (IRN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Iran (IRN)" title="Iran (IRN)">
+            <outline type="rss" text="Mehr News Agency - English" title="Mehr News Agency - English" xmlUrl="https://en.mehrnews.com/rss"/>
+            <outline type="rss" text="Mehr News Agency - Latest" title="Mehr News Agency - Latest" xmlUrl="https://www.mehrnews.com/rss"/>
+            <outline type="rss" text="Tehran Times - Latest" title="Tehran Times - Latest" xmlUrl="https://www.tehrantimes.com/rss"/>
+            <outline type="rss" text="Islamic Republic News Agency - Latest" title="Islamic Republic News Agency - Latest" xmlUrl="https://www.irna.ir/rss"/>
+            <outline type="rss" text="Islamic Republic News Agency - English" title="Islamic Republic News Agency - English" xmlUrl="https://en.irna.ir/rss"/>
+            <outline type="rss" text="Iranian Students&apos; News Agency - English" title="Iranian Students&apos; News Agency - English" xmlUrl="https://en.isna.ir/rss"/>
+            <outline type="rss" text="Hamshahri - Latest" title="Hamshahri - Latest" xmlUrl="https://www.hamshahrionline.ir/rss"/>
+            <outline type="rss" text="Khabar Online - Latest" title="Khabar Online - Latest" xmlUrl="https://www.khabaronline.ir/rss"/>
+            <outline type="rss" text="Donya-e-Eqtesad - Latest" title="Donya-e-Eqtesad - Latest" xmlUrl="https://donya-e-eqtesad.com/fa/feeds/"/>
+        </outline>
+    </body>
+</opml>

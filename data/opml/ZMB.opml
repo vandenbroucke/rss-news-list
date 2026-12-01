@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Zambia (ZMB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Zambia (ZMB)" title="Zambia (ZMB)">
+            <outline type="rss" text="Lusaka Times - Latest" title="Lusaka Times - Latest" xmlUrl="https://www.lusakatimes.com/feed/"/>
+            <outline type="rss" text="Zambian Observer - Latest" title="Zambian Observer - Latest" xmlUrl="https://zambianobserver.com/feed/"/>
+            <outline type="rss" text="News Diggers! - Latest" title="News Diggers! - Latest" xmlUrl="https://diggers.news/feed"/>
+            <outline type="rss" text="Mwebantu - Latest" title="Mwebantu - Latest" xmlUrl="https://www.mwebantu.com/feed/"/>
+            <outline type="rss" text="Zambia Monitor - Latest" title="Zambia Monitor - Latest" xmlUrl="https://www.zambiamonitor.com/feed/"/>
+            <outline type="rss" text="Zambian Eye - Latest" title="Zambian Eye - Latest" xmlUrl="https://zambianeye.com/feed/"/>
+            <outline type="rss" text="Zambian Business Times - Latest" title="Zambian Business Times - Latest" xmlUrl="https://zambianbusinesstimes.com/feed/"/>
+        </outline>
+    </body>
+</opml>

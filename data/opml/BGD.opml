@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Bangladesh (BGD)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Bangladesh (BGD)" title="Bangladesh (BGD)">
+            <outline type="rss" text="Prothom Alo - Latest" title="Prothom Alo - Latest" xmlUrl="https://www.prothomalo.com/stories.rss"/>
+            <outline type="rss" text="Prothom Alo - English" title="Prothom Alo - English" xmlUrl="https://en.prothomalo.com/stories.rss"/>
+            <outline type="rss" text="Bangla Tribune - Latest" title="Bangla Tribune - Latest" xmlUrl="https://www.banglatribune.com/feed/"/>
+            <outline type="rss" text="The Daily Star - Bangladesh" title="The Daily Star - Bangladesh" xmlUrl="https://www.thedailystar.net/news/bangladesh/rss.xml"/>
+            <outline type="rss" text="Jagonews24 - Latest" title="Jagonews24 - Latest" xmlUrl="https://www.jagonews24.com/rss/rss.xml"/>
+            <outline type="rss" text="Dhaka Post - Latest" title="Dhaka Post - Latest" xmlUrl="https://www.dhakapost.com/rss/rss.xml"/>
+            <outline type="rss" text="The Daily Star - Business" title="The Daily Star - Business" xmlUrl="https://www.thedailystar.net/business/rss.xml"/>
+            <outline type="rss" text="The Daily Star - Opinion" title="The Daily Star - Opinion" xmlUrl="https://www.thedailystar.net/opinion/rss.xml"/>
+        </outline>
+    </body>
+</opml>

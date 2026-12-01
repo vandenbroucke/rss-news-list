@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Liberia (LBR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Liberia (LBR)" title="Liberia (LBR)">
+            <outline type="rss" text="FrontPage Africa - Latest" title="FrontPage Africa - Latest" xmlUrl="https://frontpageafricaonline.com/feed/"/>
+            <outline type="rss" text="The Analyst - Latest" title="The Analyst - Latest" xmlUrl="https://analystliberiaonline.com/feed/"/>
+            <outline type="rss" text="GNN Liberia - Latest" title="GNN Liberia - Latest" xmlUrl="https://gnnliberia.com/feed/"/>
+            <outline type="rss" text="Smart News Liberia - Latest" title="Smart News Liberia - Latest" xmlUrl="https://smartnewsliberia.com/feed/"/>
+            <outline type="rss" text="The Liberian Investigator - Latest" title="The Liberian Investigator - Latest" xmlUrl="https://liberianinvestigator.com/feed/"/>
+            <outline type="rss" text="The New Dawn - Latest" title="The New Dawn - Latest" xmlUrl="https://thenewdawnliberia.com/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Japan (JPN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Japan (JPN)" title="Japan (JPN)">
+            <outline type="rss" text="情報の灯台 (Joho no Todai) - All posts (Japanese; short excerpts)" title="情報の灯台 (Joho no Todai) - All posts (Japanese; short excerpts)" xmlUrl="https://joho-todai.com/pinterest-rss/"/>
+            <outline type="rss" text="The Japan Times - Latest articles" title="The Japan Times - Latest articles" xmlUrl="https://www.japantimes.co.jp/feed/"/>
+            <outline type="rss" text="Japan Today - All news" title="Japan Today - All news" xmlUrl="https://japantoday.com/feed"/>
+            <outline type="rss" text="SoraNews24 - All news" title="SoraNews24 - All news" xmlUrl="https://soranews24.com/feed/"/>
+            <outline type="rss" text="朝日新聞 (Asahi Shimbun) - ニュース (Headlines)" title="朝日新聞 (Asahi Shimbun) - ニュース (Headlines)" xmlUrl="https://www.asahi.com/rss/asahi/newsheadlines.rdf"/>
+            <outline type="rss" text="毎日新聞 (Mainichi Shimbun) - ニュース速報 (Breaking news)" title="毎日新聞 (Mainichi Shimbun) - ニュース速報 (Breaking news)" xmlUrl="https://mainichi.jp/rss/etc/mainichi-flash.rss"/>
+            <outline type="rss" text="毎日新聞 (Mainichi Shimbun) - 社説・解説・コラム (Opinion)" title="毎日新聞 (Mainichi Shimbun) - 社説・解説・コラム (Opinion)" xmlUrl="https://mainichi.jp/rss/etc/opinion.rss"/>
+            <outline type="rss" text="毎日新聞 (Mainichi Shimbun) - スポーツ (Sports)" title="毎日新聞 (Mainichi Shimbun) - スポーツ (Sports)" xmlUrl="https://mainichi.jp/rss/etc/mainichi-sports.rss"/>
+            <outline type="rss" text="ITmedia - 総合記事一覧 (All articles)" title="ITmedia - 総合記事一覧 (All articles)" xmlUrl="https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml"/>
+            <outline type="rss" text="ITmedia - ITmedia NEWS" title="ITmedia - ITmedia NEWS" xmlUrl="https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml"/>
+            <outline type="rss" text="GIGAZINE - News" title="GIGAZINE - News" xmlUrl="https://gigazine.net/news/rss_2.0/"/>
+            <outline type="rss" text="日刊スポーツ (Nikkan Sports) - 野球 (Baseball)" title="日刊スポーツ (Nikkan Sports) - 野球 (Baseball)" xmlUrl="https://www.nikkansports.com/baseball/atom.xml"/>
+        </outline>
+    </body>
+</opml>

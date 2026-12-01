@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Madagascar (MDG)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Madagascar (MDG)" title="Madagascar (MDG)">
+            <outline type="rss" text="Midi Madagasikara - Latest" title="Midi Madagasikara - Latest" xmlUrl="https://midi-madagasikara.mg/feed/"/>
+            <outline type="rss" text="Madagascar Tribune - Latest" title="Madagascar Tribune - Latest" xmlUrl="https://www.madagascar-tribune.com/spip.php?page=backend"/>
+            <outline type="rss" text="2424.mg - Latest" title="2424.mg - Latest" xmlUrl="https://www.2424.mg/feed/"/>
+            <outline type="rss" text="NewsMada - Latest" title="NewsMada - Latest" xmlUrl="https://newsmada.com/feed/"/>
+            <outline type="rss" text="Les Nouvelles - Latest" title="Les Nouvelles - Latest" xmlUrl="https://www.newsmada.com/category/les-nouvelles/feed/"/>
+        </outline>
+    </body>
+</opml>

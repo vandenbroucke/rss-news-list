@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from South Korea (KOR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="South Korea (KOR)" title="South Korea (KOR)">
+            <outline type="rss" text="The Korea Times - Latest" title="The Korea Times - Latest" xmlUrl="https://feed.koreatimes.co.kr/k/allnews.xml"/>
+            <outline type="rss" text="KBS World - English" title="KBS World - English" xmlUrl="https://world.kbs.co.kr/rss/rss_news.htm?lang=e"/>
+            <outline type="rss" text="Chosun Ilbo - Latest" title="Chosun Ilbo - Latest" xmlUrl="https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Maeil Business Newspaper - Latest" title="Maeil Business Newspaper - Latest" xmlUrl="https://www.mk.co.kr/rss/30000001/"/>
+            <outline type="rss" text="Yonhap News Agency - English" title="Yonhap News Agency - English" xmlUrl="https://en.yna.co.kr/RSS/news.xml"/>
+            <outline type="rss" text="The Korea Herald - Latest" title="The Korea Herald - Latest" xmlUrl="https://www.koreaherald.com/rss/newsAll"/>
+            <outline type="rss" text="Yonhap News Agency - Latest" title="Yonhap News Agency - Latest" xmlUrl="https://www.yna.co.kr/rss/news.xml"/>
+            <outline type="rss" text="SBS News - Politics" title="SBS News - Politics" xmlUrl="https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01"/>
+            <outline type="rss" text="Kyunghyang Shinmun - Latest" title="Kyunghyang Shinmun - Latest" xmlUrl="https://www.khan.co.kr/rss/rssdata/total_news.xml"/>
+            <outline type="rss" text="Dong-A Ilbo - Latest" title="Dong-A Ilbo - Latest" xmlUrl="https://rss.donga.com/total.xml"/>
+        </outline>
+    </body>
+</opml>

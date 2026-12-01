@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Mauritania (MRT)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Mauritania (MRT)" title="Mauritania (MRT)">
+            <outline type="rss" text="Alakhbar - Latest" title="Alakhbar - Latest" xmlUrl="https://alakhbar.info/rss"/>
+            <outline type="rss" text="Sahara Médias - Latest" title="Sahara Médias - Latest" xmlUrl="https://saharamedias.net/feed/"/>
+            <outline type="rss" text="Le Calame - Latest" title="Le Calame - Latest" xmlUrl="https://lecalame.info/rss.xml"/>
+            <outline type="rss" text="Kassataya - Latest" title="Kassataya - Latest" xmlUrl="https://kassataya.com/feed/"/>
+            <outline type="rss" text="Le Quotidien de Nouakchott - Latest" title="Le Quotidien de Nouakchott - Latest" xmlUrl="https://lequotidien.mr/feed"/>
+            <outline type="rss" text="Rapide Info - Latest" title="Rapide Info - Latest" xmlUrl="https://rapideinfo.mr/feed"/>
+        </outline>
+    </body>
+</opml>

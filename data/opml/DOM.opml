@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Dominican Republic (DOM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Dominican Republic (DOM)" title="Dominican Republic (DOM)">
+            <outline type="rss" text="Diario Libre - Front page" title="Diario Libre - Front page" xmlUrl="https://www.diariolibre.com/rss/portada.xml"/>
+            <outline type="rss" text="El Nuevo Diario - Latest" title="El Nuevo Diario - Latest" xmlUrl="https://elnuevodiario.com.do/feed/"/>
+            <outline type="rss" text="N Digital - Latest" title="N Digital - Latest" xmlUrl="https://n.com.do/feed/"/>
+            <outline type="rss" text="CDN - Latest" title="CDN - Latest" xmlUrl="https://cdn.com.do/feed/"/>
+            <outline type="rss" text="El Dinero - Latest" title="El Dinero - Latest" xmlUrl="https://eldinero.com.do/feed/"/>
+            <outline type="rss" text="El Día - Latest" title="El Día - Latest" xmlUrl="https://eldia.com.do/feed/"/>
+            <outline type="rss" text="Noticias SIN - Latest" title="Noticias SIN - Latest" xmlUrl="https://noticiassin.com/feed/"/>
+            <outline type="rss" text="Dominican Today - Latest" title="Dominican Today - Latest" xmlUrl="https://dominicantoday.com/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Togo (TGO)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Togo (TGO)" title="Togo (TGO)">
+            <outline type="rss" text="iciLomé - Latest" title="iciLomé - Latest" xmlUrl="https://www.icilome.com/feed/"/>
+            <outline type="rss" text="27avril.com - Latest" title="27avril.com - Latest" xmlUrl="https://www.27avril.com/feed/"/>
+            <outline type="rss" text="Togo Actualité - Latest" title="Togo Actualité - Latest" xmlUrl="https://www.togoactualite.com/feed/"/>
+            <outline type="rss" text="Agence Togolaise de Presse - Latest" title="Agence Togolaise de Presse - Latest" xmlUrl="https://www.atop.tg/feed"/>
+            <outline type="rss" text="Togo Presse - Latest" title="Togo Presse - Latest" xmlUrl="https://togopresse.tg/feed"/>
+        </outline>
+    </body>
+</opml>

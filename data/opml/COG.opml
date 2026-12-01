@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Republic of the Congo (COG)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Republic of the Congo (COG)" title="Republic of the Congo (COG)">
+            <outline type="rss" text="Vox Congo - Latest" title="Vox Congo - Latest" xmlUrl="https://www.vox.cg/feed/"/>
+            <outline type="rss" text="Les Dépêches de Brazzaville - Latest" title="Les Dépêches de Brazzaville - Latest" xmlUrl="https://www.adiac-congo.com/rss.xml"/>
+            <outline type="rss" text="Journal de Brazza - Latest" title="Journal de Brazza - Latest" xmlUrl="https://www.journaldebrazza.com/feed"/>
+            <outline type="rss" text="Congopage - Latest" title="Congopage - Latest" xmlUrl="https://www.congopage.com/spip.php?page=backend"/>
+        </outline>
+    </body>
+</opml>

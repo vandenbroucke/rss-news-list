@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Oman (OMN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Oman (OMN)" title="Oman (OMN)">
+            <outline type="rss" text="Times of Oman - Latest" title="Times of Oman - Latest" xmlUrl="https://timesofoman.com/feed"/>
+            <outline type="rss" text="Al Roya - Latest" title="Al Roya - Latest" xmlUrl="https://alroya.om/rss"/>
+            <outline type="rss" text="The Arabian Stories - Latest" title="The Arabian Stories - Latest" xmlUrl="https://www.thearabianstories.com/feed/"/>
+        </outline>
+    </body>
+</opml>

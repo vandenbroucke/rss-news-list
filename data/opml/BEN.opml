@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Benin (BEN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Benin (BEN)" title="Benin (BEN)">
+            <outline type="rss" text="La Nouvelle Tribune - Latest" title="La Nouvelle Tribune - Latest" xmlUrl="https://lanouvelletribune.info/feed/"/>
+            <outline type="rss" text="24 Heures au Bénin - Latest" title="24 Heures au Bénin - Latest" xmlUrl="https://www.24haubenin.info/spip.php?page=backend"/>
+            <outline type="rss" text="Bénin Web TV - Latest" title="Bénin Web TV - Latest" xmlUrl="https://beninwebtv.com/feed/"/>
+            <outline type="rss" text="Fraternité - Latest" title="Fraternité - Latest" xmlUrl="https://fraternitebj.info/feed"/>
+            <outline type="rss" text="Matin Libre - Latest" title="Matin Libre - Latest" xmlUrl="https://www.matinlibre.com/feed"/>
+            <outline type="rss" text="Bénin Intelligent - Latest" title="Bénin Intelligent - Latest" xmlUrl="https://beninintelligent.com/feed"/>
+        </outline>
+    </body>
+</opml>

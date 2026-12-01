@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Bulgaria (BGR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Bulgaria (BGR)" title="Bulgaria (BGR)">
+            <outline type="rss" text="Novinite - Latest" title="Novinite - Latest" xmlUrl="https://www.novinite.com/services/news_rdf.php"/>
+            <outline type="rss" text="Mediapool - Latest" title="Mediapool - Latest" xmlUrl="https://www.mediapool.bg/rss/"/>
+            <outline type="rss" text="Dnevnik - Latest" title="Dnevnik - Latest" xmlUrl="https://www.dnevnik.bg/rss/"/>
+            <outline type="rss" text="24 Chasa - Latest" title="24 Chasa - Latest" xmlUrl="https://www.24chasa.bg/rss"/>
+            <outline type="rss" text="Bivol - Latest" title="Bivol - Latest" xmlUrl="https://bivol.bg/feed"/>
+            <outline type="rss" text="Fakti.bg - Latest" title="Fakti.bg - Latest" xmlUrl="https://fakti.bg/feed"/>
+            <outline type="rss" text="Club Z - Latest" title="Club Z - Latest" xmlUrl="https://clubz.bg/rss"/>
+            <outline type="rss" text="Vesti.bg - Latest" title="Vesti.bg - Latest" xmlUrl="https://www.vesti.bg/rss"/>
+            <outline type="rss" text="Capital - Latest" title="Capital - Latest" xmlUrl="https://www.capital.bg/rss/"/>
+            <outline type="rss" text="The Sofia Globe - Latest" title="The Sofia Globe - Latest" xmlUrl="https://sofiaglobe.com/feed/"/>
+        </outline>
+    </body>
+</opml>

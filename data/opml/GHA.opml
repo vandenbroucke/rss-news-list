@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Ghana (GHA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Ghana (GHA)" title="Ghana (GHA)">
+            <outline type="rss" text="Graphic Online - Latest" title="Graphic Online - Latest" xmlUrl="https://www.graphic.com.gh/news.feed?type=rss"/>
+            <outline type="rss" text="MyJoyOnline - Latest" title="MyJoyOnline - Latest" xmlUrl="https://www.myjoyonline.com/feed/"/>
+            <outline type="rss" text="Starr FM - Latest" title="Starr FM - Latest" xmlUrl="https://starrfm.com.gh/feed/"/>
+            <outline type="rss" text="Adom Online - Latest" title="Adom Online - Latest" xmlUrl="https://www.adomonline.com/feed/"/>
+            <outline type="rss" text="YEN.com.gh - Latest" title="YEN.com.gh - Latest" xmlUrl="https://yen.com.gh/rss/all.rss"/>
+            <outline type="rss" text="3News - Latest" title="3News - Latest" xmlUrl="https://3news.com/feed/"/>
+            <outline type="rss" text="Ghanaian Times - Latest" title="Ghanaian Times - Latest" xmlUrl="https://www.ghanaiantimes.com.gh/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Slovenia (SVN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Slovenia (SVN)" title="Slovenia (SVN)">
+            <outline type="rss" text="24ur - Latest" title="24ur - Latest" xmlUrl="https://www.24ur.com/rss"/>
+            <outline type="rss" text="Delo - Latest" title="Delo - Latest" xmlUrl="https://www.delo.si/rss"/>
+            <outline type="rss" text="RTV Slovenija - Latest" title="RTV Slovenija - Latest" xmlUrl="https://www.rtvslo.si/feeds/00.xml"/>
+            <outline type="rss" text="Siol.net - Latest" title="Siol.net - Latest" xmlUrl="https://siol.net/feeds/latest"/>
+            <outline type="rss" text="N1 Slovenija - Latest" title="N1 Slovenija - Latest" xmlUrl="https://n1info.si/feed/"/>
+            <outline type="rss" text="Žurnal24 - Latest" title="Žurnal24 - Latest" xmlUrl="https://www.zurnal24.si/feeds/latest"/>
+            <outline type="rss" text="Večer - Latest" title="Večer - Latest" xmlUrl="https://vecer.com/rss"/>
+            <outline type="rss" text="The Slovenia Times - Latest" title="The Slovenia Times - Latest" xmlUrl="https://sloveniatimes.com/feed/"/>
+            <outline type="rss" text="Nova24TV - Latest" title="Nova24TV - Latest" xmlUrl="https://nova24tv.si/feed/"/>
+        </outline>
+    </body>
+</opml>

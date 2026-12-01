@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Lesotho (LSO)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Lesotho (LSO)" title="Lesotho (LSO)">
+            <outline type="rss" text="Newsday - Latest" title="Newsday - Latest" xmlUrl="https://newsdayonline.co.ls/feed/"/>
+            <outline type="rss" text="Public Eye - Latest" title="Public Eye - Latest" xmlUrl="https://publiceyenews.com/feed/"/>
+        </outline>
+    </body>
+</opml>

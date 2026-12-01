@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Rwanda (RWA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Rwanda (RWA)" title="Rwanda (RWA)">
+            <outline type="rss" text="Taarifa - Latest" title="Taarifa - Latest" xmlUrl="https://taarifa.rw/feed/"/>
+            <outline type="rss" text="KT Press - Latest" title="KT Press - Latest" xmlUrl="https://www.ktpress.rw/feed/"/>
+            <outline type="rss" text="Rwanda Dispatch - Latest" title="Rwanda Dispatch - Latest" xmlUrl="https://rwandadispatch.com/feed/"/>
+            <outline type="rss" text="Umuseke - Latest" title="Umuseke - Latest" xmlUrl="https://umuseke.rw/feed"/>
+            <outline type="rss" text="Kigali Today - Latest" title="Kigali Today - Latest" xmlUrl="https://www.kigalitoday.com/spip.php?page=backend"/>
+            <outline type="rss" text="The Chronicles - Latest" title="The Chronicles - Latest" xmlUrl="https://www.chronicles.rw/feed/"/>
+        </outline>
+    </body>
+</opml>

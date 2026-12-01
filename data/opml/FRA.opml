@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from France (FRA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="France (FRA)" title="France (FRA)">
+            <outline type="rss" text="Euronews - Small Business" title="Euronews - Small Business" xmlUrl="http://feeds.feedburner.com/euronews/en/home/"/>
+            <outline type="rss" text="Euronews - News (English)" title="Euronews - News (English)" xmlUrl="https://www.euronews.com/rss?format=mrss&amp;level=theme&amp;name=news"/>
+            <outline type="rss" text="France 24 - World" title="France 24 - World" xmlUrl="https://www.france24.com/en/rss"/>
+            <outline type="rss" text="France 24 - Europe" title="France 24 - Europe" xmlUrl="https://www.france24.com/en/europe/rss"/>
+            <outline type="rss" text="France 24 - France" title="France 24 - France" xmlUrl="https://www.france24.com/en/france/rss"/>
+            <outline type="rss" text="France 24 - Africa" title="France 24 - Africa" xmlUrl="https://www.france24.com/en/africa/rss"/>
+            <outline type="rss" text="France 24 - Middle East" title="France 24 - Middle East" xmlUrl="https://www.france24.com/en/middle-east/rss"/>
+            <outline type="rss" text="France 24 - Americas" title="France 24 - Americas" xmlUrl="https://www.france24.com/en/americas/rss"/>
+            <outline type="rss" text="France 24 - Asia/Pacific" title="France 24 - Asia/Pacific" xmlUrl="https://www.france24.com/en/asia-pacific/rss"/>
+            <outline type="rss" text="France 24 - Business/Tech" title="France 24 - Business/Tech" xmlUrl="https://www.france24.com/en/business/rss"/>
+            <outline type="rss" text="France 24 - Sports" title="France 24 - Sports" xmlUrl="https://www.france24.com/en/sport/rss"/>
+            <outline type="rss" text="France 24 - Culture" title="France 24 - Culture" xmlUrl="https://www.france24.com/en/culture/rss"/>
+            <outline type="rss" text="France 24 - Earth" title="France 24 - Earth" xmlUrl="https://www.france24.com/en/earth/rss"/>
+            <outline type="rss" text="France 24 - Health" title="France 24 - Health" xmlUrl="https://www.france24.com/en/health/rss"/>
+            <outline type="rss" text="Le Monde - À la une" title="Le Monde - À la une" xmlUrl="https://www.lemonde.fr/rss/une.xml"/>
+            <outline type="rss" text="Le Monde - International" title="Le Monde - International" xmlUrl="https://www.lemonde.fr/international/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Europe" title="Le Monde - Europe" xmlUrl="https://www.lemonde.fr/europe/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Politique" title="Le Monde - Politique" xmlUrl="https://www.lemonde.fr/politique/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Économie" title="Le Monde - Économie" xmlUrl="https://www.lemonde.fr/economie/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Société" title="Le Monde - Société" xmlUrl="https://www.lemonde.fr/societe/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Culture" title="Le Monde - Culture" xmlUrl="https://www.lemonde.fr/culture/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Sport" title="Le Monde - Sport" xmlUrl="https://www.lemonde.fr/sport/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Sciences" title="Le Monde - Sciences" xmlUrl="https://www.lemonde.fr/sciences/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Pixels" title="Le Monde - Pixels" xmlUrl="https://www.lemonde.fr/pixels/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - Planète" title="Le Monde - Planète" xmlUrl="https://www.lemonde.fr/planete/rss_full.xml"/>
+            <outline type="rss" text="Le Monde - English" title="Le Monde - English" xmlUrl="https://www.lemonde.fr/en/rss/une.xml"/>
+            <outline type="rss" text="Le Figaro - Actualités" title="Le Figaro - Actualités" xmlUrl="https://www.lefigaro.fr/rss/figaro_actualites.xml"/>
+            <outline type="rss" text="Le Figaro - Politique" title="Le Figaro - Politique" xmlUrl="https://www.lefigaro.fr/rss/figaro_politique.xml"/>
+            <outline type="rss" text="Le Figaro - International" title="Le Figaro - International" xmlUrl="https://www.lefigaro.fr/rss/figaro_international.xml"/>
+            <outline type="rss" text="Le Figaro - Économie" title="Le Figaro - Économie" xmlUrl="https://www.lefigaro.fr/rss/figaro_economie.xml"/>
+            <outline type="rss" text="Le Figaro - Sport" title="Le Figaro - Sport" xmlUrl="https://www.lefigaro.fr/rss/figaro_sport.xml"/>
+            <outline type="rss" text="Le Figaro - Culture" title="Le Figaro - Culture" xmlUrl="https://www.lefigaro.fr/rss/figaro_culture.xml"/>
+            <outline type="rss" text="Le Figaro - Sciences" title="Le Figaro - Sciences" xmlUrl="https://www.lefigaro.fr/rss/figaro_sciences.xml"/>
+            <outline type="rss" text="franceinfo (France Télévisions) - Les titres" title="franceinfo (France Télévisions) - Les titres" xmlUrl="https://www.francetvinfo.fr/titres.rss"/>
+            <outline type="rss" text="franceinfo (France Télévisions) - Monde" title="franceinfo (France Télévisions) - Monde" xmlUrl="https://www.francetvinfo.fr/monde.rss"/>
+            <outline type="rss" text="franceinfo (France Télévisions) - Politique" title="franceinfo (France Télévisions) - Politique" xmlUrl="https://www.francetvinfo.fr/politique.rss"/>
+            <outline type="rss" text="franceinfo (France Télévisions) - Économie" title="franceinfo (France Télévisions) - Économie" xmlUrl="https://www.francetvinfo.fr/economie.rss"/>
+            <outline type="rss" text="franceinfo (France Télévisions) - Sports" title="franceinfo (France Télévisions) - Sports" xmlUrl="https://www.francetvinfo.fr/sports.rss"/>
+            <outline type="rss" text="franceinfo (France Télévisions) - Culture" title="franceinfo (France Télévisions) - Culture" xmlUrl="https://www.francetvinfo.fr/culture.rss"/>
+            <outline type="rss" text="franceinfo (France Télévisions) - Santé" title="franceinfo (France Télévisions) - Santé" xmlUrl="https://www.francetvinfo.fr/sante.rss"/>
+            <outline type="rss" text="Libération - All articles" title="Libération - All articles" xmlUrl="https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml"/>
+            <outline type="rss" text="20 Minutes - À la une" title="20 Minutes - À la une" xmlUrl="https://www.20minutes.fr/feeds/rss-une.xml"/>
+            <outline type="rss" text="Radio France Internationale - English" title="Radio France Internationale - English" xmlUrl="https://www.rfi.fr/en/rss"/>
+            <outline type="rss" text="Radio France Internationale - Français" title="Radio France Internationale - Français" xmlUrl="https://www.rfi.fr/fr/rss"/>
+            <outline type="rss" text="La Gazette IA - Actualités en intelligence artificielle" title="La Gazette IA - Actualités en intelligence artificielle" xmlUrl="https://lagazetteia.fr/feed/"/>
+            <outline type="rss" text="La Gazette Crypto - Actualités crypto et blockchain" title="La Gazette Crypto - Actualités crypto et blockchain" xmlUrl="https://lagazettecrypto.fr/feed/"/>
+        </outline>
+    </body>
+</opml>

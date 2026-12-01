@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Central African Republic (CAF)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Central African Republic (CAF)" title="Central African Republic (CAF)">
+            <outline type="rss" text="Radio Ndeke Luka - Latest" title="Radio Ndeke Luka - Latest" xmlUrl="https://www.radiondekeluka.org/feed"/>
+            <outline type="rss" text="Oubangui Médias - Latest" title="Oubangui Médias - Latest" xmlUrl="https://oubanguimedias.com/feed/"/>
+            <outline type="rss" text="Corbeau News Centrafrique - Latest" title="Corbeau News Centrafrique - Latest" xmlUrl="https://corbeaunews-centrafrique.org/feed/"/>
+            <outline type="rss" text="Journal de Bangui - Latest" title="Journal de Bangui - Latest" xmlUrl="https://www.journaldebangui.com/feed"/>
+        </outline>
+    </body>
+</opml>

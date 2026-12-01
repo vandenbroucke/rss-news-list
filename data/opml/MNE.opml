@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Montenegro (MNE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Montenegro (MNE)" title="Montenegro (MNE)">
+            <outline type="rss" text="Vijesti - Latest" title="Vijesti - Latest" xmlUrl="https://www.vijesti.me/rss"/>
+            <outline type="rss" text="Aktuelno - Latest" title="Aktuelno - Latest" xmlUrl="https://www.aktuelno.me/feed/"/>
+            <outline type="rss" text="IN4S - Latest" title="IN4S - Latest" xmlUrl="https://www.in4s.net/feed/"/>
+            <outline type="rss" text="Boka News - Latest" title="Boka News - Latest" xmlUrl="https://www.bokanews.me/feed/"/>
+            <outline type="rss" text="Gradski portal - Latest" title="Gradski portal - Latest" xmlUrl="https://www.gradski.me/feed/"/>
+            <outline type="rss" text="Investitor.me - Latest" title="Investitor.me - Latest" xmlUrl="https://investitor.me/feed/"/>
+        </outline>
+    </body>
+</opml>

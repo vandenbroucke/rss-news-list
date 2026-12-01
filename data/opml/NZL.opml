@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from New Zealand (NZL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="New Zealand (NZL)" title="New Zealand (NZL)">
+            <outline type="rss" text="Radio New Zealand - Politics" title="Radio New Zealand - Politics" xmlUrl="https://www.rnz.co.nz/rss/political.xml"/>
+            <outline type="rss" text="Radio New Zealand - National" title="Radio New Zealand - National" xmlUrl="https://www.rnz.co.nz/rss/national.xml"/>
+            <outline type="rss" text="Stuff - Latest" title="Stuff - Latest" xmlUrl="https://www.stuff.co.nz/rss"/>
+            <outline type="rss" text="The New Zealand Herald - Latest" title="The New Zealand Herald - Latest" xmlUrl="https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml"/>
+            <outline type="rss" text="Newsroom - Latest" title="Newsroom - Latest" xmlUrl="https://newsroom.co.nz/feed/"/>
+            <outline type="rss" text="Radio New Zealand - Business" title="Radio New Zealand - Business" xmlUrl="https://www.rnz.co.nz/rss/business.xml"/>
+            <outline type="rss" text="Radio New Zealand - Pacific" title="Radio New Zealand - Pacific" xmlUrl="https://www.rnz.co.nz/rss/pacific.xml"/>
+            <outline type="rss" text="1News - Latest" title="1News - Latest" xmlUrl="https://www.1news.co.nz/arc/outboundfeeds/rss/?outputType=xml"/>
+        </outline>
+    </body>
+</opml>

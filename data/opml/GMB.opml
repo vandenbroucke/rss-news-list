@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Gambia (GMB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Gambia (GMB)" title="Gambia (GMB)">
+            <outline type="rss" text="The Alkamba Times - Latest" title="The Alkamba Times - Latest" xmlUrl="https://alkambatimes.com/feed"/>
+            <outline type="rss" text="Kerr Fatou - Latest" title="Kerr Fatou - Latest" xmlUrl="https://kerrfatou.com/feed/"/>
+            <outline type="rss" text="Foroyaa - Latest" title="Foroyaa - Latest" xmlUrl="https://foroyaa.net/feed/"/>
+        </outline>
+    </body>
+</opml>

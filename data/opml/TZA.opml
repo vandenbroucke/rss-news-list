@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Tanzania (TZA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Tanzania (TZA)" title="Tanzania (TZA)">
+            <outline type="rss" text="The Chanzo - Latest" title="The Chanzo - Latest" xmlUrl="https://thechanzo.com/feed/"/>
+            <outline type="rss" text="Michuzi Blog - Latest" title="Michuzi Blog - Latest" xmlUrl="https://issamichuzi.blogspot.com/feeds/posts/default"/>
+            <outline type="rss" text="Global Publishers - Latest" title="Global Publishers - Latest" xmlUrl="https://globalpublishers.co.tz/feed/"/>
+            <outline type="rss" text="Daily News - Latest" title="Daily News - Latest" xmlUrl="https://dailynews.co.tz/feed/"/>
+            <outline type="rss" text="Habari Leo - Latest" title="Habari Leo - Latest" xmlUrl="https://habarileo.co.tz/feed/"/>
+            <outline type="rss" text="Jamhuri Media - Latest" title="Jamhuri Media - Latest" xmlUrl="https://www.jamhurimedia.co.tz/feed/"/>
+        </outline>
+    </body>
+</opml>

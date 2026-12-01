@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Saint Kitts and Nevis (KNA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Saint Kitts and Nevis (KNA)" title="Saint Kitts and Nevis (KNA)">
+            <outline type="rss" text="St Kitts Nevis Information Service - Latest" title="St Kitts Nevis Information Service - Latest" xmlUrl="https://www.sknis.gov.kn/feed/"/>
+            <outline type="rss" text="Times Caribbean - Latest" title="Times Caribbean - Latest" xmlUrl="https://timescaribbeanonline.com/feed/"/>
+            <outline type="rss" text="The St Kitts Nevis Observer - Latest" title="The St Kitts Nevis Observer - Latest" xmlUrl="https://www.thestkittsnevisobserver.com/feed/"/>
+            <outline type="rss" text="WINN FM - Latest" title="WINN FM - Latest" xmlUrl="https://www.winnmediaskn.com/feed/"/>
+            <outline type="rss" text="Nevis Pages - Latest" title="Nevis Pages - Latest" xmlUrl="https://www.nevispages.com/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Comoros (COM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Comoros (COM)" title="Comoros (COM)">
+            <outline type="rss" text="Comores Infos - Latest" title="Comores Infos - Latest" xmlUrl="https://www.comoresinfos.net/feed/"/>
+            <outline type="rss" text="Masiwa - Latest" title="Masiwa - Latest" xmlUrl="https://www.masiwa-comores.com/feed/"/>
+        </outline>
+    </body>
+</opml>

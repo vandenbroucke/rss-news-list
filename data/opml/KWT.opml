@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Kuwait (KWT)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Kuwait (KWT)" title="Kuwait (KWT)">
+            <outline type="rss" text="Times Kuwait - Latest" title="Times Kuwait - Latest" xmlUrl="https://timeskuwait.com/feed/"/>
+            <outline type="rss" text="248am - Latest" title="248am - Latest" xmlUrl="https://248am.com/feed/"/>
+        </outline>
+    </body>
+</opml>

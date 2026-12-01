@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Croatia (HRV)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Croatia (HRV)" title="Croatia (HRV)">
+            <outline type="rss" text="Index.hr - Latest" title="Index.hr - Latest" xmlUrl="https://www.index.hr/rss"/>
+            <outline type="rss" text="Večernji list - Latest" title="Večernji list - Latest" xmlUrl="https://www.vecernji.hr/feeds/latest"/>
+            <outline type="rss" text="Jutarnji list - Latest" title="Jutarnji list - Latest" xmlUrl="https://www.jutarnji.hr/feed"/>
+            <outline type="rss" text="24sata - Latest" title="24sata - Latest" xmlUrl="https://www.24sata.hr/feeds/aktualno.xml"/>
+            <outline type="rss" text="Telegram.hr - Latest" title="Telegram.hr - Latest" xmlUrl="https://www.telegram.hr/feed/"/>
+            <outline type="rss" text="Dnevnik.hr - Latest" title="Dnevnik.hr - Latest" xmlUrl="https://dnevnik.hr/assets/feed/articles/"/>
+            <outline type="rss" text="Novi list - Latest" title="Novi list - Latest" xmlUrl="https://www.novilist.hr/feed/"/>
+            <outline type="rss" text="Slobodna Dalmacija - Latest" title="Slobodna Dalmacija - Latest" xmlUrl="https://slobodnadalmacija.hr/feed"/>
+            <outline type="rss" text="Net.hr - Latest" title="Net.hr - Latest" xmlUrl="https://net.hr/feed"/>
+            <outline type="rss" text="Poslovni dnevnik - Latest" title="Poslovni dnevnik - Latest" xmlUrl="https://www.poslovni.hr/feed"/>
+            <outline type="rss" text="Total Croatia News - Latest" title="Total Croatia News - Latest" xmlUrl="https://total-croatia-news.com/feed/"/>
+            <outline type="rss" text="Tportal - Latest" title="Tportal - Latest" xmlUrl="https://www.tportal.hr/rss"/>
+            <outline type="rss" text="N1 Hrvatska - Latest" title="N1 Hrvatska - Latest" xmlUrl="https://n1info.hr/feed/"/>
+        </outline>
+    </body>
+</opml>

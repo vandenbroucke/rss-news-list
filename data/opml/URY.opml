@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Uruguay (URY)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Uruguay (URY)" title="Uruguay (URY)">
+            <outline type="rss" text="la diaria - Latest" title="la diaria - Latest" xmlUrl="https://ladiaria.com.uy/feeds/articulos/"/>
+            <outline type="rss" text="Teledoce - Latest" title="Teledoce - Latest" xmlUrl="https://www.teledoce.com/feed/"/>
+            <outline type="rss" text="Montevideo Portal - Latest" title="Montevideo Portal - Latest" xmlUrl="https://www.montevideo.com.uy/anxml.aspx?59"/>
+            <outline type="rss" text="El País - Latest" title="El País - Latest" xmlUrl="https://www.elpais.com.uy/rss"/>
+            <outline type="rss" text="Brecha - Latest" title="Brecha - Latest" xmlUrl="https://brecha.com.uy/feed/"/>
+            <outline type="rss" text="MercoPress - Latest" title="MercoPress - Latest" xmlUrl="https://en.mercopress.com/rss/"/>
+        </outline>
+    </body>
+</opml>

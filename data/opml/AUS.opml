@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Australia (AUS)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Australia (AUS)" title="Australia (AUS)">
+            <outline type="rss" text="Sydney Morning Herald - Latest News" title="Sydney Morning Herald - Latest News" xmlUrl="https://www.smh.com.au/rss/feed.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - Federal Politics" title="Sydney Morning Herald - Federal Politics" xmlUrl="https://www.smh.com.au/rss/politics/federal.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - NSW News" title="Sydney Morning Herald - NSW News" xmlUrl="https://www.smh.com.au/rss/national/nsw.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - World" title="Sydney Morning Herald - World" xmlUrl="https://www.smh.com.au/rss/world.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - National" title="Sydney Morning Herald - National" xmlUrl="https://www.smh.com.au/rss/national.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - Business" title="Sydney Morning Herald - Business" xmlUrl="https://www.smh.com.au/rss/business.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - Technology" title="Sydney Morning Herald - Technology" xmlUrl="https://www.smh.com.au/rss/technology.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - Environment" title="Sydney Morning Herald - Environment" xmlUrl="https://www.smh.com.au/rss/environment.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - Lifestyle" title="Sydney Morning Herald - Lifestyle" xmlUrl="https://www.smh.com.au/rss/lifestyle.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - Sport" title="Sydney Morning Herald - Sport" xmlUrl="https://www.smh.com.au/rss/sport.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - Rugby League" title="Sydney Morning Herald - Rugby League" xmlUrl="https://www.smh.com.au/rss/sport/nrl.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - Rugby Union" title="Sydney Morning Herald - Rugby Union" xmlUrl="https://www.smh.com.au/rss/sport/rugby-union.xml"/>
+            <outline type="rss" text="Sydney Morning Herald - AFL" title="Sydney Morning Herald - AFL" xmlUrl="https://www.smh.com.au/rss/sport/afl.xml"/>
+        </outline>
+    </body>
+</opml>

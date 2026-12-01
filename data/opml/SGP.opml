@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Singapore (SGP)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Singapore (SGP)" title="Singapore (SGP)">
+            <outline type="rss" text="Channel News Asia - Latest News" title="Channel News Asia - Latest News" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395986"/>
+            <outline type="rss" text="Channel News Asia - Asia" title="Channel News Asia - Asia" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395744"/>
+            <outline type="rss" text="Channel News Asia - Business" title="Channel News Asia - Business" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395954"/>
+            <outline type="rss" text="Channel News Asia - Singapore" title="Channel News Asia - Singapore" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8396082"/>
+            <outline type="rss" text="Channel News Asia - Sport" title="Channel News Asia - Sport" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395838"/>
+            <outline type="rss" text="Channel News Asia - World" title="Channel News Asia - World" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395884"/>
+            <outline type="rss" text="The Straits Times - Singapore" title="The Straits Times - Singapore" xmlUrl="https://www.straitstimes.com/news/singapore/rss.xml"/>
+            <outline type="rss" text="The Straits Times - Asia" title="The Straits Times - Asia" xmlUrl="https://www.straitstimes.com/news/asia/rss.xml"/>
+            <outline type="rss" text="The Straits Times - World" title="The Straits Times - World" xmlUrl="https://www.straitstimes.com/news/world/rss.xml"/>
+            <outline type="rss" text="The Business Times - Latest" title="The Business Times - Latest" xmlUrl="https://www.businesstimes.com.sg/rss.xml"/>
+            <outline type="rss" text="Mothership - All news" title="Mothership - All news" xmlUrl="https://mothership.sg/feed/"/>
+            <outline type="rss" text="The Independent Singapore - All news" title="The Independent Singapore - All news" xmlUrl="https://theindependent.sg/feed.xml"/>
+            <outline type="rss" text="Tech in Asia - All articles" title="Tech in Asia - All articles" xmlUrl="https://www.techinasia.com/feed/"/>
+        </outline>
+    </body>
+</opml>

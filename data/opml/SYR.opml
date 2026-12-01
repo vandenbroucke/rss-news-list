@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Syria (SYR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Syria (SYR)" title="Syria (SYR)">
+            <outline type="rss" text="Enab Baladi - Latest" title="Enab Baladi - Latest" xmlUrl="https://www.enabbaladi.net/feed/"/>
+            <outline type="rss" text="The Syrian Observer - Latest" title="The Syrian Observer - Latest" xmlUrl="https://syrianobserver.com/feed"/>
+            <outline type="rss" text="Syria Direct - Latest" title="Syria Direct - Latest" xmlUrl="https://syriadirect.org/feed/"/>
+            <outline type="rss" text="Al-Watan - Latest" title="Al-Watan - Latest" xmlUrl="https://alwatan.sy/feed"/>
+            <outline type="rss" text="Syrian Arab News Agency - English" title="Syrian Arab News Agency - English" xmlUrl="https://sana.sy/en/?feed=rss2"/>
+            <outline type="rss" text="Levant24 - Latest" title="Levant24 - Latest" xmlUrl="https://levant24.com/feed/"/>
+            <outline type="rss" text="Syria TV - Latest" title="Syria TV - Latest" xmlUrl="https://www.syria.tv/rss"/>
+            <outline type="rss" text="North Press Agency - English" title="North Press Agency - English" xmlUrl="https://npasyria.com/en/feed/"/>
+            <outline type="rss" text="The Syria Report - Latest" title="The Syria Report - Latest" xmlUrl="https://syria-report.com/feed/"/>
+            <outline type="rss" text="Zaman al-Wasl - Latest" title="Zaman al-Wasl - Latest" xmlUrl="https://www.zamanalwsl.net/rss"/>
+            <outline type="rss" text="Syrian Arab News Agency - Latest" title="Syrian Arab News Agency - Latest" xmlUrl="https://sana.sy/?feed=rss2"/>
+        </outline>
+    </body>
+</opml>

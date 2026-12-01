@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Peru (PER)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Peru (PER)" title="Peru (PER)">
+            <outline type="rss" text="El Comercio - Latest" title="El Comercio - Latest" xmlUrl="https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Gestión - Latest" title="Gestión - Latest" xmlUrl="https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="RPP Noticias - Latest" title="RPP Noticias - Latest" xmlUrl="https://rpp.pe/feed"/>
+            <outline type="rss" text="Diario Correo - Latest" title="Diario Correo - Latest" xmlUrl="https://diariocorreo.pe/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="IDL-Reporteros - Latest" title="IDL-Reporteros - Latest" xmlUrl="https://www.idl-reporteros.pe/feed/"/>
+            <outline type="rss" text="Trome - Latest" title="Trome - Latest" xmlUrl="https://trome.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Peru Reports - Latest" title="Peru Reports - Latest" xmlUrl="https://perureports.com/feed/"/>
+            <outline type="rss" text="Andina - Latest" title="Andina - Latest" xmlUrl="https://andina.pe/agencia/rss.aspx"/>
+            <outline type="rss" text="Wayka - Latest" title="Wayka - Latest" xmlUrl="https://wayka.pe/feed/"/>
+        </outline>
+    </body>
+</opml>

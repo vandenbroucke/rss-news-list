@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Zimbabwe (ZWE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Zimbabwe (ZWE)" title="Zimbabwe (ZWE)">
+            <outline type="rss" text="NewsDay - Latest" title="NewsDay - Latest" xmlUrl="https://www.newsday.co.zw/feed"/>
+            <outline type="rss" text="NewZimbabwe - Latest" title="NewZimbabwe - Latest" xmlUrl="https://www.newzimbabwe.com/feed/"/>
+            <outline type="rss" text="Bulawayo24 - Latest" title="Bulawayo24 - Latest" xmlUrl="https://bulawayo24.com/rss"/>
+            <outline type="rss" text="Zimbabwe Independent - Latest" title="Zimbabwe Independent - Latest" xmlUrl="https://www.theindependent.co.zw/feed"/>
+            <outline type="rss" text="Pindula News - Latest" title="Pindula News - Latest" xmlUrl="https://news.pindula.co.zw/feed/"/>
+            <outline type="rss" text="ZimEye - Latest" title="ZimEye - Latest" xmlUrl="https://www.zimeye.net/feed/"/>
+            <outline type="rss" text="Nehanda Radio - Latest" title="Nehanda Radio - Latest" xmlUrl="https://nehandaradio.com/feed/"/>
+            <outline type="rss" text="The Herald - Latest" title="The Herald - Latest" xmlUrl="https://www.herald.co.zw/feed/"/>
+            <outline type="rss" text="The NewsHawks - Latest" title="The NewsHawks - Latest" xmlUrl="https://thenewshawks.com/feed/"/>
+            <outline type="rss" text="CITE - Latest" title="CITE - Latest" xmlUrl="https://cite.org.zw/feed/"/>
+        </outline>
+    </body>
+</opml>

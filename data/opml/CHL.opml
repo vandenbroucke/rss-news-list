@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Chile (CHL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Chile (CHL)" title="Chile (CHL)">
+            <outline type="rss" text="La Tercera - Latest" title="La Tercera - Latest" xmlUrl="https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Ex-Ante - Latest" title="Ex-Ante - Latest" xmlUrl="https://www.ex-ante.cl/feed/"/>
+            <outline type="rss" text="The Clinic - Latest" title="The Clinic - Latest" xmlUrl="https://www.theclinic.cl/feed/"/>
+            <outline type="rss" text="Cooperativa - Latest" title="Cooperativa - Latest" xmlUrl="https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml"/>
+            <outline type="rss" text="Diario Financiero - Latest" title="Diario Financiero - Latest" xmlUrl="https://www.df.cl/noticias/site/list/port/rss.xml"/>
+            <outline type="rss" text="El Ciudadano - Latest" title="El Ciudadano - Latest" xmlUrl="https://www.elciudadano.com/feed/"/>
+            <outline type="rss" text="CIPER Chile - Latest" title="CIPER Chile - Latest" xmlUrl="https://www.ciperchile.cl/feed/"/>
+        </outline>
+    </body>
+</opml>

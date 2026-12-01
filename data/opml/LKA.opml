@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Sri Lanka (LKA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Sri Lanka (LKA)" title="Sri Lanka (LKA)">
+            <outline type="rss" text="Newswire - Latest" title="Newswire - Latest" xmlUrl="https://www.newswire.lk/feed/"/>
+            <outline type="rss" text="The Island - Latest" title="The Island - Latest" xmlUrl="https://island.lk/feed/"/>
+            <outline type="rss" text="Ada Derana - Latest" title="Ada Derana - Latest" xmlUrl="http://www.adaderana.lk/rss.php"/>
+            <outline type="rss" text="Lanka Business Online - Latest" title="Lanka Business Online - Latest" xmlUrl="https://www.lankabusinessonline.com/feed/"/>
+            <outline type="rss" text="EconomyNext - Latest" title="EconomyNext - Latest" xmlUrl="https://economynext.com/feed/"/>
+            <outline type="rss" text="Colombo Telegraph - Latest" title="Colombo Telegraph - Latest" xmlUrl="https://www.colombotelegraph.com/index.php/feed/"/>
+            <outline type="rss" text="Ceylon Independent - Latest" title="Ceylon Independent - Latest" xmlUrl="https://ceylonindependent.com/feed/"/>
+        </outline>
+    </body>
+</opml>

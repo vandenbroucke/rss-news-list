@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Grenada (GRD)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Grenada (GRD)" title="Grenada (GRD)">
+            <outline type="rss" text="NOW Grenada - Latest" title="NOW Grenada - Latest" xmlUrl="https://www.nowgrenada.com/feed/"/>
+        </outline>
+    </body>
+</opml>

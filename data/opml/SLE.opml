@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Sierra Leone (SLE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Sierra Leone (SLE)" title="Sierra Leone (SLE)">
+            <outline type="rss" text="The Calabash Newspaper - Latest" title="The Calabash Newspaper - Latest" xmlUrl="https://thecalabashnewspaper.com/feed/"/>
+            <outline type="rss" text="Sierra Leone Telegraph - Latest" title="Sierra Leone Telegraph - Latest" xmlUrl="https://www.thesierraleonetelegraph.com/feed/"/>
+            <outline type="rss" text="Sierraloaded - Latest" title="Sierraloaded - Latest" xmlUrl="https://www.sierraloaded.sl/feed/"/>
+            <outline type="rss" text="AYV News - Latest" title="AYV News - Latest" xmlUrl="https://ayvnews.com/feed/"/>
+        </outline>
+    </body>
+</opml>

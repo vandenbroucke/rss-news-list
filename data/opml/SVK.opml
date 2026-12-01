@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Slovakia (SVK)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Slovakia (SVK)" title="Slovakia (SVK)">
+            <outline type="rss" text="SME - Latest" title="SME - Latest" xmlUrl="https://www.sme.sk/rss-title"/>
+            <outline type="rss" text="Denník N - Latest" title="Denník N - Latest" xmlUrl="https://dennikn.sk/feed/"/>
+            <outline type="rss" text="TASR - Latest" title="TASR - Latest" xmlUrl="https://www.teraz.sk/rss/vsetky-spravy.rss"/>
+            <outline type="rss" text="Aktuality.sk - Latest" title="Aktuality.sk - Latest" xmlUrl="https://www.aktuality.sk/rss/"/>
+            <outline type="rss" text="The Slovak Spectator - Latest" title="The Slovak Spectator - Latest" xmlUrl="https://spectator.sme.sk/rss-title"/>
+            <outline type="rss" text="Topky - Domestic" title="Topky - Domestic" xmlUrl="https://www.topky.sk/rss/10/Spravy_-_Domace.rss"/>
+            <outline type="rss" text="Hospodárske noviny - Latest" title="Hospodárske noviny - Latest" xmlUrl="https://hnonline.sk/feed"/>
+            <outline type="rss" text="Pravda - Latest" title="Pravda - Latest" xmlUrl="https://spravy.pravda.sk/rss/xml/"/>
+            <outline type="rss" text="Webnoviny - Latest" title="Webnoviny - Latest" xmlUrl="https://www.webnoviny.sk/feed/"/>
+            <outline type="rss" text="Postoj - Latest" title="Postoj - Latest" xmlUrl="https://www.postoj.sk/rss"/>
+            <outline type="rss" text="Startitup - Latest" title="Startitup - Latest" xmlUrl="https://www.startitup.sk/feed/"/>
+        </outline>
+    </body>
+</opml>

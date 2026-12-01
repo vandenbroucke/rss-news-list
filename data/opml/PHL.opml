@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Philippines (PHL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Philippines (PHL)" title="Philippines (PHL)">
+            <outline type="rss" text="GMA News - Latest" title="GMA News - Latest" xmlUrl="https://data.gmanetwork.com/gno/rss/news/feed.xml"/>
+            <outline type="rss" text="Philippine Daily Inquirer - News" title="Philippine Daily Inquirer - News" xmlUrl="https://newsinfo.inquirer.net/feed"/>
+            <outline type="rss" text="The Philippine Star - Headlines" title="The Philippine Star - Headlines" xmlUrl="https://www.philstar.com/rss/headlines"/>
+            <outline type="rss" text="The Philippine Star - Business" title="The Philippine Star - Business" xmlUrl="https://www.philstar.com/rss/business"/>
+            <outline type="rss" text="The Manila Times - News" title="The Manila Times - News" xmlUrl="https://www.manilatimes.net/news/feed/"/>
+            <outline type="rss" text="Philippine Daily Inquirer - Business" title="Philippine Daily Inquirer - Business" xmlUrl="https://business.inquirer.net/feed"/>
+            <outline type="rss" text="BusinessWorld - Latest" title="BusinessWorld - Latest" xmlUrl="https://www.bworldonline.com/feed/"/>
+            <outline type="rss" text="Philippine Daily Inquirer - Latest" title="Philippine Daily Inquirer - Latest" xmlUrl="https://www.inquirer.net/fullfeed"/>
+            <outline type="rss" text="Rappler - Latest" title="Rappler - Latest" xmlUrl="https://www.rappler.com/feed/"/>
+        </outline>
+    </body>
+</opml>

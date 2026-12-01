@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Namibia (NAM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Namibia (NAM)" title="Namibia (NAM)">
+            <outline type="rss" text="The Namibian - Latest" title="The Namibian - Latest" xmlUrl="https://www.namibian.com.na/feed/"/>
+            <outline type="rss" text="Windhoek Observer - Latest" title="Windhoek Observer - Latest" xmlUrl="https://www.observer24.com.na/feed/"/>
+            <outline type="rss" text="The Brief - Latest" title="The Brief - Latest" xmlUrl="https://thebrief.com.na/feed/"/>
+            <outline type="rss" text="Namibian Economist - Latest" title="Namibian Economist - Latest" xmlUrl="https://economist.com.na/feed/"/>
+            <outline type="rss" text="New Era - Latest" title="New Era - Latest" xmlUrl="https://neweralive.na/feed"/>
+            <outline type="rss" text="Namibian Broadcasting Corporation - Latest" title="Namibian Broadcasting Corporation - Latest" xmlUrl="https://nbcnews.na/rss.xml"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Senegal (SEN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Senegal (SEN)" title="Senegal (SEN)">
+            <outline type="rss" text="PressAfrik - Latest" title="PressAfrik - Latest" xmlUrl="https://www.pressafrik.com/xml/syndication.rss"/>
+            <outline type="rss" text="Dakaractu - Latest" title="Dakaractu - Latest" xmlUrl="https://www.dakaractu.com/xml/syndication.rss"/>
+            <outline type="rss" text="SeneNews - Latest" title="SeneNews - Latest" xmlUrl="https://www.senenews.com/feed"/>
+            <outline type="rss" text="Leral - Latest" title="Leral - Latest" xmlUrl="https://www.leral.net/xml/syndication.rss"/>
+            <outline type="rss" text="Rewmi - Latest" title="Rewmi - Latest" xmlUrl="https://www.rewmi.com/feed"/>
+            <outline type="rss" text="Senego - Latest" title="Senego - Latest" xmlUrl="https://senego.com/feed"/>
+            <outline type="rss" text="Le Soleil - Latest" title="Le Soleil - Latest" xmlUrl="https://www.lesoleil.sn/feed/"/>
+            <outline type="rss" text="Emedia - Latest" title="Emedia - Latest" xmlUrl="https://emedia.sn/feed"/>
+            <outline type="rss" text="Le Quotidien - Latest" title="Le Quotidien - Latest" xmlUrl="https://lequotidien.sn/feed/"/>
+        </outline>
+    </body>
+</opml>

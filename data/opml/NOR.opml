@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Norway (NOR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Norway (NOR)" title="Norway (NOR)">
+            <outline type="rss" text="Norsk rikskringkasting - Toppsaker" title="Norsk rikskringkasting - Toppsaker" xmlUrl="https://www.nrk.no/toppsaker.rss"/>
+            <outline type="rss" text="Norsk rikskringkasting - Siste nytt" title="Norsk rikskringkasting - Siste nytt" xmlUrl="https://www.nrk.no/nyheter/siste.rss"/>
+            <outline type="rss" text="Norsk rikskringkasting - Urix (utenriks)" title="Norsk rikskringkasting - Urix (utenriks)" xmlUrl="https://www.nrk.no/urix/toppsaker.rss"/>
+            <outline type="rss" text="Norsk rikskringkasting - Sport" title="Norsk rikskringkasting - Sport" xmlUrl="https://www.nrk.no/sport/toppsaker.rss"/>
+            <outline type="rss" text="Verdens Gang - Forsiden" title="Verdens Gang - Forsiden" xmlUrl="https://www.vg.no/rss/feed/"/>
+            <outline type="rss" text="Aftenposten - Siste" title="Aftenposten - Siste" xmlUrl="https://www.aftenposten.no/rss"/>
+            <outline type="rss" text="Dagbladet - Siste" title="Dagbladet - Siste" xmlUrl="https://www.dagbladet.no/rss/"/>
+            <outline type="rss" text="E24 - Siste nytt" title="E24 - Siste nytt" xmlUrl="https://e24.no/rss"/>
+            <outline type="rss" text="TV 2 - Nyheter" title="TV 2 - Nyheter" xmlUrl="https://www.tv2.no/rss/nyheter"/>
+            <outline type="rss" text="Klassekampen - Siste saker" title="Klassekampen - Siste saker" xmlUrl="https://klassekampen.no/rss"/>
+            <outline type="rss" text="Adresseavisen - Nyheter" title="Adresseavisen - Nyheter" xmlUrl="https://www.adressa.no/rss"/>
+            <outline type="rss" text="The Local Norway - All news" title="The Local Norway - All news" xmlUrl="https://feeds.thelocal.com/rss/builder/no"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Monaco (MCO)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Monaco (MCO)" title="Monaco (MCO)">
+            <outline type="rss" text="Hello Monaco - Latest" title="Hello Monaco - Latest" xmlUrl="https://hellomonaco.com/feed/"/>
+            <outline type="rss" text="Monaco Life - Latest" title="Monaco Life - Latest" xmlUrl="https://monacolife.net/feed/"/>
+            <outline type="rss" text="Riviera Radio - Latest" title="Riviera Radio - Latest" xmlUrl="https://rivieraradio.mc/feed/"/>
+        </outline>
+    </body>
+</opml>

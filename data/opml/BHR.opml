@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Bahrain (BHR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Bahrain (BHR)" title="Bahrain (BHR)">
+            <outline type="rss" text="News of Bahrain (Daily Tribune) - Latest" title="News of Bahrain (Daily Tribune) - Latest" xmlUrl="https://www.newsofbahrain.com/feed"/>
+            <outline type="rss" text="Bahrain This Week - Latest" title="Bahrain This Week - Latest" xmlUrl="https://www.bahrainthisweek.com/feed/"/>
+            <outline type="rss" text="Gulf Insider - Latest" title="Gulf Insider - Latest" xmlUrl="https://www.gulf-insider.com/feed/"/>
+        </outline>
+    </body>
+</opml>

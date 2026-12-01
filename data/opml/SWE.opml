@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Sweden (SWE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Sweden (SWE)" title="Sweden (SWE)">
+            <outline type="rss" text="Sveriges Television - Nyheter" title="Sveriges Television - Nyheter" xmlUrl="https://www.svt.se/nyheter/rss.xml"/>
+            <outline type="rss" text="Sveriges Television - Inrikes" title="Sveriges Television - Inrikes" xmlUrl="https://www.svt.se/nyheter/inrikes/rss.xml"/>
+            <outline type="rss" text="Sveriges Television - Utrikes" title="Sveriges Television - Utrikes" xmlUrl="https://www.svt.se/nyheter/utrikes/rss.xml"/>
+            <outline type="rss" text="Sveriges Television - Sport" title="Sveriges Television - Sport" xmlUrl="https://www.svt.se/sport/rss.xml"/>
+            <outline type="rss" text="Dagens Nyheter - Senaste" title="Dagens Nyheter - Senaste" xmlUrl="https://www.dn.se/rss/"/>
+            <outline type="rss" text="Aftonbladet - Senaste nytt" title="Aftonbladet - Senaste nytt" xmlUrl="https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/"/>
+            <outline type="rss" text="Sveriges Radio - Ekot" title="Sveriges Radio - Ekot" xmlUrl="https://api.sr.se/api/rss/program/83"/>
+            <outline type="rss" text="Expressen - Nyheter" title="Expressen - Nyheter" xmlUrl="https://feeds.expressen.se/nyheter/"/>
+            <outline type="rss" text="Dagens industri - Senaste" title="Dagens industri - Senaste" xmlUrl="https://www.di.se/rss"/>
+            <outline type="rss" text="Sydsvenskan - Senaste" title="Sydsvenskan - Senaste" xmlUrl="https://www.sydsvenskan.se/feeds/feed.xml"/>
+            <outline type="rss" text="ETC - Senaste" title="ETC - Senaste" xmlUrl="https://www.etc.se/rss.xml"/>
+            <outline type="rss" text="The Local Sweden - All news" title="The Local Sweden - All news" xmlUrl="https://feeds.thelocal.com/rss/builder/se"/>
+        </outline>
+    </body>
+</opml>

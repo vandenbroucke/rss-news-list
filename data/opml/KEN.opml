@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Kenya (KEN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Kenya (KEN)" title="Kenya (KEN)">
+            <outline type="rss" text="Nation - Kenya" title="Nation - Kenya" xmlUrl="https://nation.africa/kenya/rss.xml"/>
+            <outline type="rss" text="The Standard - Headlines" title="The Standard - Headlines" xmlUrl="https://www.standardmedia.co.ke/rss/headlines.php"/>
+            <outline type="rss" text="The Standard - Kenya" title="The Standard - Kenya" xmlUrl="https://www.standardmedia.co.ke/rss/kenya.php"/>
+            <outline type="rss" text="Kenyans.co.ke - Latest" title="Kenyans.co.ke - Latest" xmlUrl="https://www.kenyans.co.ke/feeds/news"/>
+            <outline type="rss" text="Tuko - Latest" title="Tuko - Latest" xmlUrl="https://www.tuko.co.ke/rss/all.rss"/>
+            <outline type="rss" text="Kenya Broadcasting Corporation - Latest" title="Kenya Broadcasting Corporation - Latest" xmlUrl="https://www.kbc.co.ke/feed/"/>
+            <outline type="rss" text="People Daily - Latest" title="People Daily - Latest" xmlUrl="https://peopledaily.digital/feed"/>
+            <outline type="rss" text="Capital FM - News" title="Capital FM - News" xmlUrl="https://www.capitalfm.co.ke/news/feed/"/>
+            <outline type="rss" text="The Elephant - Latest" title="The Elephant - Latest" xmlUrl="https://www.theelephant.info/feed/"/>
+        </outline>
+    </body>
+</opml>

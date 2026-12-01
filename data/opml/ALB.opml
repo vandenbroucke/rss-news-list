@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Albania (ALB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Albania (ALB)" title="Albania (ALB)">
+            <outline type="rss" text="BalkanWeb - Latest" title="BalkanWeb - Latest" xmlUrl="https://www.balkanweb.com/feed/"/>
+            <outline type="rss" text="Euronews Albania - Latest" title="Euronews Albania - Latest" xmlUrl="https://euronews.al/feed/"/>
+            <outline type="rss" text="Faktoje - Latest" title="Faktoje - Latest" xmlUrl="https://faktoje.al/feed/"/>
+            <outline type="rss" text="Vizion Plus - Latest" title="Vizion Plus - Latest" xmlUrl="https://www.vizionplus.tv/feed/"/>
+            <outline type="rss" text="ABC News Albania - Latest" title="ABC News Albania - Latest" xmlUrl="https://abcnews.al/feed/"/>
+            <outline type="rss" text="Radio Televizioni Shqiptar - Latest" title="Radio Televizioni Shqiptar - Latest" xmlUrl="https://rtsh.al/feed/"/>
+            <outline type="rss" text="Tirana Times - Latest" title="Tirana Times - Latest" xmlUrl="https://www.tiranatimes.com/feed"/>
+            <outline type="rss" text="Citizens Channel - Latest" title="Citizens Channel - Latest" xmlUrl="https://citizens.al/feed/"/>
+        </outline>
+    </body>
+</opml>

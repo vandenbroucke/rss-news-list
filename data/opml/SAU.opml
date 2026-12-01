@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Saudi Arabia (SAU)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Saudi Arabia (SAU)" title="Saudi Arabia (SAU)">
+            <outline type="rss" text="Arab News - Latest" title="Arab News - Latest" xmlUrl="https://www.arabnews.com/rss.xml"/>
+            <outline type="rss" text="Asharq Al-Awsat - English" title="Asharq Al-Awsat - English" xmlUrl="https://english.aawsat.com/feed"/>
+            <outline type="rss" text="Asharq Al-Awsat - Latest" title="Asharq Al-Awsat - Latest" xmlUrl="https://aawsat.com/feed"/>
+            <outline type="rss" text="Ajel - Latest" title="Ajel - Latest" xmlUrl="https://ajel.sa/feed"/>
+            <outline type="rss" text="Al Bilad - Latest" title="Al Bilad - Latest" xmlUrl="https://albiladdaily.com/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Botswana (BWA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Botswana (BWA)" title="Botswana (BWA)">
+            <outline type="rss" text="The Botswana Gazette - Latest" title="The Botswana Gazette - Latest" xmlUrl="https://www.thegazette.news/feed/"/>
+            <outline type="rss" text="The Voice - Latest" title="The Voice - Latest" xmlUrl="https://news.thevoicebw.com/feed/"/>
+            <outline type="rss" text="Weekend Post - Latest" title="Weekend Post - Latest" xmlUrl="https://www.weekendpost.co.bw/feed"/>
+            <outline type="rss" text="Business Weekly &amp; Review - Latest" title="Business Weekly &amp; Review - Latest" xmlUrl="https://businessweekly.co.bw/feed"/>
+        </outline>
+    </body>
+</opml>

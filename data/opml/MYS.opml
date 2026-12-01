@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Malaysia (MYS)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Malaysia (MYS)" title="Malaysia (MYS)">
+            <outline type="rss" text="New Straits Times - Latest" title="New Straits Times - Latest" xmlUrl="https://www.nst.com.my/feed"/>
+            <outline type="rss" text="Malay Mail - Malaysia" title="Malay Mail - Malaysia" xmlUrl="https://www.malaymail.com/feed/rss/malaysia"/>
+            <outline type="rss" text="Berita Harian - Latest" title="Berita Harian - Latest" xmlUrl="https://www.bharian.com.my/feed"/>
+            <outline type="rss" text="Malay Mail - World" title="Malay Mail - World" xmlUrl="https://www.malaymail.com/feed/rss/world"/>
+            <outline type="rss" text="Malaysiakini - Latest" title="Malaysiakini - Latest" xmlUrl="https://www.malaysiakini.com/rss/en/news.rss"/>
+            <outline type="rss" text="CodeBlue - Latest" title="CodeBlue - Latest" xmlUrl="https://codeblue.galencentre.org/feed/"/>
+            <outline type="rss" text="MalaysiaNow - Latest" title="MalaysiaNow - Latest" xmlUrl="https://www.malaysianow.com/feed"/>
+            <outline type="rss" text="The Vibes - Latest" title="The Vibes - Latest" xmlUrl="https://www.thevibes.com/rss"/>
+            <outline type="rss" text="The Rakyat Post - Latest" title="The Rakyat Post - Latest" xmlUrl="https://www.therakyatpost.com/feed/"/>
+        </outline>
+    </body>
+</opml>

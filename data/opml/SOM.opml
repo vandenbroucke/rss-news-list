@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Somalia (SOM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Somalia (SOM)" title="Somalia (SOM)">
+            <outline type="rss" text="Horseed Media - Latest" title="Horseed Media - Latest" xmlUrl="https://horseedmedia.net/feed/"/>
+            <outline type="rss" text="Caasimada - Latest" title="Caasimada - Latest" xmlUrl="https://www.caasimada.net/feed/"/>
+            <outline type="rss" text="Hiiraan Online - Latest" title="Hiiraan Online - Latest" xmlUrl="https://www.hiiraan.com/news.xml"/>
+            <outline type="rss" text="Puntland Post - Latest" title="Puntland Post - Latest" xmlUrl="https://puntlandpost.net/feed/"/>
+            <outline type="rss" text="Somali Guardian - Latest" title="Somali Guardian - Latest" xmlUrl="https://somaliguardian.com/feed/"/>
+            <outline type="rss" text="Somaliland Standard - Latest" title="Somaliland Standard - Latest" xmlUrl="https://somalilandstandard.com/feed/"/>
+            <outline type="rss" text="The Somali Digest - Latest" title="The Somali Digest - Latest" xmlUrl="https://thesomalidigest.com/feed/"/>
+        </outline>
+    </body>
+</opml>

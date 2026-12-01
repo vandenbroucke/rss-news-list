@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Denmark (DNK)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Denmark (DNK)" title="Denmark (DNK)">
+            <outline type="rss" text="Danmarks Radio - Alle nyheder" title="Danmarks Radio - Alle nyheder" xmlUrl="https://www.dr.dk/nyheder/service/feeds/allenyheder"/>
+            <outline type="rss" text="Danmarks Radio - Indland" title="Danmarks Radio - Indland" xmlUrl="https://www.dr.dk/nyheder/service/feeds/indland"/>
+            <outline type="rss" text="Danmarks Radio - Udland" title="Danmarks Radio - Udland" xmlUrl="https://www.dr.dk/nyheder/service/feeds/udland"/>
+            <outline type="rss" text="Danmarks Radio - Penge" title="Danmarks Radio - Penge" xmlUrl="https://www.dr.dk/nyheder/service/feeds/penge"/>
+            <outline type="rss" text="Danmarks Radio - Sporten" title="Danmarks Radio - Sporten" xmlUrl="https://www.dr.dk/nyheder/service/feeds/sporten"/>
+            <outline type="rss" text="Politiken - Seneste nyt" title="Politiken - Seneste nyt" xmlUrl="https://politiken.dk/rss/senestenyt.rss"/>
+            <outline type="rss" text="Jyllands-Posten - Seneste" title="Jyllands-Posten - Seneste" xmlUrl="https://feeds.jp.dk/jp/seneste"/>
+            <outline type="rss" text="Berlingske - Seneste" title="Berlingske - Seneste" xmlUrl="https://www.berlingske.dk/content/rss"/>
+            <outline type="rss" text="Dagbladet Information - Nyheder" title="Dagbladet Information - Nyheder" xmlUrl="https://www.information.dk/feed"/>
+            <outline type="rss" text="Børsen - Seneste nyt" title="Børsen - Seneste nyt" xmlUrl="https://borsen.dk/rss"/>
+            <outline type="rss" text="Altinget - Seneste" title="Altinget - Seneste" xmlUrl="https://www.altinget.dk/rss"/>
+            <outline type="rss" text="The Local Denmark - All news" title="The Local Denmark - All news" xmlUrl="https://feeds.thelocal.com/rss/builder/dk"/>
+        </outline>
+    </body>
+</opml>

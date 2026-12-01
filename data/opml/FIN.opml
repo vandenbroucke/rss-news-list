@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Finland (FIN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Finland (FIN)" title="Finland (FIN)">
+            <outline type="rss" text="Yleisradio - Pääuutiset" title="Yleisradio - Pääuutiset" xmlUrl="https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"/>
+            <outline type="rss" text="Yleisradio - News (English)" title="Yleisradio - News (English)" xmlUrl="https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"/>
+            <outline type="rss" text="Helsingin Sanomat - Tuoreimmat" title="Helsingin Sanomat - Tuoreimmat" xmlUrl="https://www.hs.fi/rss/tuoreimmat.xml"/>
+            <outline type="rss" text="Ilta-Sanomat - Tuoreimmat" title="Ilta-Sanomat - Tuoreimmat" xmlUrl="https://www.is.fi/rss/tuoreimmat.xml"/>
+            <outline type="rss" text="Iltalehti - Tuoreimmat" title="Iltalehti - Tuoreimmat" xmlUrl="https://www.iltalehti.fi/rss.xml"/>
+            <outline type="rss" text="MTV Uutiset - Uusimmat" title="MTV Uutiset - Uusimmat" xmlUrl="https://www.mtvuutiset.fi/api/feed/rss/mtv_uusimmat_100"/>
+            <outline type="rss" text="Kauppalehti - Pääuutiset" title="Kauppalehti - Pääuutiset" xmlUrl="https://feeds.kauppalehti.fi/rss/main"/>
+            <outline type="rss" text="Yleisradio - Kotimaa" title="Yleisradio - Kotimaa" xmlUrl="https://yle.fi/rss/t/18-34837/fi"/>
+            <outline type="rss" text="Yleisradio - Svenska Yle: Senaste nytt" title="Yleisradio - Svenska Yle: Senaste nytt" xmlUrl="https://svenska.yle.fi/rss/senaste-nytt"/>
+            <outline type="rss" text="Hufvudstadsbladet - Senaste" title="Hufvudstadsbladet - Senaste" xmlUrl="https://www.hbl.fi/feeds/feed.xml"/>
+            <outline type="rss" text="Turun Sanomat - Etusivu" title="Turun Sanomat - Etusivu" xmlUrl="https://www.ts.fi/rss.xml"/>
+            <outline type="rss" text="Verkkouutiset - Uusimmat" title="Verkkouutiset - Uusimmat" xmlUrl="https://www.verkkouutiset.fi/feed/"/>
+        </outline>
+    </body>
+</opml>

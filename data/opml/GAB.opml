@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Gabon (GAB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Gabon (GAB)" title="Gabon (GAB)">
+            <outline type="rss" text="Gabonreview - Latest" title="Gabonreview - Latest" xmlUrl="https://www.gabonreview.com/feed/"/>
+            <outline type="rss" text="Direct Infos Gabon - Latest" title="Direct Infos Gabon - Latest" xmlUrl="https://directinfosgabon.com/feed/"/>
+            <outline type="rss" text="Gabonmediatime - Latest" title="Gabonmediatime - Latest" xmlUrl="https://www.gabonmediatime.com/feed/"/>
+            <outline type="rss" text="Gabonactu - Latest" title="Gabonactu - Latest" xmlUrl="https://gabonactu.com/feed/"/>
+            <outline type="rss" text="Gabon Eco - Latest" title="Gabon Eco - Latest" xmlUrl="https://www.gaboneco.com/feed/"/>
+            <outline type="rss" text="Agence Gabonaise de Presse - Latest" title="Agence Gabonaise de Presse - Latest" xmlUrl="https://agpgabon.ga/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from India (IND)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="India (IND)" title="India (IND)">
+            <outline type="rss" text="India Times - Top Stories" title="India Times - Top Stories" xmlUrl="http://timesofindia.indiatimes.com/rssfeedstopstories.cms"/>
+            <outline type="rss" text="India Times - Most Recent Stories" title="India Times - Most Recent Stories" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/1221656.cms"/>
+            <outline type="rss" text="India Times - India" title="India Times - India" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms"/>
+            <outline type="rss" text="India Times - World" title="India Times - World" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/296589292.cms"/>
+            <outline type="rss" text="India Times - NRI" title="India Times - NRI" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/7098551.cms"/>
+            <outline type="rss" text="India Times - Business" title="India Times - Business" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/1898055.cms"/>
+            <outline type="rss" text="India Times - Cricket" title="India Times - Cricket" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/4719161.cms"/>
+            <outline type="rss" text="India Times - Sports" title="India Times - Sports" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/4719148.cms"/>
+            <outline type="rss" text="India Times - Health" title="India Times - Health" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/3908999.cms"/>
+            <outline type="rss" text="India Times - Science" title="India Times - Science" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms"/>
+            <outline type="rss" text="India Times - Environment" title="India Times - Environment" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/2647163.cms"/>
+            <outline type="rss" text="India Times - Tech" title="India Times - Tech" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/5880659.cms"/>
+            <outline type="rss" text="India Times - Education" title="India Times - Education" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/913168846.cms"/>
+            <outline type="rss" text="India Times - Sunday TOI" title="India Times - Sunday TOI" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/1945062111.cms"/>
+            <outline type="rss" text="India Times - Opinion" title="India Times - Opinion" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/784865811.cms"/>
+            <outline type="rss" text="India Times - Entertainment" title="India Times - Entertainment" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/1081479906.cms"/>
+            <outline type="rss" text="India Times - Life &amp; Style" title="India Times - Life &amp; Style" xmlUrl="http://timesofindia.indiatimes.com/rssfeeds/2886704.cms"/>
+            <outline type="rss" text="India Times - Most Read" title="India Times - Most Read" xmlUrl="http://timesofindia.indiatimes.com/rssfeedmostread.cms"/>
+            <outline type="rss" text="India Times - Most Commented" title="India Times - Most Commented" xmlUrl="http://timesofindia.indiatimes.com/rssfeedmostcommented.cms"/>
+        </outline>
+    </body>
+</opml>

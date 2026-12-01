@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Uzbekistan (UZB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Uzbekistan (UZB)" title="Uzbekistan (UZB)">
+            <outline type="rss" text="Kun.uz - Latest" title="Kun.uz - Latest" xmlUrl="https://kun.uz/news/rss"/>
+            <outline type="rss" text="Gazeta.uz - English" title="Gazeta.uz - English" xmlUrl="https://www.gazeta.uz/en/rss/"/>
+            <outline type="rss" text="Gazeta.uz - Latest" title="Gazeta.uz - Latest" xmlUrl="https://www.gazeta.uz/ru/rss/"/>
+            <outline type="rss" text="Kun.uz - English" title="Kun.uz - English" xmlUrl="https://kun.uz/en/news/rss"/>
+            <outline type="rss" text="Spot.uz - Latest" title="Spot.uz - Latest" xmlUrl="https://www.spot.uz/rss/"/>
+            <outline type="rss" text="National News Agency of Uzbekistan - English" title="National News Agency of Uzbekistan - English" xmlUrl="https://uza.uz/en/rss"/>
+            <outline type="rss" text="Daryo - Latest" title="Daryo - Latest" xmlUrl="https://daryo.uz/feed/"/>
+            <outline type="rss" text="UzDaily - English" title="UzDaily - English" xmlUrl="https://uzdaily.uz/en/rss"/>
+            <outline type="rss" text="Daryo - English" title="Daryo - English" xmlUrl="https://daryo.uz/en/feed/"/>
+            <outline type="rss" text="Podrobno.uz - Latest" title="Podrobno.uz - Latest" xmlUrl="https://podrobno.uz/rss/"/>
+            <outline type="rss" text="Review.uz - Latest" title="Review.uz - Latest" xmlUrl="https://review.uz/rss"/>
+        </outline>
+    </body>
+</opml>

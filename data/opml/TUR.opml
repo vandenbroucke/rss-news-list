@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Türkiye (TUR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Türkiye (TUR)" title="Türkiye (TUR)">
+            <outline type="rss" text="Daily Sabah - Turkey" title="Daily Sabah - Turkey" xmlUrl="https://www.dailysabah.com/rssFeed/turkey"/>
+            <outline type="rss" text="Hürriyet - Front page" title="Hürriyet - Front page" xmlUrl="https://www.hurriyet.com.tr/rss/anasayfa"/>
+            <outline type="rss" text="NTV - Agenda" title="NTV - Agenda" xmlUrl="https://www.ntv.com.tr/gundem.rss"/>
+            <outline type="rss" text="CNN Türk - Latest" title="CNN Türk - Latest" xmlUrl="https://www.cnnturk.com/feed/rss/all/news"/>
+            <outline type="rss" text="Habertürk - Latest" title="Habertürk - Latest" xmlUrl="https://www.haberturk.com/rss"/>
+            <outline type="rss" text="Cumhuriyet - Breaking" title="Cumhuriyet - Breaking" xmlUrl="https://www.cumhuriyet.com.tr/rss/son_dakika.xml"/>
+            <outline type="rss" text="Milliyet - Agenda" title="Milliyet - Agenda" xmlUrl="https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml"/>
+            <outline type="rss" text="Anadolu Agency - Latest (English)" title="Anadolu Agency - Latest (English)" xmlUrl="https://www.aa.com.tr/en/rss/default?cat=guncel"/>
+            <outline type="rss" text="Anadolu Agency - Latest" title="Anadolu Agency - Latest" xmlUrl="https://www.aa.com.tr/tr/rss/default?cat=guncel"/>
+            <outline type="rss" text="Sabah - Agenda" title="Sabah - Agenda" xmlUrl="https://www.sabah.com.tr/rss/gundem.xml"/>
+            <outline type="rss" text="Bianet - English" title="Bianet - English" xmlUrl="https://bianet.org/biamag.rss"/>
+            <outline type="rss" text="Sözcü - Latest" title="Sözcü - Latest" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-sozcu"/>
+        </outline>
+    </body>
+</opml>

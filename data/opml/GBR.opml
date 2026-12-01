@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from United Kingdom (GBR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="United Kingdom (GBR)" title="United Kingdom (GBR)">
+            <outline type="rss" text="British Broadcasting Corporation - Top Stories" title="British Broadcasting Corporation - Top Stories" xmlUrl="http://feeds.bbci.co.uk/news/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - World" title="British Broadcasting Corporation - World" xmlUrl="http://feeds.bbci.co.uk/news/world/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - UK" title="British Broadcasting Corporation - UK" xmlUrl="http://feeds.bbci.co.uk/news/uk/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Business" title="British Broadcasting Corporation - Business" xmlUrl="http://feeds.bbci.co.uk/news/business/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Politics" title="British Broadcasting Corporation - Politics" xmlUrl="http://feeds.bbci.co.uk/news/politics/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Health" title="British Broadcasting Corporation - Health" xmlUrl="http://feeds.bbci.co.uk/news/health/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Education and Family" title="British Broadcasting Corporation - Education and Family" xmlUrl="http://feeds.bbci.co.uk/news/education/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Science and Environment" title="British Broadcasting Corporation - Science and Environment" xmlUrl="http://feeds.bbci.co.uk/news/science_and_environment/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Technology" title="British Broadcasting Corporation - Technology" xmlUrl="http://feeds.bbci.co.uk/news/technology/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Entertainment and Arts" title="British Broadcasting Corporation - Entertainment and Arts" xmlUrl="http://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Africa" title="British Broadcasting Corporation - Africa" xmlUrl="http://feeds.bbci.co.uk/news/world/africa/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Asia" title="British Broadcasting Corporation - Asia" xmlUrl="http://feeds.bbci.co.uk/news/world/asia/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Europe" title="British Broadcasting Corporation - Europe" xmlUrl="http://feeds.bbci.co.uk/news/world/europe/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Latin America" title="British Broadcasting Corporation - Latin America" xmlUrl="http://feeds.bbci.co.uk/news/world/latin_america/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Middle East" title="British Broadcasting Corporation - Middle East" xmlUrl="http://feeds.bbci.co.uk/news/world/middle_east/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - US &amp; Canada" title="British Broadcasting Corporation - US &amp; Canada" xmlUrl="http://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - England" title="British Broadcasting Corporation - England" xmlUrl="http://feeds.bbci.co.uk/news/england/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Northern Ireland" title="British Broadcasting Corporation - Northern Ireland" xmlUrl="http://feeds.bbci.co.uk/news/northern_ireland/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Scotland" title="British Broadcasting Corporation - Scotland" xmlUrl="http://feeds.bbci.co.uk/news/scotland/rss.xml"/>
+            <outline type="rss" text="British Broadcasting Corporation - Wales" title="British Broadcasting Corporation - Wales" xmlUrl="http://feeds.bbci.co.uk/news/wales/rss.xml"/>
+            <outline type="rss" text="The Guardian - World News" title="The Guardian - World News" xmlUrl="https://www.theguardian.com/world/rss"/>
+            <outline type="rss" text="The Guardian - UK news" title="The Guardian - UK news" xmlUrl="https://www.theguardian.com/uk-news/rss"/>
+            <outline type="rss" text="The Guardian - Europe" title="The Guardian - Europe" xmlUrl="https://www.theguardian.com/world/europe-news/rss"/>
+            <outline type="rss" text="The Guardian - Politics" title="The Guardian - Politics" xmlUrl="https://www.theguardian.com/politics/rss"/>
+            <outline type="rss" text="The Guardian - Business" title="The Guardian - Business" xmlUrl="https://www.theguardian.com/business/rss"/>
+            <outline type="rss" text="The Guardian - Technology" title="The Guardian - Technology" xmlUrl="https://www.theguardian.com/technology/rss"/>
+            <outline type="rss" text="The Guardian - Environment" title="The Guardian - Environment" xmlUrl="https://www.theguardian.com/environment/rss"/>
+            <outline type="rss" text="The Guardian - Science" title="The Guardian - Science" xmlUrl="https://www.theguardian.com/science/rss"/>
+            <outline type="rss" text="The Guardian - Sport" title="The Guardian - Sport" xmlUrl="https://www.theguardian.com/sport/rss"/>
+            <outline type="rss" text="The Guardian - Culture" title="The Guardian - Culture" xmlUrl="https://www.theguardian.com/culture/rss"/>
+            <outline type="rss" text="The Independent - World News" title="The Independent - World News" xmlUrl="http://www.independent.co.uk/news/world/rss"/>
+            <outline type="rss" text="The Independent - UK" title="The Independent - UK" xmlUrl="https://www.independent.co.uk/news/uk/rss"/>
+            <outline type="rss" text="The Independent - Europe" title="The Independent - Europe" xmlUrl="https://www.independent.co.uk/news/world/europe/rss"/>
+            <outline type="rss" text="The Independent - Business" title="The Independent - Business" xmlUrl="https://www.independent.co.uk/news/business/rss"/>
+            <outline type="rss" text="The Independent - Sport" title="The Independent - Sport" xmlUrl="https://www.independent.co.uk/sport/rss"/>
+            <outline type="rss" text="Daily Express - News" title="Daily Express - News" xmlUrl="https://www.express.co.uk/posts/rss/77/news"/>
+            <outline type="rss" text="Daily Express - UK" title="Daily Express - UK" xmlUrl="https://www.express.co.uk/posts/rss/1/uk"/>
+            <outline type="rss" text="Daily Express - World" title="Daily Express - World" xmlUrl="https://www.express.co.uk/posts/rss/78/world"/>
+            <outline type="rss" text="Daily Express - Weird" title="Daily Express - Weird" xmlUrl="https://www.express.co.uk/posts/rss/80/weird"/>
+            <outline type="rss" text="Daily Express - Royal" title="Daily Express - Royal" xmlUrl="https://www.express.co.uk/posts/rss/106/royal"/>
+            <outline type="rss" text="Daily Express - Politics" title="Daily Express - Politics" xmlUrl="https://www.express.co.uk/posts/rss/139/politics"/>
+            <outline type="rss" text="Daily Express - Science" title="Daily Express - Science" xmlUrl="https://www.express.co.uk/posts/rss/151/science"/>
+            <outline type="rss" text="Daily Express - Weather" title="Daily Express - Weather" xmlUrl="https://www.express.co.uk/posts/rss/153/weather"/>
+            <outline type="rss" text="Daily Express - Nature" title="Daily Express - Nature" xmlUrl="https://www.express.co.uk/posts/rss/128/nature"/>
+            <outline type="rss" text="Daily Express - History" title="Daily Express - History" xmlUrl="https://www.express.co.uk/posts/rss/141/history"/>
+            <outline type="rss" text="Daily Express - Obituaries" title="Daily Express - Obituaries" xmlUrl="https://www.express.co.uk/posts/rss/140/obituaries"/>
+            <outline type="rss" text="Daily Express - Clarifications and Corrections" title="Daily Express - Clarifications and Corrections" xmlUrl="https://www.express.co.uk/posts/rss/149/clarificationsandcorrections"/>
+            <outline type="rss" text="Daily Express - Showbiz &amp; TV" title="Daily Express - Showbiz &amp; TV" xmlUrl="https://www.express.co.uk/posts/rss/152/showbiztv"/>
+            <outline type="rss" text="Daily Express - Celebrity News" title="Daily Express - Celebrity News" xmlUrl="https://www.express.co.uk/posts/rss/79/celebritynews"/>
+            <outline type="rss" text="Daily Express - TV &amp; Radio" title="Daily Express - TV &amp; Radio" xmlUrl="https://www.express.co.uk/posts/rss/20/tvradio"/>
+            <outline type="rss" text="Daily Express - Sport" title="Daily Express - Sport" xmlUrl="https://www.express.co.uk/posts/rss/65/sport"/>
+            <outline type="rss" text="Daily Express - Football" title="Daily Express - Football" xmlUrl="https://www.express.co.uk/posts/rss/67/football"/>
+            <outline type="rss" text="Daily Express - Tennis" title="Daily Express - Tennis" xmlUrl="https://www.express.co.uk/posts/rss/72/tennis"/>
+            <outline type="rss" text="Daily Express - F1" title="Daily Express - F1" xmlUrl="https://www.express.co.uk/posts/rss/73/f1"/>
+            <outline type="rss" text="Daily Express - Rugby" title="Daily Express - Rugby" xmlUrl="https://www.express.co.uk/posts/rss/69/rugby"/>
+            <outline type="rss" text="Daily Express - Boxing" title="Daily Express - Boxing" xmlUrl="https://www.express.co.uk/posts/rss/102/boxing"/>
+            <outline type="rss" text="Daily Express - Golf" title="Daily Express - Golf" xmlUrl="https://www.express.co.uk/posts/rss/71/golf"/>
+            <outline type="rss" text="Daily Express - NFL" title="Daily Express - NFL" xmlUrl="https://www.express.co.uk/posts/rss/172/nfl"/>
+            <outline type="rss" text="Daily Express - UFC" title="Daily Express - UFC" xmlUrl="https://www.express.co.uk/posts/rss/167/ufc"/>
+            <outline type="rss" text="Daily Express - Cricket" title="Daily Express - Cricket" xmlUrl="https://www.express.co.uk/posts/rss/68/cricket"/>
+            <outline type="rss" text="Daily Express - Other" title="Daily Express - Other" xmlUrl="https://www.express.co.uk/posts/rss/4/other"/>
+            <outline type="rss" text="Daily Express - NBA" title="Daily Express - NBA" xmlUrl="https://www.express.co.uk/posts/rss/170/nba"/>
+            <outline type="rss" text="Daily Express - Racing" title="Daily Express - Racing" xmlUrl="https://www.express.co.uk/posts/rss/74/racing"/>
+            <outline type="rss" text="Daily Express - Express Comment" title="Daily Express - Express Comment" xmlUrl="https://www.express.co.uk/posts/rss/41/expresscomment"/>
+            <outline type="rss" text="Daily Express - Finance" title="Daily Express - Finance" xmlUrl="https://www.express.co.uk/posts/rss/21/finance"/>
+            <outline type="rss" text="Daily Express - City &amp; Business" title="Daily Express - City &amp; Business" xmlUrl="https://www.express.co.uk/posts/rss/22/citybusiness"/>
+            <outline type="rss" text="Daily Express - Personal Finance" title="Daily Express - Personal Finance" xmlUrl="https://www.express.co.uk/posts/rss/23/personalfinance"/>
+            <outline type="rss" text="Daily Express - The Crusader" title="Daily Express - The Crusader" xmlUrl="https://www.express.co.uk/posts/rss/17/thecrusader"/>
+            <outline type="rss" text="Daily Express - Retirement" title="Daily Express - Retirement" xmlUrl="https://www.express.co.uk/posts/rss/50/retirement"/>
+            <outline type="rss" text="Daily Express - Travel" title="Daily Express - Travel" xmlUrl="https://www.express.co.uk/posts/rss/132/travel"/>
+            <outline type="rss" text="Daily Express - Cruise" title="Daily Express - Cruise" xmlUrl="https://www.express.co.uk/posts/rss/135/cruise"/>
+            <outline type="rss" text="Daily Express - Activity Holidays" title="Daily Express - Activity Holidays" xmlUrl="https://www.express.co.uk/posts/rss/133/activityholidays"/>
+            <outline type="rss" text="Daily Express - Beach Holidays" title="Daily Express - Beach Holidays" xmlUrl="https://www.express.co.uk/posts/rss/134/beachholidays"/>
+            <outline type="rss" text="Daily Express - Short &amp; City breaks" title="Daily Express - Short &amp; City breaks" xmlUrl="https://www.express.co.uk/posts/rss/136/shortcitybreaks"/>
+            <outline type="rss" text="Daily Express - Travel News" title="Daily Express - Travel News" xmlUrl="https://www.express.co.uk/posts/rss/25/travelnews"/>
+            <outline type="rss" text="Daily Express - Entertainment" title="Daily Express - Entertainment" xmlUrl="https://www.express.co.uk/posts/rss/18/entertainment"/>
+            <outline type="rss" text="Daily Express - Gaming" title="Daily Express - Gaming" xmlUrl="https://www.express.co.uk/posts/rss/143/gaming"/>
+            <outline type="rss" text="Daily Express - Theatre" title="Daily Express - Theatre" xmlUrl="https://www.express.co.uk/posts/rss/38/theatre"/>
+            <outline type="rss" text="Daily Express - Films" title="Daily Express - Films" xmlUrl="https://www.express.co.uk/posts/rss/36/films"/>
+            <outline type="rss" text="Daily Express - Books" title="Daily Express - Books" xmlUrl="https://www.express.co.uk/posts/rss/39/books"/>
+            <outline type="rss" text="Daily Express - Music" title="Daily Express - Music" xmlUrl="https://www.express.co.uk/posts/rss/35/music"/>
+            <outline type="rss" text="Daily Express - Life &amp; Style" title="Daily Express - Life &amp; Style" xmlUrl="https://www.express.co.uk/posts/rss/8/lifestyle"/>
+            <outline type="rss" text="Daily Express - Life" title="Daily Express - Life" xmlUrl="https://www.express.co.uk/posts/rss/130/life"/>
+            <outline type="rss" text="Daily Express - Style" title="Daily Express - Style" xmlUrl="https://www.express.co.uk/posts/rss/12/style"/>
+            <outline type="rss" text="Daily Express - Health" title="Daily Express - Health" xmlUrl="https://www.express.co.uk/posts/rss/11/health"/>
+            <outline type="rss" text="Daily Express - Cars" title="Daily Express - Cars" xmlUrl="https://www.express.co.uk/posts/rss/24/cars"/>
+            <outline type="rss" text="Daily Express - Garden" title="Daily Express - Garden" xmlUrl="https://www.express.co.uk/posts/rss/13/garden"/>
+            <outline type="rss" text="Daily Express - Property" title="Daily Express - Property" xmlUrl="https://www.express.co.uk/posts/rss/51/property"/>
+            <outline type="rss" text="Daily Express - Food" title="Daily Express - Food" xmlUrl="https://www.express.co.uk/posts/rss/14/food"/>
+            <outline type="rss" text="Daily Express - Tech" title="Daily Express - Tech" xmlUrl="https://www.express.co.uk/posts/rss/59/tech"/>
+            <outline type="rss" text="Daily Express - Diets" title="Daily Express - Diets" xmlUrl="https://www.express.co.uk/posts/rss/126/diets"/>
+            <outline type="rss" text="Daily Mirror - World News" title="Daily Mirror - World News" xmlUrl="http://www.mirror.co.uk/news/world-news/rss.xml"/>
+            <outline type="rss" text="Sky News - Home" title="Sky News - Home" xmlUrl="https://feeds.skynews.com/feeds/rss/home.xml"/>
+            <outline type="rss" text="Sky News - UK" title="Sky News - UK" xmlUrl="https://feeds.skynews.com/feeds/rss/uk.xml"/>
+            <outline type="rss" text="Sky News - World" title="Sky News - World" xmlUrl="https://feeds.skynews.com/feeds/rss/world.xml"/>
+            <outline type="rss" text="Sky News - US" title="Sky News - US" xmlUrl="https://feeds.skynews.com/feeds/rss/us.xml"/>
+            <outline type="rss" text="Sky News - Business" title="Sky News - Business" xmlUrl="https://feeds.skynews.com/feeds/rss/business.xml"/>
+            <outline type="rss" text="Sky News - Politics" title="Sky News - Politics" xmlUrl="https://feeds.skynews.com/feeds/rss/politics.xml"/>
+            <outline type="rss" text="Sky News - Technology" title="Sky News - Technology" xmlUrl="http://feeds.skynews.com/feeds/rss/technology.xml"/>
+            <outline type="rss" text="Sky News - Entertainment" title="Sky News - Entertainment" xmlUrl="https://feeds.skynews.com/feeds/rss/entertainment.xml"/>
+            <outline type="rss" text="Sky News - Strange News" title="Sky News - Strange News" xmlUrl="https://feeds.skynews.com/feeds/rss/strange.xml"/>
+            <outline type="rss" text="The Economist - World News" title="The Economist - World News" xmlUrl="https://www.economist.com/the-world-this-week/rss.xml"/>
+            <outline type="rss" text="The Economist - Europe" title="The Economist - Europe" xmlUrl="https://www.economist.com/europe/rss.xml"/>
+            <outline type="rss" text="The Economist - Britain" title="The Economist - Britain" xmlUrl="https://www.economist.com/britain/rss.xml"/>
+            <outline type="rss" text="The Economist - United States" title="The Economist - United States" xmlUrl="https://www.economist.com/united-states/rss.xml"/>
+            <outline type="rss" text="The Economist - The Americas" title="The Economist - The Americas" xmlUrl="https://www.economist.com/the-americas/rss.xml"/>
+            <outline type="rss" text="The Economist - Middle East and Africa" title="The Economist - Middle East and Africa" xmlUrl="https://www.economist.com/middle-east-and-africa/rss.xml"/>
+            <outline type="rss" text="The Economist - Asia" title="The Economist - Asia" xmlUrl="https://www.economist.com/asia/rss.xml"/>
+            <outline type="rss" text="The Economist - China" title="The Economist - China" xmlUrl="https://www.economist.com/china/rss.xml"/>
+            <outline type="rss" text="The Economist - International" title="The Economist - International" xmlUrl="https://www.economist.com/international/rss.xml"/>
+            <outline type="rss" text="The Economist - Business" title="The Economist - Business" xmlUrl="https://www.economist.com/business/rss.xml"/>
+            <outline type="rss" text="The Economist - Science and technology" title="The Economist - Science and technology" xmlUrl="https://www.economist.com/science-and-technology/rss.xml"/>
+            <outline type="rss" text="Carbon Brief - Latest" title="Carbon Brief - Latest" xmlUrl="https://www.carbonbrief.org/feed/"/>
+        </outline>
+    </body>
+</opml>

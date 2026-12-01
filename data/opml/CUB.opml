@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Cuba (CUB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Cuba (CUB)" title="Cuba (CUB)">
+            <outline type="rss" text="Prensa Latina - Latest" title="Prensa Latina - Latest" xmlUrl="https://www.prensa-latina.cu/feed/"/>
+            <outline type="rss" text="Cubadebate - Latest" title="Cubadebate - Latest" xmlUrl="http://www.cubadebate.cu/feed/"/>
+            <outline type="rss" text="OnCuba News - Latest" title="OnCuba News - Latest" xmlUrl="https://oncubanews.com/feed/"/>
+            <outline type="rss" text="elTOQUE - Latest" title="elTOQUE - Latest" xmlUrl="https://eltoque.com/feed"/>
+            <outline type="rss" text="Granma - English" title="Granma - English" xmlUrl="https://en.granma.cu/feed"/>
+            <outline type="rss" text="Escambray - Latest" title="Escambray - Latest" xmlUrl="https://www.escambray.cu/feed/"/>
+            <outline type="rss" text="Prensa Latina - English" title="Prensa Latina - English" xmlUrl="https://www.plenglish.com/feed/"/>
+            <outline type="rss" text="Granma - Latest" title="Granma - Latest" xmlUrl="https://www.granma.cu/feed"/>
+            <outline type="rss" text="Trabajadores - Latest" title="Trabajadores - Latest" xmlUrl="https://www.trabajadores.cu/feed/"/>
+            <outline type="rss" text="14ymedio - Latest" title="14ymedio - Latest" xmlUrl="https://www.14ymedio.com/rss/"/>
+        </outline>
+    </body>
+</opml>

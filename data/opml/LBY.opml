@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Libya (LBY)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Libya (LBY)" title="Libya (LBY)">
+            <outline type="rss" text="Libya Herald - Latest" title="Libya Herald - Latest" xmlUrl="https://libyaherald.com/feed/"/>
+            <outline type="rss" text="Al Marsad - Latest" title="Al Marsad - Latest" xmlUrl="https://almarsad.co/feed/"/>
+            <outline type="rss" text="Libya Update - Latest" title="Libya Update - Latest" xmlUrl="https://libyaupdate.com/feed/"/>
+            <outline type="rss" text="Ean Libya - Latest" title="Ean Libya - Latest" xmlUrl="https://www.eanlibya.com/feed/"/>
+            <outline type="rss" text="Libyan Express - Latest" title="Libyan Express - Latest" xmlUrl="https://www.libyanexpress.com/feed/"/>
+            <outline type="rss" text="Libya Review - Latest" title="Libya Review - Latest" xmlUrl="https://libyareview.com/feed/"/>
+        </outline>
+    </body>
+</opml>

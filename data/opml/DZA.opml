@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Algeria (DZA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Algeria (DZA)" title="Algeria (DZA)">
+            <outline type="rss" text="Tout sur l&apos;Algérie - Latest" title="Tout sur l&apos;Algérie - Latest" xmlUrl="https://www.tsa-algerie.com/feed/"/>
+            <outline type="rss" text="Algérie 360 - Latest" title="Algérie 360 - Latest" xmlUrl="https://www.algerie360.com/feed/"/>
+            <outline type="rss" text="Echorouk - Latest" title="Echorouk - Latest" xmlUrl="https://www.echoroukonline.com/feed"/>
+            <outline type="rss" text="Ennahar - Latest" title="Ennahar - Latest" xmlUrl="https://www.ennaharonline.com/feed/"/>
+            <outline type="rss" text="Algérie Eco - Latest" title="Algérie Eco - Latest" xmlUrl="https://www.algerie-eco.com/feed/"/>
+            <outline type="rss" text="Algérie Patriotique - Latest" title="Algérie Patriotique - Latest" xmlUrl="https://www.algeriepatriotique.com/feed/"/>
+            <outline type="rss" text="Le Matin d&apos;Algérie - Latest" title="Le Matin d&apos;Algérie - Latest" xmlUrl="https://www.lematindalgerie.com/feed/"/>
+            <outline type="rss" text="Observ&apos;Algérie - Latest" title="Observ&apos;Algérie - Latest" xmlUrl="https://www.observalgerie.com/feed/"/>
+        </outline>
+    </body>
+</opml>

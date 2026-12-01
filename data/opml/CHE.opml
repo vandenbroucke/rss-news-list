@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Switzerland (CHE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Switzerland (CHE)" title="Switzerland (CHE)">
+            <outline type="rss" text="Schweizer Radio und Fernsehen - News" title="Schweizer Radio und Fernsehen - News" xmlUrl="https://www.srf.ch/news/bnf/rss/1646"/>
+            <outline type="rss" text="Schweizer Radio und Fernsehen - Schweiz" title="Schweizer Radio und Fernsehen - Schweiz" xmlUrl="https://www.srf.ch/news/bnf/rss/1890"/>
+            <outline type="rss" text="Schweizer Radio und Fernsehen - International" title="Schweizer Radio und Fernsehen - International" xmlUrl="https://www.srf.ch/news/bnf/rss/1922"/>
+            <outline type="rss" text="Schweizer Radio und Fernsehen - Wirtschaft" title="Schweizer Radio und Fernsehen - Wirtschaft" xmlUrl="https://www.srf.ch/news/bnf/rss/1926"/>
+            <outline type="rss" text="Neue Zürcher Zeitung - Neueste" title="Neue Zürcher Zeitung - Neueste" xmlUrl="https://www.nzz.ch/recent.rss"/>
+            <outline type="rss" text="Neue Zürcher Zeitung - International" title="Neue Zürcher Zeitung - International" xmlUrl="https://www.nzz.ch/international.rss"/>
+            <outline type="rss" text="Neue Zürcher Zeitung - Schweiz" title="Neue Zürcher Zeitung - Schweiz" xmlUrl="https://www.nzz.ch/schweiz.rss"/>
+            <outline type="rss" text="Neue Zürcher Zeitung - Wirtschaft" title="Neue Zürcher Zeitung - Wirtschaft" xmlUrl="https://www.nzz.ch/wirtschaft.rss"/>
+            <outline type="rss" text="Neue Zürcher Zeitung - Feuilleton" title="Neue Zürcher Zeitung - Feuilleton" xmlUrl="https://www.nzz.ch/feuilleton.rss"/>
+            <outline type="rss" text="Neue Zürcher Zeitung - Sport" title="Neue Zürcher Zeitung - Sport" xmlUrl="https://www.nzz.ch/sport.rss"/>
+            <outline type="rss" text="Le Temps - Articles" title="Le Temps - Articles" xmlUrl="https://www.letemps.ch/articles.rss"/>
+        </outline>
+    </body>
+</opml>

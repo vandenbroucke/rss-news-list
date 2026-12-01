@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Tonga (TON)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Tonga (TON)" title="Tonga (TON)">
+            <outline type="rss" text="Kaniva Tonga - Latest" title="Kaniva Tonga - Latest" xmlUrl="https://www.kanivatonga.co.nz/feed/"/>
+            <outline type="rss" text="Tonga Broadcasting Commission - Latest" title="Tonga Broadcasting Commission - Latest" xmlUrl="https://tbc.to/feed"/>
+            <outline type="rss" text="Matangi Tonga - Latest" title="Matangi Tonga - Latest" xmlUrl="https://matangitonga.to/rss.xml"/>
+            <outline type="rss" text="Government of Tonga - Latest" title="Government of Tonga - Latest" xmlUrl="https://www.gov.to/feed/"/>
+        </outline>
+    </body>
+</opml>

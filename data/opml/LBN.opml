@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Lebanon (LBN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Lebanon (LBN)" title="Lebanon (LBN)">
+            <outline type="rss" text="LBCI - English" title="LBCI - English" xmlUrl="https://www.lbcgroup.tv/Rss/latest-news/en"/>
+            <outline type="rss" text="Annahar - Latest" title="Annahar - Latest" xmlUrl="https://www.annahar.com/rss"/>
+            <outline type="rss" text="National News Agency - English" title="National News Agency - English" xmlUrl="https://www.nna-leb.gov.lb/en/rss"/>
+            <outline type="rss" text="Executive Magazine - Latest" title="Executive Magazine - Latest" xmlUrl="https://www.executive-magazine.com/feed"/>
+            <outline type="rss" text="Daraj - Latest" title="Daraj - Latest" xmlUrl="https://daraj.media/feed/"/>
+            <outline type="rss" text="The961 - Latest" title="The961 - Latest" xmlUrl="https://www.the961.com/feed/"/>
+            <outline type="rss" text="Beirut Today - Latest" title="Beirut Today - Latest" xmlUrl="https://beirut-today.com/feed/"/>
+        </outline>
+    </body>
+</opml>

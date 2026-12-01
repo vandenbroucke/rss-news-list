@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Israel (ISR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Israel (ISR)" title="Israel (ISR)">
+            <outline type="rss" text="The Times of Israel - Latest" title="The Times of Israel - Latest" xmlUrl="https://www.timesofisrael.com/feed/"/>
+            <outline type="rss" text="Haaretz - Latest" title="Haaretz - Latest" xmlUrl="https://www.haaretz.com/srv/haaretz-latest-headlines"/>
+            <outline type="rss" text="+972 Magazine - Latest" title="+972 Magazine - Latest" xmlUrl="https://www.972mag.com/feed/"/>
+            <outline type="rss" text="The Jerusalem Post - Israel" title="The Jerusalem Post - Israel" xmlUrl="https://www.jpost.com/rss/rssfeedsisraelnews.aspx"/>
+            <outline type="rss" text="Globes - English" title="Globes - English" xmlUrl="https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942"/>
+            <outline type="rss" text="Israel Hayom - Latest" title="Israel Hayom - Latest" xmlUrl="https://www.israelhayom.com/feed/"/>
+            <outline type="rss" text="Arutz Sheva - Latest" title="Arutz Sheva - Latest" xmlUrl="https://www.israelnationalnews.com/Rss.aspx"/>
+            <outline type="rss" text="Jewish News Syndicate - Latest" title="Jewish News Syndicate - Latest" xmlUrl="https://www.jns.org/feed/"/>
+            <outline type="rss" text="Maariv - Latest" title="Maariv - Latest" xmlUrl="https://www.maariv.co.il/Rss/RssChadashot"/>
+            <outline type="rss" text="Walla - Latest" title="Walla - Latest" xmlUrl="https://rss.walla.co.il/feed/1"/>
+            <outline type="rss" text="Ynet - Latest (Hebrew)" title="Ynet - Latest (Hebrew)" xmlUrl="https://www.ynet.co.il/Integration/StoryRss2.xml"/>
+        </outline>
+    </body>
+</opml>

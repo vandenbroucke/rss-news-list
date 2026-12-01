@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Kazakhstan (KAZ)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Kazakhstan (KAZ)" title="Kazakhstan (KAZ)">
+            <outline type="rss" text="The Astana Times - Latest" title="The Astana Times - Latest" xmlUrl="https://astanatimes.com/feed/"/>
+            <outline type="rss" text="Kazinform - English" title="Kazinform - English" xmlUrl="https://www.inform.kz/rss/eng.xml"/>
+            <outline type="rss" text="Tengrinews - Latest" title="Tengrinews - Latest" xmlUrl="https://tengrinews.kz/news.rss"/>
+            <outline type="rss" text="Kursiv - Latest" title="Kursiv - Latest" xmlUrl="https://kz.kursiv.media/feed/"/>
+            <outline type="rss" text="Total.kz - Latest" title="Total.kz - Latest" xmlUrl="https://total.kz/ru/rss"/>
+            <outline type="rss" text="Egemen Qazaqstan - Latest" title="Egemen Qazaqstan - Latest" xmlUrl="https://egemen.kz/rss"/>
+            <outline type="rss" text="Inbusiness.kz - Latest" title="Inbusiness.kz - Latest" xmlUrl="https://inbusiness.kz/ru/rss"/>
+            <outline type="rss" text="Tengrinews - English" title="Tengrinews - English" xmlUrl="https://en.tengrinews.kz/news.rss"/>
+        </outline>
+    </body>
+</opml>

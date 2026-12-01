@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Nepal (NPL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Nepal (NPL)" title="Nepal (NPL)">
+            <outline type="rss" text="Nepali Times - Latest" title="Nepali Times - Latest" xmlUrl="https://nepalitimes.com/feed"/>
+            <outline type="rss" text="Ratopati - Latest" title="Ratopati - Latest" xmlUrl="https://ratopati.com/feed"/>
+            <outline type="rss" text="Setopati - Latest" title="Setopati - Latest" xmlUrl="https://www.setopati.com/feed"/>
+            <outline type="rss" text="Onlinekhabar - Latest" title="Onlinekhabar - Latest" xmlUrl="https://www.onlinekhabar.com/feed"/>
+            <outline type="rss" text="Onlinekhabar - English" title="Onlinekhabar - English" xmlUrl="https://english.onlinekhabar.com/feed"/>
+            <outline type="rss" text="Khabarhub - English" title="Khabarhub - English" xmlUrl="https://english.khabarhub.com/feed/"/>
+            <outline type="rss" text="Himal Khabar - Latest" title="Himal Khabar - Latest" xmlUrl="https://www.himalkhabar.com/feed"/>
+            <outline type="rss" text="The Rising Nepal - Latest" title="The Rising Nepal - Latest" xmlUrl="https://risingnepaldaily.com/rss"/>
+        </outline>
+    </body>
+</opml>

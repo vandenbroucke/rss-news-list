@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Sudan (SDN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Sudan (SDN)" title="Sudan (SDN)">
+            <outline type="rss" text="Radio Dabanga - Latest" title="Radio Dabanga - Latest" xmlUrl="https://www.dabangasudan.org/ar/feed"/>
+            <outline type="rss" text="Radio Dabanga - English" title="Radio Dabanga - English" xmlUrl="https://www.dabangasudan.org/en/feed"/>
+            <outline type="rss" text="Sudanile - Latest" title="Sudanile - Latest" xmlUrl="https://sudanile.com/feed/"/>
+            <outline type="rss" text="Sudan Tribune - Latest" title="Sudan Tribune - Latest" xmlUrl="https://sudantribune.net/feed/"/>
+            <outline type="rss" text="Ayin Network - English" title="Ayin Network - English" xmlUrl="https://3ayin.com/en/feed/"/>
+            <outline type="rss" text="Baj News - Latest" title="Baj News - Latest" xmlUrl="https://www.bajnews.net/feed"/>
+        </outline>
+    </body>
+</opml>

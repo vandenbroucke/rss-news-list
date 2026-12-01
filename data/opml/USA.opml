@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from United States (USA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="United States (USA)" title="United States (USA)">
+            <outline type="rss" text="Consumer News and Business Channel - Top News" title="Consumer News and Business Channel - Top News" xmlUrl="https://www.cnbc.com/id/100003114/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - World News" title="Consumer News and Business Channel - World News" xmlUrl="https://www.cnbc.com/id/100727362/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - US News" title="Consumer News and Business Channel - US News" xmlUrl="https://www.cnbc.com/id/15837362/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Asia News" title="Consumer News and Business Channel - Asia News" xmlUrl="https://www.cnbc.com/id/19832390/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Europe News" title="Consumer News and Business Channel - Europe News" xmlUrl="https://www.cnbc.com/id/19794221/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Business" title="Consumer News and Business Channel - Business" xmlUrl="https://www.cnbc.com/id/10001147/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Earnings" title="Consumer News and Business Channel - Earnings" xmlUrl="https://www.cnbc.com/id/15839135/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Commentary" title="Consumer News and Business Channel - Commentary" xmlUrl="https://www.cnbc.com/id/100370673/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Economy" title="Consumer News and Business Channel - Economy" xmlUrl="https://www.cnbc.com/id/20910258/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Finance" title="Consumer News and Business Channel - Finance" xmlUrl="https://www.cnbc.com/id/10000664/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Technology" title="Consumer News and Business Channel - Technology" xmlUrl="https://www.cnbc.com/id/19854910/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Politics" title="Consumer News and Business Channel - Politics" xmlUrl="https://www.cnbc.com/id/10000113/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Health Care" title="Consumer News and Business Channel - Health Care" xmlUrl="https://www.cnbc.com/id/10000108/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Real Estate" title="Consumer News and Business Channel - Real Estate" xmlUrl="https://www.cnbc.com/id/10000115/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Wealth" title="Consumer News and Business Channel - Wealth" xmlUrl="https://www.cnbc.com/id/10001054/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Autos" title="Consumer News and Business Channel - Autos" xmlUrl="https://www.cnbc.com/id/10000101/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Energy" title="Consumer News and Business Channel - Energy" xmlUrl="https://www.cnbc.com/id/19836768/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Media" title="Consumer News and Business Channel - Media" xmlUrl="https://www.cnbc.com/id/10000110/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Retail" title="Consumer News and Business Channel - Retail" xmlUrl="https://www.cnbc.com/id/10000116/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Travel" title="Consumer News and Business Channel - Travel" xmlUrl="https://www.cnbc.com/id/10000739/device/rss/rss.html"/>
+            <outline type="rss" text="Consumer News and Business Channel - Small Business" title="Consumer News and Business Channel - Small Business" xmlUrl="https://www.cnbc.com/id/44877279/device/rss/rss.html"/>
+            <outline type="rss" text="New York Times - World" title="New York Times - World" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/World.xml"/>
+            <outline type="rss" text="New York Times - Africa" title="New York Times - Africa" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml"/>
+            <outline type="rss" text="New York Times - Americas" title="New York Times - Americas" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/Americas.xml"/>
+            <outline type="rss" text="New York Times - Asia Pacific" title="New York Times - Asia Pacific" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml"/>
+            <outline type="rss" text="New York Times - Europe" title="New York Times - Europe" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/Europe.xml"/>
+            <outline type="rss" text="New York Times - Middle East" title="New York Times - Middle East" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"/>
+            <outline type="rss" text="New York Times - U.S." title="New York Times - U.S." xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/US.xml"/>
+            <outline type="rss" text="New York Times - Education" title="New York Times - Education" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/Education.xml"/>
+            <outline type="rss" text="New York Times - Politics" title="New York Times - Politics" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/Politics.xml"/>
+            <outline type="rss" text="New York Times - N.Y./Region" title="New York Times - N.Y./Region" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/NYRegion.xml"/>
+            <outline type="rss" text="New York Times - Business" title="New York Times - Business" xmlUrl="http://feeds.nytimes.com/nyt/rss/Business"/>
+            <outline type="rss" text="New York Times - Energy &amp; Environment" title="New York Times - Energy &amp; Environment" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/EnergyEnvironment.xml"/>
+            <outline type="rss" text="New York Times - Economy" title="New York Times - Economy" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/Economy.xml"/>
+            <outline type="rss" text="New York Times - DealBook" title="New York Times - DealBook" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/Dealbook.xml"/>
+            <outline type="rss" text="New York Times - Media &amp; Advertising" title="New York Times - Media &amp; Advertising" xmlUrl="https://www.nytimes.com/services/xml/rss/nyt/MediaandAdvertising.xml"/>
+            <outline type="rss" text="New York Times - Technology" title="New York Times - Technology" xmlUrl="http://feeds.nytimes.com/nyt/rss/Technology"/>
+            <outline type="rss" text="New York Times - Baseball" title="New York Times - Baseball" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Baseball.xml"/>
+            <outline type="rss" text="New York Times - Golf" title="New York Times - Golf" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Golf.xml"/>
+            <outline type="rss" text="New York Times - Hockey" title="New York Times - Hockey" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Hockey.xml"/>
+            <outline type="rss" text="New York Times - Soccer" title="New York Times - Soccer" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Soccer.xml"/>
+            <outline type="rss" text="New York Times - Tennis" title="New York Times - Tennis" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml"/>
+            <outline type="rss" text="Google News - World" title="Google News - World" xmlUrl="https://news.google.com/news/rss/headlines/section/topic/WORLD?ned=us&amp;hl=en"/>
+            <outline type="rss" text="BuzzFeed News - World" title="BuzzFeed News - World" xmlUrl="https://www.buzzfeed.com/world.xml"/>
+            <outline type="rss" text="Defence Blog - All News" title="Defence Blog - All News" xmlUrl="https://defence-blog.com/feed/"/>
+            <outline type="rss" text="National Public Radio - World News" title="National Public Radio - World News" xmlUrl="http://www.npr.org/rss/rss.php?id=1004"/>
+            <outline type="rss" text="Time - Top Stories" title="Time - Top Stories" xmlUrl="http://feeds2.feedburner.com/time/topstories"/>
+            <outline type="rss" text="Time - Most Emailed" title="Time - Most Emailed" xmlUrl="http://feeds2.feedburner.com/time/mostemailed"/>
+            <outline type="rss" text="Time - NewsFeed" title="Time - NewsFeed" xmlUrl="http://feeds.feedburner.com/time/newsfeed"/>
+            <outline type="rss" text="Time - U.S." title="Time - U.S." xmlUrl="http://feeds2.feedburner.com/time/nation"/>
+            <outline type="rss" text="Time - Swampland" title="Time - Swampland" xmlUrl="http://feeds.feedburner.com/timeblogs/swampland"/>
+            <outline type="rss" text="Time - Business" title="Time - Business" xmlUrl="http://feeds2.feedburner.com/time/business"/>
+            <outline type="rss" text="Time - Techland" title="Time - Techland" xmlUrl="http://feeds.feedburner.com/timeblogs/nerd_world"/>
+            <outline type="rss" text="Time - Healthland" title="Time - Healthland" xmlUrl="http://feeds.feedburner.com/time/healthland"/>
+            <outline type="rss" text="Time - Science" title="Time - Science" xmlUrl="http://feeds2.feedburner.com/time/scienceandhealth"/>
+            <outline type="rss" text="Time - Entertainment" title="Time - Entertainment" xmlUrl="http://feeds2.feedburner.com/time/entertainment"/>
+            <outline type="rss" text="CBS - Top Stories" title="CBS - Top Stories" xmlUrl="https://www.cbsnews.com/latest/rss/main"/>
+            <outline type="rss" text="CBS - U.S." title="CBS - U.S." xmlUrl="https://www.cbsnews.com/latest/rss/us"/>
+            <outline type="rss" text="CBS - Politics" title="CBS - Politics" xmlUrl="https://www.cbsnews.com/latest/rss/politics"/>
+            <outline type="rss" text="CBS - World" title="CBS - World" xmlUrl="https://www.cbsnews.com/latest/rss/world"/>
+            <outline type="rss" text="CBS - SciTech" title="CBS - SciTech" xmlUrl="https://www.cbsnews.com/latest/rss/tech"/>
+            <outline type="rss" text="CBS - Health" title="CBS - Health" xmlUrl="https://www.cbsnews.com/latest/rss/health"/>
+            <outline type="rss" text="CBS - Entertainment" title="CBS - Entertainment" xmlUrl="https://www.cbsnews.com/latest/rss/entertainment"/>
+            <outline type="rss" text="CBS - MoneyWatch" title="CBS - MoneyWatch" xmlUrl="https://www.cbsnews.com/latest/rss/moneywatch"/>
+            <outline type="rss" text="CBS - Opinion" title="CBS - Opinion" xmlUrl="https://www.cbsnews.com/feeds/rss/opinion.rss"/>
+            <outline type="rss" text="American Broadcasting Company News - Breaking News" title="American Broadcasting Company News - Breaking News" xmlUrl="http://feeds.abcnews.com/abcnews/topstories"/>
+            <outline type="rss" text="Vox News - World News" title="Vox News - World News" xmlUrl="http://www.vox.com/rss/index.xml"/>
+            <outline type="rss" text="Raw Story - World News" title="Raw Story - World News" xmlUrl="https://www.rawstory.com/category/world/feed/"/>
+            <outline type="rss" text="Washington Times - Culture" title="Washington Times - Culture" xmlUrl="https://www.washingtontimes.com/rss/headlines/culture/"/>
+            <outline type="rss" text="Washington Times - Opinion" title="Washington Times - Opinion" xmlUrl="https://www.washingtontimes.com/rss/headlines/opinion/"/>
+            <outline type="rss" text="Washington Times - Sports" title="Washington Times - Sports" xmlUrl="https://www.washingtontimes.com/rss/headlines/sports/"/>
+            <outline type="rss" text="Washington Times - Advocacy" title="Washington Times - Advocacy" xmlUrl="https://www.washingtontimes.com/rss/headlines/advocacy/"/>
+            <outline type="rss" text="Washington Times - All News" title="Washington Times - All News" xmlUrl="https://www.washingtontimes.com/rss/headlines/news/"/>
+            <outline type="rss" text="The Seattle Times - All Seatle News" title="The Seattle Times - All Seatle News" xmlUrl="https://www.seattletimes.com/seattle-news/feed/"/>
+            <outline type="rss" text="The Seattle Times - All Nation and World" title="The Seattle Times - All Nation and World" xmlUrl="https://www.seattletimes.com/nation-world/feed/"/>
+            <outline type="rss" text="The Seattle Times - All Business" title="The Seattle Times - All Business" xmlUrl="https://www.seattletimes.com/business/feed/"/>
+            <outline type="rss" text="The Seattle Times - All Sports" title="The Seattle Times - All Sports" xmlUrl="https://www.seattletimes.com/sports/feed/"/>
+            <outline type="rss" text="The Seattle Times - All Entertainment" title="The Seattle Times - All Entertainment" xmlUrl="https://www.seattletimes.com/entertainment/feed/"/>
+            <outline type="rss" text="The Seattle Times - All Life" title="The Seattle Times - All Life" xmlUrl="https://www.seattletimes.com/life/feed/"/>
+            <outline type="rss" text="The Seattle Times - All Opinion" title="The Seattle Times - All Opinion" xmlUrl="https://www.seattletimes.com/opinion/feed/"/>
+            <outline type="rss" text="CBN News - RSS" title="CBN News - RSS" xmlUrl="https://www1.cbn.com/rss-cbn-articles-cbnnews.xml"/>
+            <outline type="rss" text="CBN News - RSS - Inside Israel" title="CBN News - RSS - Inside Israel" xmlUrl="https://www1.cbn.com/rss-cbn-news-insideisrael.xml"/>
+            <outline type="rss" text="CBN News - RSS - Politics" title="CBN News - RSS - Politics" xmlUrl="https://www1.cbn.com/rss-cbn-news-politics.xml"/>
+            <outline type="rss" text="CBN News - RSS - Christian World News" title="CBN News - RSS - Christian World News" xmlUrl="https://www1.cbn.com/rss-cbn-news-christianworldnews.xml"/>
+            <outline type="rss" text="CBN News - RSS - Health and Science" title="CBN News - RSS - Health and Science" xmlUrl="https://www1.cbn.com/rss-cbn-news-health.xml"/>
+            <outline type="rss" text="CBN News - RSS - Finance" title="CBN News - RSS - Finance" xmlUrl="https://www1.cbn.com/rss-cbn-news-finance.xml"/>
+            <outline type="rss" text="Fox News - Latest Headlines" title="Fox News - Latest Headlines" xmlUrl="http://feeds.foxnews.com/foxnews/latest"/>
+            <outline type="rss" text="Fox News - Most Popular" title="Fox News - Most Popular" xmlUrl="http://feeds.foxnews.com/foxnews/most-popular"/>
+            <outline type="rss" text="Fox News - Entertainment" title="Fox News - Entertainment" xmlUrl="http://feeds.foxnews.com/foxnews/entertainment"/>
+            <outline type="rss" text="Fox News - Health" title="Fox News - Health" xmlUrl="http://feeds.foxnews.com/foxnews/health"/>
+            <outline type="rss" text="Fox News - Lifestyle" title="Fox News - Lifestyle" xmlUrl="http://feeds.foxnews.com/foxnews/section/lifestyle"/>
+            <outline type="rss" text="Fox News - Opinion" title="Fox News - Opinion" xmlUrl="http://feeds.foxnews.com/foxnews/opinion"/>
+            <outline type="rss" text="Fox News - Politics" title="Fox News - Politics" xmlUrl="http://feeds.foxnews.com/foxnews/politics"/>
+            <outline type="rss" text="Fox News - Science" title="Fox News - Science" xmlUrl="http://feeds.foxnews.com/foxnews/science"/>
+            <outline type="rss" text="Fox News - Tech" title="Fox News - Tech" xmlUrl="http://feeds.foxnews.com/foxnews/tech"/>
+            <outline type="rss" text="Fox News - Travel" title="Fox News - Travel" xmlUrl="http://feeds.foxnews.com/foxnews/internal/travel/mixed"/>
+            <outline type="rss" text="Fox News - U.S." title="Fox News - U.S." xmlUrl="http://feeds.foxnews.com/foxnews/national"/>
+            <outline type="rss" text="Fox News - World" title="Fox News - World" xmlUrl="http://feeds.foxnews.com/foxnews/world"/>
+            <outline type="rss" text="NBC News - All" title="NBC News - All" xmlUrl="http://feeds.nbcnews.com/nbcnews/public/news"/>
+            <outline type="rss" text="Huffington Post - Celebrity" title="Huffington Post - Celebrity" xmlUrl="https://www.huffpost.com/section/celebrity/feed"/>
+            <outline type="rss" text="Huffington Post - Entertainment" title="Huffington Post - Entertainment" xmlUrl="https://www.huffpost.com/section/entertainment/feed"/>
+            <outline type="rss" text="Huffington Post - Environment" title="Huffington Post - Environment" xmlUrl="https://www.huffpost.com/section/green/feed"/>
+            <outline type="rss" text="Huffington Post - Health" title="Huffington Post - Health" xmlUrl="https://www.huffpost.com/section/health/feed"/>
+            <outline type="rss" text="Huffington Post - HuffPost Personal" title="Huffington Post - HuffPost Personal" xmlUrl="https://www.huffpost.com/section/huffpost-personal/feed"/>
+            <outline type="rss" text="Huffington Post - Media" title="Huffington Post - Media" xmlUrl="https://www.huffpost.com/section/media/feed"/>
+            <outline type="rss" text="Huffington Post - Money" title="Huffington Post - Money" xmlUrl="https://www.huffpost.com/section/money/feed"/>
+            <outline type="rss" text="Huffington Post - Politics" title="Huffington Post - Politics" xmlUrl="https://www.huffpost.com/section/politics/feed"/>
+            <outline type="rss" text="Huffington Post - Relationships" title="Huffington Post - Relationships" xmlUrl="https://www.huffpost.com/section/relationships/feed"/>
+            <outline type="rss" text="Huffington Post - Religion" title="Huffington Post - Religion" xmlUrl="https://www.huffpost.com/section/religion/feed"/>
+            <outline type="rss" text="Huffington Post - Science" title="Huffington Post - Science" xmlUrl="https://www.huffpost.com/section/science/feed"/>
+            <outline type="rss" text="Huffington Post - Sports" title="Huffington Post - Sports" xmlUrl="https://www.huffpost.com/section/sports/feed"/>
+            <outline type="rss" text="Huffington Post - Style &amp; Beauty" title="Huffington Post - Style &amp; Beauty" xmlUrl="https://www.huffpost.com/section/style/feed"/>
+            <outline type="rss" text="Huffington Post - TV &amp; Film" title="Huffington Post - TV &amp; Film" xmlUrl="https://www.huffpost.com/section/tv/feed"/>
+            <outline type="rss" text="Huffington Post - Tech" title="Huffington Post - Tech" xmlUrl="https://www.huffpost.com/section/technology/feed"/>
+            <outline type="rss" text="Huffington Post - Travel" title="Huffington Post - Travel" xmlUrl="https://www.huffpost.com/section/travel/feed"/>
+            <outline type="rss" text="Huffington Post - U.S. News" title="Huffington Post - U.S. News" xmlUrl="https://www.huffpost.com/section/us-news/feed"/>
+            <outline type="rss" text="Huffington Post - Weird News" title="Huffington Post - Weird News" xmlUrl="https://www.huffpost.com/section/weird-news/feed"/>
+            <outline type="rss" text="Huffington Post - Wellness" title="Huffington Post - Wellness" xmlUrl="https://www.huffpost.com/section/healthy-living/feed"/>
+            <outline type="rss" text="Huffington Post - Women" title="Huffington Post - Women" xmlUrl="https://www.huffpost.com/section/women/feed"/>
+            <outline type="rss" text="Huffington Post - World News" title="Huffington Post - World News" xmlUrl="https://www.huffpost.com/section/world-news/feed"/>
+            <outline type="rss" text="The Atlantic - All" title="The Atlantic - All" xmlUrl="https://www.theatlantic.com/feed/all/"/>
+            <outline type="rss" text="The Baltimore Banner - Latest" title="The Baltimore Banner - Latest" xmlUrl="https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/"/>
+            <outline type="rss" text="Axios - Latest" title="Axios - Latest" xmlUrl="https://www.axios.com/feeds/feed.rss"/>
+            <outline type="rss" text="Business Insider - All" title="Business Insider - All" xmlUrl="https://feeds.businessinsider.com/custom/all"/>
+            <outline type="rss" text="Courthouse News Service - Latest" title="Courthouse News Service - Latest" xmlUrl="https://www.courthousenews.com/feed/"/>
+            <outline type="rss" text="Fast Company - Latest" title="Fast Company - Latest" xmlUrl="https://www.fastcompany.com/latest/rss"/>
+            <outline type="rss" text="Grist - Latest" title="Grist - Latest" xmlUrl="https://grist.org/feed/"/>
+            <outline type="rss" text="Heatmap News - Latest" title="Heatmap News - Latest" xmlUrl="https://heatmap.news/feeds/feed.rss"/>
+            <outline type="rss" text="KFF Health News - Latest" title="KFF Health News - Latest" xmlUrl="https://kffhealthnews.org/feed/"/>
+            <outline type="rss" text="Live Science - Latest" title="Live Science - Latest" xmlUrl="https://www.livescience.com/feeds.xml"/>
+            <outline type="rss" text="Nieman Journalism Lab - Latest" title="Nieman Journalism Lab - Latest" xmlUrl="https://www.niemanlab.org/feed/"/>
+            <outline type="rss" text="ProPublica - Main" title="ProPublica - Main" xmlUrl="https://www.propublica.org/feeds/propublica/main"/>
+            <outline type="rss" text="Reason - Latest" title="Reason - Latest" xmlUrl="https://reason.com/feed/"/>
+            <outline type="rss" text="SCOTUSblog - Latest" title="SCOTUSblog - Latest" xmlUrl="https://www.scotusblog.com/feed/"/>
+            <outline type="rss" text="Stateline - Latest" title="Stateline - Latest" xmlUrl="https://stateline.org/feed/"/>
+            <outline type="rss" text="MIT Technology Review - Latest" title="MIT Technology Review - Latest" xmlUrl="https://www.technologyreview.com/feed/"/>
+            <outline type="rss" text="The Intercept - Latest" title="The Intercept - Latest" xmlUrl="https://theintercept.com/feed/?rss"/>
+            <outline type="rss" text="Tom&apos;s Hardware - Latest" title="Tom&apos;s Hardware - Latest" xmlUrl="https://www.tomshardware.com/feeds.xml"/>
+            <outline type="rss" text="VTDigger - Latest" title="VTDigger - Latest" xmlUrl="https://vtdigger.org/feed/"/>
+        </outline>
+    </body>
+</opml>

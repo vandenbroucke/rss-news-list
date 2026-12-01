@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Paraguay (PRY)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Paraguay (PRY)" title="Paraguay (PRY)">
+            <outline type="rss" text="ABC Color - Latest" title="ABC Color - Latest" xmlUrl="https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="La Nación - Latest" title="La Nación - Latest" xmlUrl="https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="MarketData - Latest" title="MarketData - Latest" xmlUrl="https://marketdata.com.py/feed/"/>
+            <outline type="rss" text="El Independiente - Latest" title="El Independiente - Latest" xmlUrl="https://independiente.com.py/feed/"/>
+            <outline type="rss" text="La Clave - Latest" title="La Clave - Latest" xmlUrl="https://www.laclave.com.py/feed/"/>
+        </outline>
+    </body>
+</opml>

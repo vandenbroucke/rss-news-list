@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Cyprus (CYP)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Cyprus (CYP)" title="Cyprus (CYP)">
+            <outline type="rss" text="Phileleftheros - Latest" title="Phileleftheros - Latest" xmlUrl="https://www.philenews.com/feed/"/>
+            <outline type="rss" text="Alpha News - Latest" title="Alpha News - Latest" xmlUrl="https://www.alphanews.live/feed"/>
+            <outline type="rss" text="Cyprus Mail - Latest" title="Cyprus Mail - Latest" xmlUrl="https://cyprus-mail.com/feed/"/>
+            <outline type="rss" text="Sigma Live - Latest" title="Sigma Live - Latest" xmlUrl="https://www.sigmalive.com/rss"/>
+            <outline type="rss" text="Politis - Latest" title="Politis - Latest" xmlUrl="https://politis.com.cy/feed/"/>
+            <outline type="rss" text="Cyprus Times - Latest" title="Cyprus Times - Latest" xmlUrl="https://cyprustimes.com/feed/"/>
+            <outline type="rss" text="Financial Mirror - Latest" title="Financial Mirror - Latest" xmlUrl="https://www.financialmirror.com/feed/"/>
+            <outline type="rss" text="Omega Live - Latest" title="Omega Live - Latest" xmlUrl="https://www.omegalive.com.cy/feed/"/>
+        </outline>
+    </body>
+</opml>

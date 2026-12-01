@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Argentina (ARG)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Argentina (ARG)" title="Argentina (ARG)">
+            <outline type="rss" text="Clarín - Latest" title="Clarín - Latest" xmlUrl="https://www.clarin.com/rss/lo-ultimo/"/>
+            <outline type="rss" text="Clarín - Politics" title="Clarín - Politics" xmlUrl="https://www.clarin.com/rss/politica/"/>
+            <outline type="rss" text="Clarín - Economy" title="Clarín - Economy" xmlUrl="https://www.clarin.com/rss/economia/"/>
+            <outline type="rss" text="Clarín - World" title="Clarín - World" xmlUrl="https://www.clarin.com/rss/mundo/"/>
+            <outline type="rss" text="Infobae - Latest" title="Infobae - Latest" xmlUrl="https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Perfil - Latest" title="Perfil - Latest" xmlUrl="https://www.perfil.com/feed"/>
+            <outline type="rss" text="La Nación - Latest" title="La Nación - Latest" xmlUrl="https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Ámbito - Latest" title="Ámbito - Latest" xmlUrl="https://www.ambito.com/rss/pages/home.xml"/>
+            <outline type="rss" text="El Cronista - Latest" title="El Cronista - Latest" xmlUrl="https://www.cronista.com/files/rss/news.xml"/>
+            <outline type="rss" text="Chequeado - Latest" title="Chequeado - Latest" xmlUrl="https://chequeado.com/feed/"/>
+            <outline type="rss" text="Buenos Aires Times - Latest" title="Buenos Aires Times - Latest" xmlUrl="https://www.batimes.com.ar/feed"/>
+            <outline type="rss" text="elDiarioAR - Latest" title="elDiarioAR - Latest" xmlUrl="https://www.eldiarioar.com/rss/"/>
+        </outline>
+    </body>
+</opml>

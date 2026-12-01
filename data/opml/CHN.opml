@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from China (CHN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="China (CHN)" title="China (CHN)">
+            <outline type="rss" text="China Global Television Network - China" title="China Global Television Network - China" xmlUrl="https://www.cgtn.com/subscribe/rss/section/china.xml"/>
+            <outline type="rss" text="China Global Television Network - World" title="China Global Television Network - World" xmlUrl="https://www.cgtn.com/subscribe/rss/section/world.xml"/>
+            <outline type="rss" text="China Global Television Network - Business" title="China Global Television Network - Business" xmlUrl="https://www.cgtn.com/subscribe/rss/section/business.xml"/>
+            <outline type="rss" text="Global Times - All news" title="Global Times - All news" xmlUrl="https://www.globaltimes.cn/rss/outbrain.xml"/>
+            <outline type="rss" text="Sixth Tone - All news" title="Sixth Tone - All news" xmlUrl="https://www.sixthtone.com/rss"/>
+            <outline type="rss" text="China Global Television Network - Culture" title="China Global Television Network - Culture" xmlUrl="https://www.cgtn.com/subscribe/rss/section/culture.xml"/>
+            <outline type="rss" text="China Global Television Network - Sports" title="China Global Television Network - Sports" xmlUrl="https://www.cgtn.com/subscribe/rss/section/sports.xml"/>
+            <outline type="rss" text="China News Service - Latest" title="China News Service - Latest" xmlUrl="http://www.ecns.cn/rss/rss.xml"/>
+            <outline type="rss" text="TechNode - Latest" title="TechNode - Latest" xmlUrl="https://technode.com/feed/"/>
+            <outline type="rss" text="Pandaily - Latest" title="Pandaily - Latest" xmlUrl="https://pandaily.com/feed/"/>
+            <outline type="rss" text="RADII - Latest" title="RADII - Latest" xmlUrl="https://radii.co/feed"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Guyana (GUY)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Guyana (GUY)" title="Guyana (GUY)">
+            <outline type="rss" text="Kaieteur News - Latest" title="Kaieteur News - Latest" xmlUrl="https://www.kaieteurnewsonline.com/feed/"/>
+            <outline type="rss" text="Guyana Times - Latest" title="Guyana Times - Latest" xmlUrl="https://guyanatimesgy.com/feed/"/>
+            <outline type="rss" text="Demerara Waves - Latest" title="Demerara Waves - Latest" xmlUrl="https://demerarawaves.com/feed/"/>
+            <outline type="rss" text="iNews Guyana - Latest" title="iNews Guyana - Latest" xmlUrl="https://www.inewsguyana.com/feed/"/>
+            <outline type="rss" text="Guyana Chronicle - Latest" title="Guyana Chronicle - Latest" xmlUrl="https://guyanachronicle.com/feed/"/>
+            <outline type="rss" text="OilNOW - Latest" title="OilNOW - Latest" xmlUrl="https://oilnow.gy/feed/"/>
+            <outline type="rss" text="Department of Public Information - Latest" title="Department of Public Information - Latest" xmlUrl="https://dpi.gov.gy/feed/"/>
+            <outline type="rss" text="Village Voice - Latest" title="Village Voice - Latest" xmlUrl="https://villagevoicenews.com/feed/"/>
+        </outline>
+    </body>
+</opml>

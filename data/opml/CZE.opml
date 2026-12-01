@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Czechia (CZE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Czechia (CZE)" title="Czechia (CZE)">
+            <outline type="rss" text="ČT24 (Česká televize) - Hlavní zprávy" title="ČT24 (Česká televize) - Hlavní zprávy" xmlUrl="https://ct24.ceskatelevize.cz/rss/hlavni-zpravy"/>
+            <outline type="rss" text="iROZHLAS (Český rozhlas) - Zprávy" title="iROZHLAS (Český rozhlas) - Zprávy" xmlUrl="https://www.irozhlas.cz/rss/irozhlas"/>
+            <outline type="rss" text="iDNES.cz - Zpravodaj" title="iDNES.cz - Zpravodaj" xmlUrl="https://servis.idnes.cz/rss.aspx?c=zpravodaj"/>
+            <outline type="rss" text="Novinky.cz - Nejnovější" title="Novinky.cz - Nejnovější" xmlUrl="https://www.novinky.cz/rss"/>
+            <outline type="rss" text="Aktuálně.cz - Zprávy" title="Aktuálně.cz - Zprávy" xmlUrl="https://zpravy.aktualne.cz/rss/"/>
+            <outline type="rss" text="Seznam Zprávy - Nejnovější" title="Seznam Zprávy - Nejnovější" xmlUrl="https://www.seznamzpravy.cz/rss"/>
+            <outline type="rss" text="Deník.cz - Vše" title="Deník.cz - Vše" xmlUrl="https://www.denik.cz/rss/vse.xml"/>
+            <outline type="rss" text="Hospodářské noviny - Vše" title="Hospodářské noviny - Vše" xmlUrl="https://hn.cz/?m=rss"/>
+            <outline type="rss" text="Echo24 - Nejnovější" title="Echo24 - Nejnovější" xmlUrl="https://www.echo24.cz/rss/s"/>
+            <outline type="rss" text="FORUM 24 - Nejnovější" title="FORUM 24 - Nejnovější" xmlUrl="https://www.forum24.cz/feed"/>
+            <outline type="rss" text="Radio Prague International - Latest articles (English)" title="Radio Prague International - Latest articles (English)" xmlUrl="https://english.radio.cz/rcz-rss/en"/>
+            <outline type="rss" text="Expats.cz - Latest news" title="Expats.cz - Latest news" xmlUrl="https://www.expats.cz/feed/"/>
+        </outline>
+    </body>
+</opml>

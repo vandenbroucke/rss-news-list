@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Haiti (HTI)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Haiti (HTI)" title="Haiti (HTI)">
+            <outline type="rss" text="Le Nouvelliste - Latest" title="Le Nouvelliste - Latest" xmlUrl="https://lenouvelliste.com/rss"/>
+            <outline type="rss" text="Haiti Standard - Latest" title="Haiti Standard - Latest" xmlUrl="https://haitistandard.com/feed/"/>
+            <outline type="rss" text="Juno7 - Latest" title="Juno7 - Latest" xmlUrl="https://www.juno7.ht/feed/"/>
+            <outline type="rss" text="Haiti Libre - English" title="Haiti Libre - English" xmlUrl="https://www.haitilibre.com/rss-flash-en.xml"/>
+            <outline type="rss" text="AlterPresse - Latest" title="AlterPresse - Latest" xmlUrl="https://www.alterpresse.org/spip.php?page=backend"/>
+            <outline type="rss" text="Haiti Libre - Latest" title="Haiti Libre - Latest" xmlUrl="https://www.haitilibre.com/rss-flash.xml"/>
+            <outline type="rss" text="Radio Télévision Caraïbes - Latest" title="Radio Télévision Caraïbes - Latest" xmlUrl="https://radiotelevisioncaraibes.com/feed/"/>
+            <outline type="rss" text="Vant Bèf Info - Latest" title="Vant Bèf Info - Latest" xmlUrl="https://vantbefinfo.com/feed/"/>
+            <outline type="rss" text="Rezo Nòdwès - Latest" title="Rezo Nòdwès - Latest" xmlUrl="https://rezonodwes.com/feed"/>
+        </outline>
+    </body>
+</opml>

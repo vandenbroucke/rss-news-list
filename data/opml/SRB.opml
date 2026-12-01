@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Serbia (SRB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Serbia (SRB)" title="Serbia (SRB)">
+            <outline type="rss" text="Balkan Insight (BIRN) - All news" title="Balkan Insight (BIRN) - All news" xmlUrl="https://balkaninsight.com/feed/"/>
+            <outline type="rss" text="B92 - Najnovije" title="B92 - Najnovije" xmlUrl="https://www.b92.net/feed/"/>
+            <outline type="rss" text="N1 Srbija - Najnovije" title="N1 Srbija - Najnovije" xmlUrl="https://n1info.rs/feed/"/>
+            <outline type="rss" text="Danas - Najnovije" title="Danas - Najnovije" xmlUrl="https://www.danas.rs/feed/"/>
+            <outline type="rss" text="Политика (Politika) - Најновије (Latest)" title="Политика (Politika) - Најновије (Latest)" xmlUrl="https://www.politika.rs/rss/"/>
+            <outline type="rss" text="Nova.rs - Najnovije" title="Nova.rs - Najnovije" xmlUrl="https://nova.rs/feed/"/>
+            <outline type="rss" text="Insajder - Najnovije vesti" title="Insajder - Najnovije vesti" xmlUrl="https://insajder.net/feed.xml"/>
+            <outline type="rss" text="Cenzolovka - Najnovije" title="Cenzolovka - Najnovije" xmlUrl="https://www.cenzolovka.rs/feed/"/>
+            <outline type="rss" text="Vreme - Najnovije" title="Vreme - Najnovije" xmlUrl="https://vreme.com/feed/"/>
+            <outline type="rss" text="Južne vesti - Najnovije" title="Južne vesti - Najnovije" xmlUrl="https://www.juznevesti.com/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Moldova (MDA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Moldova (MDA)" title="Moldova (MDA)">
+            <outline type="rss" text="NewsMaker - Latest" title="NewsMaker - Latest" xmlUrl="https://newsmaker.md/feed/"/>
+            <outline type="rss" text="Ziarul de Gardă - Latest" title="Ziarul de Gardă - Latest" xmlUrl="https://www.zdg.md/feed/"/>
+            <outline type="rss" text="Radio Moldova - Latest" title="Radio Moldova - Latest" xmlUrl="https://radiomoldova.md/rss"/>
+            <outline type="rss" text="TV8 - Latest" title="TV8 - Latest" xmlUrl="https://tv8.md/feed"/>
+            <outline type="rss" text="Moldova.org - Latest" title="Moldova.org - Latest" xmlUrl="https://www.moldova.org/feed/"/>
+            <outline type="rss" text="Realitatea.md - Latest" title="Realitatea.md - Latest" xmlUrl="https://realitatea.md/feed/"/>
+        </outline>
+    </body>
+</opml>

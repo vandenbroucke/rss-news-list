@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Trinidad and Tobago (TTO)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Trinidad and Tobago (TTO)" title="Trinidad and Tobago (TTO)">
+            <outline type="rss" text="CNC3 - Latest" title="CNC3 - Latest" xmlUrl="https://www.cnc3.co.tt/feed/"/>
+        </outline>
+    </body>
+</opml>

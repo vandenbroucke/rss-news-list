@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Vietnam (VNM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Vietnam (VNM)" title="Vietnam (VNM)">
+            <outline type="rss" text="VnExpress - Latest" title="VnExpress - Latest" xmlUrl="https://vnexpress.net/rss/tin-moi-nhat.rss"/>
+            <outline type="rss" text="VnExpress - International" title="VnExpress - International" xmlUrl="https://e.vnexpress.net/rss/news.rss"/>
+            <outline type="rss" text="VnExpress - Business" title="VnExpress - Business" xmlUrl="https://vnexpress.net/rss/kinh-doanh.rss"/>
+            <outline type="rss" text="Thanh Nien - Latest" title="Thanh Nien - Latest" xmlUrl="https://thanhnien.vn/rss/home.rss"/>
+            <outline type="rss" text="VietnamPlus - Latest" title="VietnamPlus - Latest" xmlUrl="https://www.vietnamplus.vn/rss/home.rss"/>
+            <outline type="rss" text="Nhan Dan - English" title="Nhan Dan - English" xmlUrl="https://en.nhandan.vn/rss/home.rss"/>
+            <outline type="rss" text="Dan Tri - Latest" title="Dan Tri - Latest" xmlUrl="https://dantri.com.vn/rss/home.rss"/>
+            <outline type="rss" text="Tien Phong - Latest" title="Tien Phong - Latest" xmlUrl="https://tienphong.vn/rss/home.rss"/>
+            <outline type="rss" text="Tuoi Tre - Latest" title="Tuoi Tre - Latest" xmlUrl="https://tuoitre.vn/rss/tin-moi-nhat.rss"/>
+        </outline>
+    </body>
+</opml>

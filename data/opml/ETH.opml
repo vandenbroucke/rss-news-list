@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Ethiopia (ETH)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Ethiopia (ETH)" title="Ethiopia (ETH)">
+            <outline type="rss" text="Capital Ethiopia - Latest" title="Capital Ethiopia - Latest" xmlUrl="https://www.capitalethiopia.com/feed/"/>
+            <outline type="rss" text="Addis Fortune - Latest" title="Addis Fortune - Latest" xmlUrl="https://addisfortune.news/feed/"/>
+            <outline type="rss" text="Ethiopia Insight - Latest" title="Ethiopia Insight - Latest" xmlUrl="https://www.ethiopia-insight.com/feed/"/>
+            <outline type="rss" text="Wazema Radio - Latest" title="Wazema Radio - Latest" xmlUrl="https://wazemaradio.com/feed/"/>
+            <outline type="rss" text="Fana Broadcasting Corporate - English" title="Fana Broadcasting Corporate - English" xmlUrl="https://www.fanabc.com/english/feed/"/>
+            <outline type="rss" text="Ethiopia Observer - Latest" title="Ethiopia Observer - Latest" xmlUrl="https://www.ethiopiaobserver.com/feed/"/>
+            <outline type="rss" text="Fana Broadcasting Corporate - Latest" title="Fana Broadcasting Corporate - Latest" xmlUrl="https://www.fanabc.com/feed/"/>
+        </outline>
+    </body>
+</opml>

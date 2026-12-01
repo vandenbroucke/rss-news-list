@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Mozambique (MOZ)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Mozambique (MOZ)" title="Mozambique (MOZ)">
+            <outline type="rss" text="Club of Mozambique - Latest" title="Club of Mozambique - Latest" xmlUrl="https://clubofmozambique.com/feed/"/>
+            <outline type="rss" text="O País - Latest" title="O País - Latest" xmlUrl="https://opais.co.mz/feed/"/>
+            <outline type="rss" text="Zitamar News - Latest" title="Zitamar News - Latest" xmlUrl="https://www.zitamar.com/feed/"/>
+            <outline type="rss" text="Carta de Moçambique - Latest" title="Carta de Moçambique - Latest" xmlUrl="https://cartamz.com/feed"/>
+            <outline type="rss" text="Canal de Moçambique - Latest" title="Canal de Moçambique - Latest" xmlUrl="https://canal.co.mz/feed"/>
+            <outline type="rss" text="Ikweli - Latest" title="Ikweli - Latest" xmlUrl="https://ikweli.co.mz/feed"/>
+            <outline type="rss" text="Evidências - Latest" title="Evidências - Latest" xmlUrl="https://evidencias.co.mz/feed/"/>
+            <outline type="rss" text="Notícias - Latest" title="Notícias - Latest" xmlUrl="https://www.jornalnoticias.co.mz/feed/"/>
+        </outline>
+    </body>
+</opml>

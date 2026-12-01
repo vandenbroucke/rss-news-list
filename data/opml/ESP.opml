@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Spain (ESP)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Spain (ESP)" title="Spain (ESP)">
+            <outline type="rss" text="El País - Portada" title="El País - Portada" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"/>
+            <outline type="rss" text="El País - Internacional" title="El País - Internacional" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"/>
+            <outline type="rss" text="El País - España" title="El País - España" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"/>
+            <outline type="rss" text="El País - Economía" title="El País - Economía" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"/>
+            <outline type="rss" text="El País - Deportes" title="El País - Deportes" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/deportes/portada"/>
+            <outline type="rss" text="El País - Cultura" title="El País - Cultura" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada"/>
+            <outline type="rss" text="El País - Tecnología" title="El País - Tecnología" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"/>
+            <outline type="rss" text="El País - English" title="El País - English" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"/>
+            <outline type="rss" text="El Mundo - Portada" title="El Mundo - Portada" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"/>
+            <outline type="rss" text="El Mundo - España" title="El Mundo - España" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"/>
+            <outline type="rss" text="El Mundo - Internacional" title="El Mundo - Internacional" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml"/>
+            <outline type="rss" text="El Mundo - Economía" title="El Mundo - Economía" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/economia.xml"/>
+            <outline type="rss" text="El Mundo - Cultura" title="El Mundo - Cultura" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml"/>
+            <outline type="rss" text="ABC (España) - Portada" title="ABC (España) - Portada" xmlUrl="https://www.abc.es/rss/2.0/portada/"/>
+            <outline type="rss" text="ABC (España) - España" title="ABC (España) - España" xmlUrl="https://www.abc.es/rss/2.0/espana/"/>
+            <outline type="rss" text="ABC (España) - Internacional" title="ABC (España) - Internacional" xmlUrl="https://www.abc.es/rss/2.0/internacional/"/>
+            <outline type="rss" text="ABC (España) - Economía" title="ABC (España) - Economía" xmlUrl="https://www.abc.es/rss/2.0/economia/"/>
+            <outline type="rss" text="ABC (España) - Deportes" title="ABC (España) - Deportes" xmlUrl="https://www.abc.es/rss/2.0/deportes/"/>
+            <outline type="rss" text="La Vanguardia - Home" title="La Vanguardia - Home" xmlUrl="https://www.lavanguardia.com/rss/home.xml"/>
+            <outline type="rss" text="La Vanguardia - Internacional" title="La Vanguardia - Internacional" xmlUrl="https://www.lavanguardia.com/rss/internacional.xml"/>
+            <outline type="rss" text="La Vanguardia - Política" title="La Vanguardia - Política" xmlUrl="https://www.lavanguardia.com/rss/politica.xml"/>
+            <outline type="rss" text="La Vanguardia - Economía" title="La Vanguardia - Economía" xmlUrl="https://www.lavanguardia.com/rss/economia.xml"/>
+            <outline type="rss" text="La Vanguardia - Deportes" title="La Vanguardia - Deportes" xmlUrl="https://www.lavanguardia.com/rss/deportes.xml"/>
+            <outline type="rss" text="20minutos - Portada" title="20minutos - Portada" xmlUrl="https://www.20minutos.es/rss/"/>
+            <outline type="rss" text="elDiario.es - Portada" title="elDiario.es - Portada" xmlUrl="https://www.eldiario.es/rss/"/>
+        </outline>
+    </body>
+</opml>

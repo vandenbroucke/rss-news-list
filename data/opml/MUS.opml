@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Mauritius (MUS)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Mauritius (MUS)" title="Mauritius (MUS)">
+            <outline type="rss" text="ION News - Latest" title="ION News - Latest" xmlUrl="https://ionnews.mu/feed/"/>
+            <outline type="rss" text="News Moris - Latest" title="News Moris - Latest" xmlUrl="https://newsmoris.com/feed/"/>
+            <outline type="rss" text="Mauritius Times - Latest" title="Mauritius Times - Latest" xmlUrl="https://www.mauritiustimes.com/feed"/>
+            <outline type="rss" text="Defimedia - Latest" title="Defimedia - Latest" xmlUrl="https://defimedia.info/rss.xml"/>
+            <outline type="rss" text="Wazaa FM - Latest" title="Wazaa FM - Latest" xmlUrl="https://www.wazaa.mu/feed"/>
+        </outline>
+    </body>
+</opml>

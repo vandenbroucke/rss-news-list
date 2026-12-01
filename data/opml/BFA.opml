@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Burkina Faso (BFA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Burkina Faso (BFA)" title="Burkina Faso (BFA)">
+            <outline type="rss" text="Burkina 24 - Latest" title="Burkina 24 - Latest" xmlUrl="https://burkina24.com/feed/"/>
+            <outline type="rss" text="LeFaso.net - Latest" title="LeFaso.net - Latest" xmlUrl="https://lefaso.net/spip.php?page=backend"/>
+            <outline type="rss" text="Sidwaya - Latest" title="Sidwaya - Latest" xmlUrl="https://www.sidwaya.info/feed/"/>
+            <outline type="rss" text="Netafrique - Latest" title="Netafrique - Latest" xmlUrl="https://netafrique.net/feed/"/>
+            <outline type="rss" text="Minute.bf - Latest" title="Minute.bf - Latest" xmlUrl="https://minute.bf/feed/"/>
+            <outline type="rss" text="Faso7 - Latest" title="Faso7 - Latest" xmlUrl="https://faso7.com/feed/"/>
+            <outline type="rss" text="Wakat Séra - Latest" title="Wakat Séra - Latest" xmlUrl="https://www.wakatsera.com/feed/"/>
+            <outline type="rss" text="Le Pays - Latest" title="Le Pays - Latest" xmlUrl="https://lepays.bf/feed/"/>
+            <outline type="rss" text="L&apos;Economiste du Faso - Latest" title="L&apos;Economiste du Faso - Latest" xmlUrl="https://www.leconomistedufaso.bf/feed/"/>
+        </outline>
+    </body>
+</opml>

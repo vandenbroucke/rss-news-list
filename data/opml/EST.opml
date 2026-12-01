@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Estonia (EST)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Estonia (EST)" title="Estonia (EST)">
+            <outline type="rss" text="Postimees - Latest" title="Postimees - Latest" xmlUrl="https://www.postimees.ee/rss"/>
+            <outline type="rss" text="Õhtuleht - Latest" title="Õhtuleht - Latest" xmlUrl="https://www.ohtuleht.ee/rss"/>
+            <outline type="rss" text="Postimees - News (English)" title="Postimees - News (English)" xmlUrl="https://news.postimees.ee/rss"/>
+            <outline type="rss" text="Äripäev - Latest" title="Äripäev - Latest" xmlUrl="https://www.aripaev.ee/rss"/>
+            <outline type="rss" text="Estonian World - Latest" title="Estonian World - Latest" xmlUrl="https://estonianworld.com/feed/"/>
+        </outline>
+    </body>
+</opml>

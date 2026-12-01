@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Iceland (ISL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Iceland (ISL)" title="Iceland (ISL)">
+            <outline type="rss" text="Ríkisútvarpið - Latest" title="Ríkisútvarpið - Latest" xmlUrl="https://www.ruv.is/rss/frettir"/>
+            <outline type="rss" text="Ríkisútvarpið - English" title="Ríkisútvarpið - English" xmlUrl="https://www.ruv.is/rss/english"/>
+            <outline type="rss" text="Morgunblaðið - Domestic" title="Morgunblaðið - Domestic" xmlUrl="https://www.mbl.is/feeds/innlent/"/>
+            <outline type="rss" text="Morgunblaðið - Front page" title="Morgunblaðið - Front page" xmlUrl="https://www.mbl.is/feeds/fp/"/>
+            <outline type="rss" text="Heimildin - Latest" title="Heimildin - Latest" xmlUrl="https://heimildin.is/rss/"/>
+            <outline type="rss" text="Viðskiptablaðið - Latest" title="Viðskiptablaðið - Latest" xmlUrl="https://vb.is/rss/"/>
+            <outline type="rss" text="Iceland Review - Latest" title="Iceland Review - Latest" xmlUrl="https://www.icelandreview.com/feed/"/>
+            <outline type="rss" text="Vísir - Latest" title="Vísir - Latest" xmlUrl="https://www.visir.is/rss/allt"/>
+            <outline type="rss" text="Mannlíf - Latest" title="Mannlíf - Latest" xmlUrl="https://www.mannlif.is/rss"/>
+            <outline type="rss" text="The Reykjavík Grapevine - Latest" title="The Reykjavík Grapevine - Latest" xmlUrl="https://grapevine.is/feed/"/>
+            <outline type="rss" text="DV - Latest" title="DV - Latest" xmlUrl="https://www.dv.is/feed/"/>
+            <outline type="rss" text="Morgunblaðið - World" title="Morgunblaðið - World" xmlUrl="https://www.mbl.is/feeds/erlent/"/>
+        </outline>
+    </body>
+</opml>

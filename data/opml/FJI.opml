@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Fiji (FJI)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Fiji (FJI)" title="Fiji (FJI)">
+            <outline type="rss" text="Fiji Broadcasting Corporation - Latest" title="Fiji Broadcasting Corporation - Latest" xmlUrl="https://www.fbcnews.com.fj/feed/"/>
+            <outline type="rss" text="Islands Business - Latest" title="Islands Business - Latest" xmlUrl="https://islandsbusiness.com/feed/"/>
+        </outline>
+    </body>
+</opml>

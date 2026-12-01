@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Laos (LAO)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Laos (LAO)" title="Laos (LAO)">
+            <outline type="rss" text="The Laotian Times - Latest" title="The Laotian Times - Latest" xmlUrl="https://laotiantimes.com/feed/"/>
+            <outline type="rss" text="Lao Post - Latest" title="Lao Post - Latest" xmlUrl="https://laopost.com/feed/"/>
+            <outline type="rss" text="Lao Economic Daily - Latest" title="Lao Economic Daily - Latest" xmlUrl="https://laoedaily.com.la/feed/"/>
+        </outline>
+    </body>
+</opml>

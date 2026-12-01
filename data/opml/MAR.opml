@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Morocco (MAR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Morocco (MAR)" title="Morocco (MAR)">
+            <outline type="rss" text="Hespress - English" title="Hespress - English" xmlUrl="https://en.hespress.com/feed"/>
+            <outline type="rss" text="Hespress - French" title="Hespress - French" xmlUrl="https://fr.hespress.com/feed"/>
+            <outline type="rss" text="Hespress - Latest" title="Hespress - Latest" xmlUrl="https://www.hespress.com/feed"/>
+            <outline type="rss" text="Médias24 - Latest" title="Médias24 - Latest" xmlUrl="https://medias24.com/feed/"/>
+            <outline type="rss" text="Le Desk - Latest" title="Le Desk - Latest" xmlUrl="https://ledesk.ma/feed/"/>
+            <outline type="rss" text="Le360 - Latest" title="Le360 - Latest" xmlUrl="https://fr.le360.ma/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Yabiladi - Latest" title="Yabiladi - Latest" xmlUrl="https://www.yabiladi.com/rss"/>
+            <outline type="rss" text="Barlamane - Latest" title="Barlamane - Latest" xmlUrl="https://www.barlamane.com/feed/"/>
+            <outline type="rss" text="TelQuel - Latest" title="TelQuel - Latest" xmlUrl="https://telquel.ma/feed"/>
+            <outline type="rss" text="Le Site Info - Latest" title="Le Site Info - Latest" xmlUrl="https://www.lesiteinfo.com/feed/"/>
+            <outline type="rss" text="Challenge - Latest" title="Challenge - Latest" xmlUrl="https://www.challenge.ma/feed/"/>
+        </outline>
+    </body>
+</opml>

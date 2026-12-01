@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Bolivia (BOL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Bolivia (BOL)" title="Bolivia (BOL)">
+            <outline type="rss" text="Opinión - Latest" title="Opinión - Latest" xmlUrl="https://www.opinion.com.bo/rss"/>
+            <outline type="rss" text="La Razón - Latest" title="La Razón - Latest" xmlUrl="https://www.la-razon.com/feed/"/>
+            <outline type="rss" text="Muy Waso - Latest" title="Muy Waso - Latest" xmlUrl="https://muywaso.com/feed/"/>
+            <outline type="rss" text="Bolivia Verifica - Latest" title="Bolivia Verifica - Latest" xmlUrl="https://boliviaverifica.bo/feed/"/>
+            <outline type="rss" text="El Diario - Latest" title="El Diario - Latest" xmlUrl="https://www.eldiario.net/portal/feed/"/>
+            <outline type="rss" text="La Patria - Latest" title="La Patria - Latest" xmlUrl="https://lapatria.bo/feed"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Guinea-Bissau (GNB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Guinea-Bissau (GNB)" title="Guinea-Bissau (GNB)">
+            <outline type="rss" text="Agência de Notícias da Guiné - Latest" title="Agência de Notícias da Guiné - Latest" xmlUrl="https://ang.gw/feed"/>
+            <outline type="rss" text="Conosaba do Porto - Latest" title="Conosaba do Porto - Latest" xmlUrl="https://conosaba.blogspot.com/feeds/posts/default"/>
+            <outline type="rss" text="O Democrata - Latest" title="O Democrata - Latest" xmlUrl="https://www.odemocratagb.com/?feed=rss2"/>
+        </outline>
+    </body>
+</opml>

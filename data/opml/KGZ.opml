@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Kyrgyzstan (KGZ)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Kyrgyzstan (KGZ)" title="Kyrgyzstan (KGZ)">
+            <outline type="rss" text="24.kg - Latest" title="24.kg - Latest" xmlUrl="https://24.kg/rss/"/>
+            <outline type="rss" text="24.kg - English" title="24.kg - English" xmlUrl="https://24.kg/english/rss/"/>
+            <outline type="rss" text="Kloop - Latest" title="Kloop - Latest" xmlUrl="https://kloop.kg/feed/"/>
+            <outline type="rss" text="AKIpress - Latest" title="AKIpress - Latest" xmlUrl="https://akipress.com/rss/news.rss"/>
+            <outline type="rss" text="Kabar - Latest" title="Kabar - Latest" xmlUrl="https://kabar.kg/rss"/>
+            <outline type="rss" text="Kabar - English" title="Kabar - English" xmlUrl="https://en.kabar.kg/rss"/>
+            <outline type="rss" text="Knews - Latest" title="Knews - Latest" xmlUrl="https://knews.kg/feed/"/>
+        </outline>
+    </body>
+</opml>

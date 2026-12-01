@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Armenia (ARM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Armenia (ARM)" title="Armenia (ARM)">
+            <outline type="rss" text="Hetq - Latest" title="Hetq - Latest" xmlUrl="https://hetq.am/en/rss"/>
+            <outline type="rss" text="EVN Report - Latest" title="EVN Report - Latest" xmlUrl="https://evnreport.com/feed/"/>
+            <outline type="rss" text="Factor.am - Latest" title="Factor.am - Latest" xmlUrl="https://factor.am/feed"/>
+            <outline type="rss" text="168 Zham - Latest" title="168 Zham - Latest" xmlUrl="https://168.am/feed/"/>
+            <outline type="rss" text="Aravot - Latest" title="Aravot - Latest" xmlUrl="https://www.aravot.am/feed/"/>
+            <outline type="rss" text="Public Radio of Armenia - English" title="Public Radio of Armenia - English" xmlUrl="https://en.armradio.am/feed/"/>
+            <outline type="rss" text="Infocom - Latest" title="Infocom - Latest" xmlUrl="https://infocom.am/feed"/>
+        </outline>
+    </body>
+</opml>

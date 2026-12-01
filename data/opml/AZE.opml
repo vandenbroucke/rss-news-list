@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Azerbaijan (AZE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Azerbaijan (AZE)" title="Azerbaijan (AZE)">
+            <outline type="rss" text="Haqqin.az - Latest" title="Haqqin.az - Latest" xmlUrl="https://haqqin.az/rss"/>
+            <outline type="rss" text="Report.az - Latest" title="Report.az - Latest" xmlUrl="https://report.az/en/rss/"/>
+            <outline type="rss" text="Trend News Agency - Latest" title="Trend News Agency - Latest" xmlUrl="https://en.trend.az/feeds/index.rss"/>
+            <outline type="rss" text="Report.az - Latest (Azerbaijani)" title="Report.az - Latest (Azerbaijani)" xmlUrl="https://report.az/rss/"/>
+            <outline type="rss" text="Day.az - Latest" title="Day.az - Latest" xmlUrl="https://news.day.az/rss/all.rss"/>
+            <outline type="rss" text="Vesti.az - Latest" title="Vesti.az - Latest" xmlUrl="https://vesti.az/rss"/>
+            <outline type="rss" text="Minval - Latest" title="Minval - Latest" xmlUrl="https://minval.az/rss"/>
+            <outline type="rss" text="Modern.az - Latest" title="Modern.az - Latest" xmlUrl="https://modern.az/rss"/>
+            <outline type="rss" text="Qafqazinfo - Latest" title="Qafqazinfo - Latest" xmlUrl="https://qafqazinfo.az/rss"/>
+            <outline type="rss" text="News.az - Latest" title="News.az - Latest" xmlUrl="https://news.az/rss.xml"/>
+            <outline type="rss" text="APA - Latest" title="APA - Latest" xmlUrl="https://apa.az/rss"/>
+            <outline type="rss" text="Caliber - Latest" title="Caliber - Latest" xmlUrl="https://caliber.az/rss.xml"/>
+        </outline>
+    </body>
+</opml>

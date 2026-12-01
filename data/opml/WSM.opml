@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Samoa (WSM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Samoa (WSM)" title="Samoa (WSM)">
+            <outline type="rss" text="Samoa Global News - Latest" title="Samoa Global News - Latest" xmlUrl="https://samoaglobalnews.com/feed/"/>
+            <outline type="rss" text="Newsline Samoa - Latest" title="Newsline Samoa - Latest" xmlUrl="https://www.newslinesamoa.com/feed/"/>
+        </outline>
+    </body>
+</opml>

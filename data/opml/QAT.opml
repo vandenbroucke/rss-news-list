@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Qatar (QAT)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Qatar (QAT)" title="Qatar (QAT)">
+            <outline type="rss" text="Al Jazeera News - All News" title="Al Jazeera News - All News" xmlUrl="http://www.aljazeera.com/xml/rss/all.xml"/>
+            <outline type="rss" text="Doha News - All news" title="Doha News - All news" xmlUrl="https://dohanews.co/feed/"/>
+            <outline type="rss" text="Gulf Times - Qatar" title="Gulf Times - Qatar" xmlUrl="https://www.gulf-times.com/rssFeed/8"/>
+            <outline type="rss" text="Gulf Times - Business" title="Gulf Times - Business" xmlUrl="https://www.gulf-times.com/rssFeed/2"/>
+            <outline type="rss" text="Gulf Times - Sport" title="Gulf Times - Sport" xmlUrl="https://www.gulf-times.com/rssFeed/3"/>
+            <outline type="rss" text="Gulf Times - Region" title="Gulf Times - Region" xmlUrl="https://www.gulf-times.com/rssFeed/6"/>
+            <outline type="rss" text="Gulf Times - International" title="Gulf Times - International" xmlUrl="https://www.gulf-times.com/rssFeed/9"/>
+            <outline type="rss" text="Qatar Tribune - Latest news" title="Qatar Tribune - Latest news" xmlUrl="https://www.qatar-tribune.com/rssFeed/0"/>
+            <outline type="rss" text="Qatar Tribune - Nation" title="Qatar Tribune - Nation" xmlUrl="https://www.qatar-tribune.com/rssFeed/63"/>
+            <outline type="rss" text="الجزيرة نت (Al Jazeera Arabic) - أخبار (All news)" title="الجزيرة نت (Al Jazeera Arabic) - أخبار (All news)" xmlUrl="https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"/>
+            <outline type="rss" text="الشرق (Al-Sharq) - آخر الأخبار (Latest news)" title="الشرق (Al-Sharq) - آخر الأخبار (Latest news)" xmlUrl="https://al-sharq.com/rss/latestNews"/>
+            <outline type="rss" text="العرب (Al Arab) - آخر الأخبار (Latest news)" title="العرب (Al Arab) - آخر الأخبار (Latest news)" xmlUrl="https://alarab.qa/rss/latestNews"/>
+            <outline type="rss" text="لوسيل (Lusail News) - آخر الأخبار (Latest news)" title="لوسيل (Lusail News) - آخر الأخبار (Latest news)" xmlUrl="https://www.lusailnews.net/rss/latestNews"/>
+        </outline>
+    </body>
+</opml>

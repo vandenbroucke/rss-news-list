@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Burundi (BDI)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Burundi (BDI)" title="Burundi (BDI)">
+            <outline type="rss" text="Iwacu - Latest" title="Iwacu - Latest" xmlUrl="https://www.iwacu-burundi.org/feed/"/>
+            <outline type="rss" text="SOS Médias Burundi - Latest" title="SOS Médias Burundi - Latest" xmlUrl="https://www.sosmediasburundi.org/feed/"/>
+            <outline type="rss" text="Jimbere - Latest" title="Jimbere - Latest" xmlUrl="https://www.jimberemag.org/feed/"/>
+            <outline type="rss" text="Agence Burundaise de Presse - Latest" title="Agence Burundaise de Presse - Latest" xmlUrl="https://www.abpinfo.bi/feed/"/>
+        </outline>
+    </body>
+</opml>

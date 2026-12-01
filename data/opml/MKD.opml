@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from North Macedonia (MKD)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="North Macedonia (MKD)" title="North Macedonia (MKD)">
+            <outline type="rss" text="Meta.mk - Latest" title="Meta.mk - Latest" xmlUrl="https://meta.mk/feed/"/>
+            <outline type="rss" text="Kurir.mk - Latest" title="Kurir.mk - Latest" xmlUrl="https://kurir.mk/feed/"/>
+            <outline type="rss" text="Telma - Latest" title="Telma - Latest" xmlUrl="https://telma.com.mk/feed/"/>
+            <outline type="rss" text="A1on - Latest" title="A1on - Latest" xmlUrl="https://a1on.mk/feed/"/>
+            <outline type="rss" text="Fokus - Latest" title="Fokus - Latest" xmlUrl="https://fokus.mk/feed/"/>
+            <outline type="rss" text="Plusinfo - Latest" title="Plusinfo - Latest" xmlUrl="https://plusinfo.mk/rss"/>
+            <outline type="rss" text="Netpress - Latest" title="Netpress - Latest" xmlUrl="https://netpress.com.mk/feed/"/>
+            <outline type="rss" text="Libertas - Latest" title="Libertas - Latest" xmlUrl="https://libertas.mk/feed/"/>
+            <outline type="rss" text="Republika - Latest" title="Republika - Latest" xmlUrl="https://republika.mk/feed/"/>
+            <outline type="rss" text="Nova Makedonija - Latest" title="Nova Makedonija - Latest" xmlUrl="https://www.novamakedonija.com.mk/feed/"/>
+            <outline type="rss" text="360 Stepeni - Latest" title="360 Stepeni - Latest" xmlUrl="https://360stepeni.mk/feed/"/>
+        </outline>
+    </body>
+</opml>

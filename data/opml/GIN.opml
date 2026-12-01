@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Guinea (GIN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Guinea (GIN)" title="Guinea (GIN)">
+            <outline type="rss" text="Guineenews - Latest" title="Guineenews - Latest" xmlUrl="https://guineenews.org/feed/"/>
+            <outline type="rss" text="Guinéematin - Latest" title="Guinéematin - Latest" xmlUrl="https://guineematin.com/feed/"/>
+            <outline type="rss" text="Mosaique Guinée - Latest" title="Mosaique Guinée - Latest" xmlUrl="https://mosaiqueguinee.com/feed/"/>
+            <outline type="rss" text="Visionguinee - Latest" title="Visionguinee - Latest" xmlUrl="https://www.visionguinee.info/feed/"/>
+            <outline type="rss" text="Guinee7 - Latest" title="Guinee7 - Latest" xmlUrl="https://www.guinee7.com/feed/"/>
+            <outline type="rss" text="Guinee360 - Latest" title="Guinee360 - Latest" xmlUrl="https://www.guinee360.com/feed/"/>
+            <outline type="rss" text="Guinee114 - Latest" title="Guinee114 - Latest" xmlUrl="https://guinee114.com/feed/"/>
+            <outline type="rss" text="Mediaguinee - Latest" title="Mediaguinee - Latest" xmlUrl="https://mediaguinee.com/feed"/>
+        </outline>
+    </body>
+</opml>

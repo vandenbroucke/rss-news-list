@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Latvia (LVA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Latvia (LVA)" title="Latvia (LVA)">
+            <outline type="rss" text="Latvian Public Broadcasting - Latest" title="Latvian Public Broadcasting - Latest" xmlUrl="https://www.lsm.lv/rss/"/>
+            <outline type="rss" text="TVNET - Latest" title="TVNET - Latest" xmlUrl="https://www.tvnet.lv/rss"/>
+            <outline type="rss" text="Latvian Public Broadcasting - English" title="Latvian Public Broadcasting - English" xmlUrl="https://eng.lsm.lv/rss/"/>
+            <outline type="rss" text="Latvian Public Broadcasting - Latest (Russian)" title="Latvian Public Broadcasting - Latest (Russian)" xmlUrl="https://rus.lsm.lv/rss/"/>
+            <outline type="rss" text="Jauns.lv - Latest" title="Jauns.lv - Latest" xmlUrl="https://jauns.lv/rss"/>
+            <outline type="rss" text="Diena - Latest" title="Diena - Latest" xmlUrl="https://www.diena.lv/rss"/>
+            <outline type="rss" text="Baltic News Network - Latest" title="Baltic News Network - Latest" xmlUrl="https://bnn-news.com/feed"/>
+            <outline type="rss" text="Apollo.lv - Latest" title="Apollo.lv - Latest" xmlUrl="https://www.apollo.lv/rss"/>
+            <outline type="rss" text="Re:Baltica - Latest" title="Re:Baltica - Latest" xmlUrl="https://rebaltica.lv/feed/"/>
+        </outline>
+    </body>
+</opml>

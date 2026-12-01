@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Guatemala (GTM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Guatemala (GTM)" title="Guatemala (GTM)">
+            <outline type="rss" text="La Hora - Latest" title="La Hora - Latest" xmlUrl="https://lahora.gt/feed/"/>
+            <outline type="rss" text="República - Latest" title="República - Latest" xmlUrl="https://republica.gt/feed"/>
+            <outline type="rss" text="Agencia Ocote - Latest" title="Agencia Ocote - Latest" xmlUrl="https://www.agenciaocote.com/feed/"/>
+            <outline type="rss" text="Prensa Comunitaria - Latest" title="Prensa Comunitaria - Latest" xmlUrl="https://prensacomunitaria.org/feed/"/>
+            <outline type="rss" text="Emisoras Unidas - Latest" title="Emisoras Unidas - Latest" xmlUrl="https://emisorasunidas.com/feed/"/>
+            <outline type="rss" text="ConCriterio - Latest" title="ConCriterio - Latest" xmlUrl="https://concriterio.gt/feed/"/>
+            <outline type="rss" text="Prensa Libre - Latest" title="Prensa Libre - Latest" xmlUrl="https://www.prensalibre.com/feed/"/>
+        </outline>
+    </body>
+</opml>

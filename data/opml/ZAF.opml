@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from South Africa (ZAF)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="South Africa (ZAF)" title="South Africa (ZAF)">
+            <outline type="rss" text="Daily Maverick - Latest" title="Daily Maverick - Latest" xmlUrl="https://www.dailymaverick.co.za/dmrss/"/>
+            <outline type="rss" text="Moneyweb - Latest" title="Moneyweb - Latest" xmlUrl="https://www.moneyweb.co.za/feed/"/>
+            <outline type="rss" text="The Citizen - Latest" title="The Citizen - Latest" xmlUrl="https://www.citizen.co.za/feed/"/>
+            <outline type="rss" text="IOL - Latest" title="IOL - Latest" xmlUrl="https://www.iol.co.za/rss"/>
+            <outline type="rss" text="The South African - Latest" title="The South African - Latest" xmlUrl="https://www.thesouthafrican.com/feed/"/>
+            <outline type="rss" text="Maroela Media - Latest" title="Maroela Media - Latest" xmlUrl="https://maroelamedia.co.za/feed/"/>
+            <outline type="rss" text="TechCentral - Latest" title="TechCentral - Latest" xmlUrl="https://techcentral.co.za/feed/"/>
+        </outline>
+    </body>
+</opml>

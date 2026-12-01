@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Niger (NER)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Niger (NER)" title="Niger (NER)">
+            <outline type="rss" text="Studio Kalangou - Latest" title="Studio Kalangou - Latest" xmlUrl="https://www.studiokalangou.org/feed"/>
+            <outline type="rss" text="Le Sahel - Latest" title="Le Sahel - Latest" xmlUrl="https://www.lesahel.org/feed/"/>
+            <outline type="rss" text="Air Info - Latest" title="Air Info - Latest" xmlUrl="https://www.airinfoagadez.com/feed/"/>
+            <outline type="rss" text="Niger Inter - Latest" title="Niger Inter - Latest" xmlUrl="https://nigerinter.com/feed/"/>
+            <outline type="rss" text="Tamtaminfo - Latest" title="Tamtaminfo - Latest" xmlUrl="https://www.tamtaminfo.com/feed/"/>
+        </outline>
+    </body>
+</opml>

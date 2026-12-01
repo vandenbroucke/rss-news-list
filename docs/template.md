@@ -19,6 +19,11 @@ Download the full list in your preferred format, straight from your browser or a
 | XML | [news_list.xml](https://raw.githubusercontent.com/vandenbroucke/rss-news-list/master/data/news_list.xml) |
 | CSV | [news_list.csv](https://raw.githubusercontent.com/vandenbroucke/rss-news-list/master/data/news_list.csv) |
 | YML | [news_list.yml](https://raw.githubusercontent.com/vandenbroucke/rss-news-list/master/data/news_list.yml) |
+| OPML | [news_list.opml](https://raw.githubusercontent.com/vandenbroucke/rss-news-list/master/data/news_list.opml) |
+
+### Import into a feed reader
+[OPML](https://en.wikipedia.org/wiki/OPML) files can be imported straight into most feed readers (Feedly, Inoreader, NetNewsWire, Thunderbird, Miniflux, FreshRSS, ...).
+`news_list.opml` contains every feed, with one folder per country. To import the feeds of a single country only, use that country's file in [`data/opml/`](https://github.com/vandenbroucke/rss-news-list/tree/master/data/opml), e.g. [`BEL.opml`](https://raw.githubusercontent.com/vandenbroucke/rss-news-list/master/data/opml/BEL.opml); every country also links to its file in the [News list](#news-list) table.
 
 ## Data properties
 Every entry in the list has the following properties:
@@ -44,8 +49,8 @@ Thank you!
 ## News list
 Feeds are grouped by country, then by source. Click a source to expand its feeds.
 
-| Country | Sources | Feeds |
-|---------|--------:|------:|
+| Country | Sources | Feeds | OPML |
+|---------|--------:|------:|------|
 {country_overview}
 
 {news_list}

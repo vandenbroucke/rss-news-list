@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Portugal (PRT)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Portugal (PRT)" title="Portugal (PRT)">
+            <outline type="rss" text="Público - Últimas" title="Público - Últimas" xmlUrl="https://feeds.feedburner.com/PublicoRSS"/>
+            <outline type="rss" text="Rádio e Televisão de Portugal - Notícias" title="Rádio e Televisão de Portugal - Notícias" xmlUrl="https://www.rtp.pt/noticias/rss"/>
+            <outline type="rss" text="Observador - Últimas" title="Observador - Últimas" xmlUrl="https://observador.pt/feed/"/>
+            <outline type="rss" text="Diário de Notícias - Últimas" title="Diário de Notícias - Últimas" xmlUrl="https://www.dn.pt/feed/"/>
+            <outline type="rss" text="Correio da Manhã - Últimas" title="Correio da Manhã - Últimas" xmlUrl="https://www.cmjornal.pt/rss"/>
+            <outline type="rss" text="ECO - Últimas" title="ECO - Últimas" xmlUrl="https://eco.sapo.pt/feed/"/>
+            <outline type="rss" text="Jornal de Negócios - Últimas" title="Jornal de Negócios - Últimas" xmlUrl="https://www.jornaldenegocios.pt/rss"/>
+            <outline type="rss" text="Sábado - Últimas" title="Sábado - Últimas" xmlUrl="https://www.sabado.pt/rss"/>
+            <outline type="rss" text="Notícias ao Minuto - Última hora" title="Notícias ao Minuto - Última hora" xmlUrl="https://www.noticiasaominuto.com/rss/ultima-hora"/>
+            <outline type="rss" text="The Portugal News - All news" title="The Portugal News - All news" xmlUrl="https://www.theportugalnews.com/rss"/>
+            <outline type="rss" text="Portugal Resident - All news" title="Portugal Resident - All news" xmlUrl="https://www.portugalresident.com/feed/"/>
+        </outline>
+    </body>
+</opml>

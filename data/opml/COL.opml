@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Colombia (COL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Colombia (COL)" title="Colombia (COL)">
+            <outline type="rss" text="El Tiempo - Colombia" title="El Tiempo - Colombia" xmlUrl="https://www.eltiempo.com/rss/colombia.xml"/>
+            <outline type="rss" text="El Tiempo - Politics" title="El Tiempo - Politics" xmlUrl="https://www.eltiempo.com/rss/politica.xml"/>
+            <outline type="rss" text="El Tiempo - Economy" title="El Tiempo - Economy" xmlUrl="https://www.eltiempo.com/rss/economia.xml"/>
+            <outline type="rss" text="Portafolio - Economy" title="Portafolio - Economy" xmlUrl="https://www.portafolio.co/rss/economia.xml"/>
+            <outline type="rss" text="La República - Latest" title="La República - Latest" xmlUrl="https://www.larepublica.co/rss/"/>
+            <outline type="rss" text="Colombia Reports - Latest" title="Colombia Reports - Latest" xmlUrl="https://colombiareports.com/feed/"/>
+            <outline type="rss" text="Semana - Latest" title="Semana - Latest" xmlUrl="https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="La Silla Vacía - Latest" title="La Silla Vacía - Latest" xmlUrl="https://www.lasillavacia.com/rss"/>
+            <outline type="rss" text="Caracol Radio - Latest" title="Caracol Radio - Latest" xmlUrl="https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Vanguardia - Latest" title="Vanguardia - Latest" xmlUrl="https://www.vanguardia.com/arc/outboundfeeds/rss/?outputType=xml"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Nicaragua (NIC)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Nicaragua (NIC)" title="Nicaragua (NIC)">
+            <outline type="rss" text="Divergentes - Latest" title="Divergentes - Latest" xmlUrl="https://www.divergentes.com/feed/"/>
+            <outline type="rss" text="Confidencial - Latest" title="Confidencial - Latest" xmlUrl="https://confidencial.digital/feed/"/>
+            <outline type="rss" text="Nicaragua Investiga - Latest" title="Nicaragua Investiga - Latest" xmlUrl="https://nicaraguainvestiga.com/feed/"/>
+            <outline type="rss" text="Nicaragua Actual - Latest" title="Nicaragua Actual - Latest" xmlUrl="https://nicaraguaactual.tv/feed/"/>
+            <outline type="rss" text="Despacho 505 - Latest" title="Despacho 505 - Latest" xmlUrl="https://www.despacho505.com/feed/"/>
+        </outline>
+    </body>
+</opml>

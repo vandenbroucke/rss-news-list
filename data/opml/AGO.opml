@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Angola (AGO)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Angola (AGO)" title="Angola (AGO)">
+            <outline type="rss" text="Expansão - Latest" title="Expansão - Latest" xmlUrl="https://expansao.co.ao/rss"/>
+            <outline type="rss" text="Correio da Kianda - Latest" title="Correio da Kianda - Latest" xmlUrl="https://correiokianda.info/feed/"/>
+            <outline type="rss" text="Mercado - Latest" title="Mercado - Latest" xmlUrl="https://mercado.co.ao/rss"/>
+            <outline type="rss" text="Folha 8 - Latest" title="Folha 8 - Latest" xmlUrl="https://jornalf8.net/feed/"/>
+        </outline>
+    </body>
+</opml>

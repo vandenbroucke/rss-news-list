@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Indonesia (IDN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Indonesia (IDN)" title="Indonesia (IDN)">
+            <outline type="rss" text="Tempo - National" title="Tempo - National" xmlUrl="https://rss.tempo.co/nasional"/>
+            <outline type="rss" text="Tempo - Business" title="Tempo - Business" xmlUrl="https://rss.tempo.co/bisnis"/>
+            <outline type="rss" text="Antara News Agency - Politics" title="Antara News Agency - Politics" xmlUrl="https://www.antaranews.com/rss/politik.xml"/>
+            <outline type="rss" text="Antara News Agency - Economy" title="Antara News Agency - Economy" xmlUrl="https://www.antaranews.com/rss/ekonomi.xml"/>
+            <outline type="rss" text="Antara News Agency - English" title="Antara News Agency - English" xmlUrl="https://en.antaranews.com/rss/news.xml"/>
+            <outline type="rss" text="Antara News Agency - Latest" title="Antara News Agency - Latest" xmlUrl="https://www.antaranews.com/rss/terkini.xml"/>
+            <outline type="rss" text="CNN Indonesia - Economy" title="CNN Indonesia - Economy" xmlUrl="https://www.cnnindonesia.com/ekonomi/rss"/>
+            <outline type="rss" text="CNN Indonesia - National" title="CNN Indonesia - National" xmlUrl="https://www.cnnindonesia.com/nasional/rss"/>
+            <outline type="rss" text="Republika - Latest" title="Republika - Latest" xmlUrl="https://www.republika.co.id/rss"/>
+            <outline type="rss" text="CNBC Indonesia - News" title="CNBC Indonesia - News" xmlUrl="https://www.cnbcindonesia.com/news/rss"/>
+            <outline type="rss" text="CNN Indonesia - World" title="CNN Indonesia - World" xmlUrl="https://www.cnnindonesia.com/internasional/rss"/>
+            <outline type="rss" text="Okezone - Latest" title="Okezone - Latest" xmlUrl="https://sindikasi.okezone.com/index.php/rss/0/RSS2.0"/>
+        </outline>
+    </body>
+</opml>

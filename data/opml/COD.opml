@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Democratic Republic of the Congo (COD)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Democratic Republic of the Congo (COD)" title="Democratic Republic of the Congo (COD)">
+            <outline type="rss" text="Actualite.cd - Latest" title="Actualite.cd - Latest" xmlUrl="https://actualite.cd/feed"/>
+            <outline type="rss" text="Politico.cd - Latest" title="Politico.cd - Latest" xmlUrl="https://www.politico.cd/feed/"/>
+            <outline type="rss" text="Infos27 - Latest" title="Infos27 - Latest" xmlUrl="https://infos27.cd/feed/"/>
+            <outline type="rss" text="Le Potentiel - Latest" title="Le Potentiel - Latest" xmlUrl="https://lepotentiel.cd/feed/"/>
+            <outline type="rss" text="Habari RDC - Latest" title="Habari RDC - Latest" xmlUrl="https://habarirdc.net/feed/"/>
+            <outline type="rss" text="Kivu Morning Post - Latest" title="Kivu Morning Post - Latest" xmlUrl="https://kivumorningpost.com/feed"/>
+            <outline type="rss" text="Eco News - Latest" title="Eco News - Latest" xmlUrl="https://econewsrdc.com/feed/"/>
+            <outline type="rss" text="Scoop RDC - Latest" title="Scoop RDC - Latest" xmlUrl="https://scooprdc.net/feed/"/>
+            <outline type="rss" text="Election-Net - Latest" title="Election-Net - Latest" xmlUrl="https://election-net.com/feed"/>
+            <outline type="rss" text="Kilalo Press - Latest" title="Kilalo Press - Latest" xmlUrl="https://kilalopress.net/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Côte d&apos;Ivoire (CIV)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Côte d&apos;Ivoire (CIV)" title="Côte d&apos;Ivoire (CIV)">
+            <outline type="rss" text="Linfodrome - Latest" title="Linfodrome - Latest" xmlUrl="https://www.linfodrome.com/rss"/>
+            <outline type="rss" text="Yeclo - Latest" title="Yeclo - Latest" xmlUrl="https://www.yeclo.com/feed"/>
+            <outline type="rss" text="Le Banco - Latest" title="Le Banco - Latest" xmlUrl="https://lebanco.net/feed"/>
+            <outline type="rss" text="RTI Info - Latest" title="RTI Info - Latest" xmlUrl="https://www.rti.info/feed"/>
+            <outline type="rss" text="Agence Ivoirienne de Presse - Latest" title="Agence Ivoirienne de Presse - Latest" xmlUrl="https://www.aip.ci/feed/"/>
+            <outline type="rss" text="7info - Latest" title="7info - Latest" xmlUrl="https://7info.ci/rss"/>
+            <outline type="rss" text="Afrikmag - Latest" title="Afrikmag - Latest" xmlUrl="https://www.afrikmag.com/feed/"/>
+        </outline>
+    </body>
+</opml>

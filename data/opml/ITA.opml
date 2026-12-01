@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Italy (ITA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Italy (ITA)" title="Italy (ITA)">
+            <outline type="rss" text="Agenzia Nazionale Stampa Associata - Ultima ora" title="Agenzia Nazionale Stampa Associata - Ultima ora" xmlUrl="https://www.ansa.it/sito/ansait_rss.xml"/>
+            <outline type="rss" text="Agenzia Nazionale Stampa Associata - Top news" title="Agenzia Nazionale Stampa Associata - Top news" xmlUrl="https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml"/>
+            <outline type="rss" text="Agenzia Nazionale Stampa Associata - Mondo" title="Agenzia Nazionale Stampa Associata - Mondo" xmlUrl="https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml"/>
+            <outline type="rss" text="Agenzia Nazionale Stampa Associata - Politica" title="Agenzia Nazionale Stampa Associata - Politica" xmlUrl="https://www.ansa.it/sito/notizie/politica/politica_rss.xml"/>
+            <outline type="rss" text="Agenzia Nazionale Stampa Associata - Economia" title="Agenzia Nazionale Stampa Associata - Economia" xmlUrl="https://www.ansa.it/sito/notizie/economia/economia_rss.xml"/>
+            <outline type="rss" text="Agenzia Nazionale Stampa Associata - Sport" title="Agenzia Nazionale Stampa Associata - Sport" xmlUrl="https://www.ansa.it/sito/notizie/sport/sport_rss.xml"/>
+            <outline type="rss" text="Agenzia Nazionale Stampa Associata - Cultura" title="Agenzia Nazionale Stampa Associata - Cultura" xmlUrl="https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml"/>
+            <outline type="rss" text="Agenzia Nazionale Stampa Associata - English" title="Agenzia Nazionale Stampa Associata - English" xmlUrl="https://www.ansa.it/english/news/english_nr_rss.xml"/>
+            <outline type="rss" text="La Repubblica - Homepage" title="La Repubblica - Homepage" xmlUrl="https://www.repubblica.it/rss/homepage/rss2.0.xml"/>
+            <outline type="rss" text="La Repubblica - Esteri" title="La Repubblica - Esteri" xmlUrl="https://www.repubblica.it/rss/esteri/rss2.0.xml"/>
+            <outline type="rss" text="La Repubblica - Politica" title="La Repubblica - Politica" xmlUrl="https://www.repubblica.it/rss/politica/rss2.0.xml"/>
+            <outline type="rss" text="La Repubblica - Economia" title="La Repubblica - Economia" xmlUrl="https://www.repubblica.it/rss/economia/rss2.0.xml"/>
+            <outline type="rss" text="Il Sole 24 Ore - Italia" title="Il Sole 24 Ore - Italia" xmlUrl="https://www.ilsole24ore.com/rss/italia.xml"/>
+            <outline type="rss" text="Il Sole 24 Ore - Mondo" title="Il Sole 24 Ore - Mondo" xmlUrl="https://www.ilsole24ore.com/rss/mondo.xml"/>
+            <outline type="rss" text="Il Sole 24 Ore - Economia" title="Il Sole 24 Ore - Economia" xmlUrl="https://www.ilsole24ore.com/rss/economia.xml"/>
+            <outline type="rss" text="Il Sole 24 Ore - Finanza" title="Il Sole 24 Ore - Finanza" xmlUrl="https://www.ilsole24ore.com/rss/finanza.xml"/>
+        </outline>
+    </body>
+</opml>

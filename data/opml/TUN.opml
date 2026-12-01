@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Tunisia (TUN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Tunisia (TUN)" title="Tunisia (TUN)">
+            <outline type="rss" text="Kapitalis - Latest" title="Kapitalis - Latest" xmlUrl="https://kapitalis.com/tunisie/feed/"/>
+            <outline type="rss" text="Mosaique FM - Latest" title="Mosaique FM - Latest" xmlUrl="https://www.mosaiquefm.net/fr/rss"/>
+            <outline type="rss" text="Nawaat - Latest" title="Nawaat - Latest" xmlUrl="https://nawaat.org/feed/"/>
+            <outline type="rss" text="Leaders - Latest" title="Leaders - Latest" xmlUrl="https://www.leaders.com.tn/rss"/>
+            <outline type="rss" text="Gnet - Latest" title="Gnet - Latest" xmlUrl="https://news.gnet.tn/feed/"/>
+            <outline type="rss" text="African Manager - Latest" title="African Manager - Latest" xmlUrl="https://africanmanager.com/feed/"/>
+            <outline type="rss" text="Réalités - Latest" title="Réalités - Latest" xmlUrl="https://www.realites.com.tn/feed/"/>
+            <outline type="rss" text="Inkyfada - Latest" title="Inkyfada - Latest" xmlUrl="https://inkyfada.com/fr/feed/"/>
+        </outline>
+    </body>
+</opml>

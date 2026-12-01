@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Papua New Guinea (PNG)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Papua New Guinea (PNG)" title="Papua New Guinea (PNG)">
+            <outline type="rss" text="Post-Courier - Latest" title="Post-Courier - Latest" xmlUrl="https://www.postcourier.com.pg/feed/"/>
+            <outline type="rss" text="Business Advantage PNG - Latest" title="Business Advantage PNG - Latest" xmlUrl="https://www.businessadvantagepng.com/feed/"/>
+        </outline>
+    </body>
+</opml>

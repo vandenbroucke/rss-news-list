@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Bhutan (BTN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Bhutan (BTN)" title="Bhutan (BTN)">
+            <outline type="rss" text="The Bhutanese - Latest" title="The Bhutanese - Latest" xmlUrl="https://thebhutanese.bt/feed/"/>
+            <outline type="rss" text="Business Bhutan - Latest" title="Business Bhutan - Latest" xmlUrl="https://businessbhutan.bt/feed/"/>
+            <outline type="rss" text="Bhutan Times - Latest" title="Bhutan Times - Latest" xmlUrl="https://bhutantimes.bt/feed/"/>
+            <outline type="rss" text="Bhutan Broadcasting Service - Latest" title="Bhutan Broadcasting Service - Latest" xmlUrl="https://www.bbs.bt/feed/"/>
+        </outline>
+    </body>
+</opml>

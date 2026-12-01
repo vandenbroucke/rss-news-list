@@ -11,7 +11,8 @@ const   input_path = "./data/root.json",
         output_path="./data/",
         history_path="./data/history.json",
         input_template_path="./docs/template.md",
-        output_template_path="./README.md";
+        output_template_path="./README.md",
+        opml_base_url="https://raw.githubusercontent.com/vandenbroucke/rss-news-list/master/data/opml/";
 
 /**
  * Helper function for grouping array objects
@@ -24,7 +25,7 @@ const  groupBy = function(xs, key) {
   };
 
 /**
- *  Converts a given json dataset to [YAML,CSV,XML] and writes it as seperate files
+ *  Converts a given json dataset to [YAML,CSV,XML,OPML] and writes it as seperate files
  * @param {Array} input_js Array of objects containing RSS news source information.
  */
 
@@ -41,6 +42,70 @@ function generate_data_files(input_js){
     fs.writeFile(filePath+".yml",YAML_data,write_file_cb);
     fs.writeFile(filePath+".csv",CSV_data,write_file_cb);
     fs.writeFile(filePath+".xml",XML_data,write_file_cb);
+
+    generate_opml_files(input_js);
+}
+
+/**
+ * Escapes text for use inside an XML attribute value.
+ * @param {String} text Text to escape.
+ */
+function xml_attr(text){
+    return String(text).trim()
+        .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+        .replace(/"/g,"&quot;").replace(/'/g,"&apos;");
+}
+
+/**
+ * Builds an OPML 2.0 document with one folder (outline) per country holding that country's feeds.
+ * Folders are only one level deep, because several feed readers flatten or drop deeper nesting.
+ * @param {String} title Title of the document.
+ * @param {Array} country_groups [country_code, sources] pairs, as returned by group_by_country.
+ */
+function build_opml(title, country_groups){
+    let lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<opml version="2.0">',
+        '    <head>',
+        `        <title>${xml_attr(title)}</title>`,
+        '        <docs>https://opml.org/spec2.opml</docs>',
+        '    </head>',
+        '    <body>'
+    ];
+    for (const [country_code, sources] of country_groups) {
+        let folder = xml_attr(country_title(country_code));
+        lines.push(`        <outline text="${folder}" title="${folder}">`);
+        sources.forEach(s => {
+            let feed_title = xml_attr(`${s.src_name_long.trim()} - ${s.name.trim()}`);
+            lines.push(`            <outline type="rss" text="${feed_title}" title="${feed_title}" xmlUrl="${xml_attr(s.URL)}"/>`);
+        });
+        lines.push('        </outline>');
+    }
+    lines.push('    </body>', '</opml>', '');
+    return lines.join("\n");
+}
+
+/**
+ * Writes the full list as one OPML file, plus one OPML file per country in data/opml/ (named after the country code).
+ * Files of countries that are no longer in the list are removed.
+ * @param {Array} input_js Array of objects containing RSS news source information.
+ */
+function generate_opml_files(input_js){
+    let groups = group_by_country(input_js),
+        opml_dir = output_path+"opml/";
+
+    fs.writeFile(output_path+output_file_name+".opml", build_opml("RSS-news-list: all news feeds", groups), write_file_cb);
+
+    fs.mkdirSync(opml_dir, { recursive: true });
+    let written = new Set();
+    for (const group of groups) {
+        let file_name = `${group[0]}.opml`;
+        written.add(file_name);
+        fs.writeFileSync(opml_dir+file_name, build_opml(`RSS-news-list: news feeds from ${country_title(group[0])}`, [group]));
+    }
+    fs.readdirSync(opml_dir)
+        .filter(f => f.endsWith(".opml") && !written.has(f))
+        .forEach(f => fs.unlinkSync(opml_dir+f));
 }
 
 /**
@@ -301,7 +366,7 @@ function generate_country_overview_markdown(input_js){
     return group_by_country(input_js).map(([country_code, sources]) => {
         let title = country_heading(country_code),
             source_count = Object.keys(groupBy(sources,"src_name_short")).length;
-        return `| [${title}](#${heading_anchor(title)}) | ${source_count} | ${sources.length} |`;
+        return `| [${title}](#${heading_anchor(title)}) | ${source_count} | ${sources.length} | [${country_code}.opml](${opml_base_url}${country_code}.opml) |`;
     }).join("\n");
 }
 

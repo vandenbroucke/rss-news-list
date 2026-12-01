@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Iraq (IRQ)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Iraq (IRQ)" title="Iraq (IRQ)">
+            <outline type="rss" text="Iraqi News - Latest" title="Iraqi News - Latest" xmlUrl="https://www.iraqinews.com/feed/"/>
+            <outline type="rss" text="Baghdad Today - Latest" title="Baghdad Today - Latest" xmlUrl="https://baghdadtoday.news/rss"/>
+            <outline type="rss" text="Iraq Business News - Latest" title="Iraq Business News - Latest" xmlUrl="https://www.iraq-businessnews.com/feed/"/>
+            <outline type="rss" text="Al Mada - Latest" title="Al Mada - Latest" xmlUrl="https://almadapaper.net/rss"/>
+            <outline type="rss" text="Kurdistan 24 - Latest" title="Kurdistan 24 - Latest" xmlUrl="https://www.kurdistan24.net/en/rss.xml"/>
+            <outline type="rss" text="Ultra Iraq - Latest" title="Ultra Iraq - Latest" xmlUrl="https://ultrairaq.ultrasawt.com/rss"/>
+        </outline>
+    </body>
+</opml>

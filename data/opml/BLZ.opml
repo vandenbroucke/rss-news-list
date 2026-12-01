@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Belize (BLZ)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Belize (BLZ)" title="Belize (BLZ)">
+            <outline type="rss" text="The San Pedro Sun - Latest" title="The San Pedro Sun - Latest" xmlUrl="https://www.sanpedrosun.com/feed/"/>
+            <outline type="rss" text="Amandala - Latest" title="Amandala - Latest" xmlUrl="https://amandala.com.bz/news/feed/"/>
+            <outline type="rss" text="LOVE FM - Latest" title="LOVE FM - Latest" xmlUrl="https://lovefm.com/feed/"/>
+            <outline type="rss" text="Breaking Belize News - Latest" title="Breaking Belize News - Latest" xmlUrl="https://www.breakingbelizenews.com/feed/"/>
+            <outline type="rss" text="Ambergris Today - Latest" title="Ambergris Today - Latest" xmlUrl="https://www.ambergristoday.com/feed"/>
+        </outline>
+    </body>
+</opml>

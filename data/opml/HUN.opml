@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Hungary (HUN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Hungary (HUN)" title="Hungary (HUN)">
+            <outline type="rss" text="Hungary Today - All news" title="Hungary Today - All news" xmlUrl="https://hungarytoday.hu/feed/"/>
+            <outline type="rss" text="Telex - Friss" title="Telex - Friss" xmlUrl="https://telex.hu/rss"/>
+            <outline type="rss" text="Index - 24 óra" title="Index - 24 óra" xmlUrl="https://index.hu/24ora/rss/"/>
+            <outline type="rss" text="444 - Friss" title="444 - Friss" xmlUrl="https://444.hu/feed/"/>
+            <outline type="rss" text="HVG - Friss" title="HVG - Friss" xmlUrl="https://hvg.hu/rss"/>
+            <outline type="rss" text="24.hu - Friss" title="24.hu - Friss" xmlUrl="https://24.hu/feed/"/>
+            <outline type="rss" text="Portfolio.hu - Összes hír" title="Portfolio.hu - Összes hír" xmlUrl="https://www.portfolio.hu/rss/all.xml"/>
+            <outline type="rss" text="Magyar Nemzet - Friss" title="Magyar Nemzet - Friss" xmlUrl="https://magyarnemzet.hu/publicapi/hu/rss/magyar_nemzet/articles"/>
+            <outline type="rss" text="Origo - Friss" title="Origo - Friss" xmlUrl="https://www.origo.hu/publicapi/hu/rss/origo/articles"/>
+            <outline type="rss" text="Népszava - Friss" title="Népszava - Friss" xmlUrl="https://nepszava.hu/rss"/>
+            <outline type="rss" text="Daily News Hungary - All news" title="Daily News Hungary - All news" xmlUrl="https://dailynewshungary.com/feed/"/>
+            <outline type="rss" text="Átlátszó (English) - All articles" title="Átlátszó (English) - All articles" xmlUrl="https://english.atlatszo.hu/feed/"/>
+        </outline>
+    </body>
+</opml>

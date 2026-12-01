@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Uganda (UGA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Uganda (UGA)" title="Uganda (UGA)">
+            <outline type="rss" text="The Independent - Latest" title="The Independent - Latest" xmlUrl="https://www.independent.co.ug/feed/"/>
+            <outline type="rss" text="Nile Post - Latest" title="Nile Post - Latest" xmlUrl="https://nilepost.co.ug/feed/"/>
+            <outline type="rss" text="The Observer - Latest" title="The Observer - Latest" xmlUrl="https://observer.ug/feed"/>
+            <outline type="rss" text="Red Pepper - Latest" title="Red Pepper - Latest" xmlUrl="https://redpepper.co.ug/feed/"/>
+            <outline type="rss" text="Watchdog Uganda - Latest" title="Watchdog Uganda - Latest" xmlUrl="https://www.watchdoguganda.com/feed/"/>
+            <outline type="rss" text="Eagle Online - Latest" title="Eagle Online - Latest" xmlUrl="https://eagle.co.ug/feed"/>
+            <outline type="rss" text="CEO East Africa - Latest" title="CEO East Africa - Latest" xmlUrl="https://www.ceo.co.ug/feed/"/>
+            <outline type="rss" text="SoftPower News - Latest" title="SoftPower News - Latest" xmlUrl="https://www.softpower.ug/feed/"/>
+        </outline>
+    </body>
+</opml>

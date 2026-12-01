@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Lithuania (LTU)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Lithuania (LTU)" title="Lithuania (LTU)">
+            <outline type="rss" text="Verslo žinios - Latest" title="Verslo žinios - Latest" xmlUrl="https://www.vz.lt/rss"/>
+            <outline type="rss" text="Bernardinai - Latest" title="Bernardinai - Latest" xmlUrl="https://www.bernardinai.lt/feed/"/>
+            <outline type="rss" text="Lithuanian National Radio and Television - English" title="Lithuanian National Radio and Television - English" xmlUrl="https://www.lrt.lt/en/news-in-english?rss"/>
+            <outline type="rss" text="Kauno diena - Latest" title="Kauno diena - Latest" xmlUrl="https://kauno.diena.lt/rss"/>
+            <outline type="rss" text="Diena.lt - Latest" title="Diena.lt - Latest" xmlUrl="https://www.diena.lt/rss"/>
+            <outline type="rss" text="Lithuanian National Radio and Television - Latest" title="Lithuanian National Radio and Television - Latest" xmlUrl="https://www.lrt.lt/?rss"/>
+        </outline>
+    </body>
+</opml>

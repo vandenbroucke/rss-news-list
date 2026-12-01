@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Cambodia (KHM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Cambodia (KHM)" title="Cambodia (KHM)">
+            <outline type="rss" text="CamboJA News - Latest" title="CamboJA News - Latest" xmlUrl="https://cambojanews.com/feed/"/>
+            <outline type="rss" text="B2B Cambodia - Latest" title="B2B Cambodia - Latest" xmlUrl="https://www.b2b-cambodia.com/feed/"/>
+            <outline type="rss" text="Cambodia Investment Review - Latest" title="Cambodia Investment Review - Latest" xmlUrl="https://cambodiainvestmentreview.com/feed/"/>
+            <outline type="rss" text="Kampuchea Thmey - Latest" title="Kampuchea Thmey - Latest" xmlUrl="https://www.kampucheathmey.com/feed/"/>
+            <outline type="rss" text="DAP News - Latest" title="DAP News - Latest" xmlUrl="https://www.dap-news.com/feed/"/>
+        </outline>
+    </body>
+</opml>

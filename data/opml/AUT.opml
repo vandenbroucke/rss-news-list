@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Austria (AUT)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Austria (AUT)" title="Austria (AUT)">
+            <outline type="rss" text="Österreichischer Rundfunk - News" title="Österreichischer Rundfunk - News" xmlUrl="https://rss.orf.at/news.xml"/>
+            <outline type="rss" text="Österreichischer Rundfunk - Sport" title="Österreichischer Rundfunk - Sport" xmlUrl="https://rss.orf.at/sport.xml"/>
+            <outline type="rss" text="Österreichischer Rundfunk - Science" title="Österreichischer Rundfunk - Science" xmlUrl="https://rss.orf.at/science.xml"/>
+            <outline type="rss" text="Der Standard - Alle" title="Der Standard - Alle" xmlUrl="https://www.derstandard.at/rss"/>
+            <outline type="rss" text="Der Standard - Inland" title="Der Standard - Inland" xmlUrl="https://www.derstandard.at/rss/inland"/>
+            <outline type="rss" text="Der Standard - International" title="Der Standard - International" xmlUrl="https://www.derstandard.at/rss/international"/>
+            <outline type="rss" text="Der Standard - Wirtschaft" title="Der Standard - Wirtschaft" xmlUrl="https://www.derstandard.at/rss/wirtschaft"/>
+            <outline type="rss" text="Der Standard - Sport" title="Der Standard - Sport" xmlUrl="https://www.derstandard.at/rss/sport"/>
+            <outline type="rss" text="Die Presse - Alle" title="Die Presse - Alle" xmlUrl="https://www.diepresse.com/rss/"/>
+            <outline type="rss" text="Kurier - Alle" title="Kurier - Alle" xmlUrl="https://kurier.at/xml/rss"/>
+            <outline type="rss" text="Kleine Zeitung - Nachrichten" title="Kleine Zeitung - Nachrichten" xmlUrl="https://www.kleinezeitung.at/rss/news"/>
+            <outline type="rss" text="Wiener Zeitung - Alle" title="Wiener Zeitung - Alle" xmlUrl="https://www.wienerzeitung.at/rss.xml"/>
+        </outline>
+    </body>
+</opml>

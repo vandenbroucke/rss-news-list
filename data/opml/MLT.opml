@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Malta (MLT)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Malta (MLT)" title="Malta (MLT)">
+            <outline type="rss" text="Times of Malta - Latest" title="Times of Malta - Latest" xmlUrl="https://timesofmalta.com/rss/latest"/>
+            <outline type="rss" text="Lovin Malta - Latest" title="Lovin Malta - Latest" xmlUrl="https://lovinmalta.com/feed/"/>
+            <outline type="rss" text="Newsbook - Latest" title="Newsbook - Latest" xmlUrl="https://newsbook.com.mt/feed/"/>
+            <outline type="rss" text="Newsbook - English" title="Newsbook - English" xmlUrl="https://newsbook.com.mt/en/feed/"/>
+            <outline type="rss" text="Business Now - Latest" title="Business Now - Latest" xmlUrl="https://businessnow.mt/feed/"/>
+            <outline type="rss" text="The Shift - Latest" title="The Shift - Latest" xmlUrl="https://theshiftnews.com/feed/"/>
+        </outline>
+    </body>
+</opml>

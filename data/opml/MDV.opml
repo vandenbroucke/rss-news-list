@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Maldives (MDV)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Maldives (MDV)" title="Maldives (MDV)">
+            <outline type="rss" text="Atoll Times - Latest" title="Atoll Times - Latest" xmlUrl="https://atolltimes.mv/feed"/>
+            <outline type="rss" text="Corporate Maldives - Latest" title="Corporate Maldives - Latest" xmlUrl="https://corporatemaldives.com/feed/"/>
+            <outline type="rss" text="Hotelier Maldives - Latest" title="Hotelier Maldives - Latest" xmlUrl="https://hoteliermaldives.com/feed/"/>
+            <outline type="rss" text="Dhauru - Latest" title="Dhauru - Latest" xmlUrl="https://dhauru.com/feed"/>
+            <outline type="rss" text="Maldives Financial Review - Latest" title="Maldives Financial Review - Latest" xmlUrl="https://mfr.mv/feed"/>
+            <outline type="rss" text="Travel Trade Maldives - Latest" title="Travel Trade Maldives - Latest" xmlUrl="https://www.traveltrademaldives.com/feed/"/>
+        </outline>
+    </body>
+</opml>

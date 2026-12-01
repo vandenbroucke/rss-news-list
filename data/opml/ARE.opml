@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from United Arab Emirates (ARE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="United Arab Emirates (ARE)" title="United Arab Emirates (ARE)">
+            <outline type="rss" text="The National - Latest" title="The National - Latest" xmlUrl="https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Arabian Business - Latest" title="Arabian Business - Latest" xmlUrl="https://www.arabianbusiness.com/feed"/>
+            <outline type="rss" text="Sky News Arabia - Latest" title="Sky News Arabia - Latest" xmlUrl="https://www.skynewsarabia.com/rss"/>
+            <outline type="rss" text="Construction Week - Latest" title="Construction Week - Latest" xmlUrl="https://www.constructionweekonline.com/feed"/>
+        </outline>
+    </body>
+</opml>

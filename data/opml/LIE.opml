@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Liechtenstein (LIE)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Liechtenstein (LIE)" title="Liechtenstein (LIE)">
+            <outline type="rss" text="lie:zeit - Latest" title="lie:zeit - Latest" xmlUrl="https://www.lie-zeit.li/feed/"/>
+        </outline>
+    </body>
+</opml>

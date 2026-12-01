@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from El Salvador (SLV)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="El Salvador (SLV)" title="El Salvador (SLV)">
+            <outline type="rss" text="Revista Factum - Latest" title="Revista Factum - Latest" xmlUrl="https://www.revistafactum.com/feed/"/>
+            <outline type="rss" text="Gato Encerrado - Latest" title="Gato Encerrado - Latest" xmlUrl="https://gatoencerrado.news/feed/"/>
+            <outline type="rss" text="Focos - Latest" title="Focos - Latest" xmlUrl="https://focostv.com/feed/"/>
+            <outline type="rss" text="ContraPunto - Latest" title="ContraPunto - Latest" xmlUrl="https://www.contrapunto.com.sv/feed/"/>
+            <outline type="rss" text="Diario Co Latino - Latest" title="Diario Co Latino - Latest" xmlUrl="https://www.diariocolatino.com/feed/"/>
+        </outline>
+    </body>
+</opml>

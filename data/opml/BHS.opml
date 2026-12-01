@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Bahamas (BHS)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Bahamas (BHS)" title="Bahamas (BHS)">
+            <outline type="rss" text="ZNS Bahamas - Latest" title="ZNS Bahamas - Latest" xmlUrl="https://znsbahamas.com/feed/"/>
+            <outline type="rss" text="The Tribune - Headlines" title="The Tribune - Headlines" xmlUrl="http://www.tribune242.com/rss/headlines/"/>
+            <outline type="rss" text="Bahamas Press - Latest" title="Bahamas Press - Latest" xmlUrl="https://bahamaspress.com/feed/"/>
+            <outline type="rss" text="Our News - Latest" title="Our News - Latest" xmlUrl="https://ournews.bs/feed/"/>
+            <outline type="rss" text="Bahamas Chronicle - Latest" title="Bahamas Chronicle - Latest" xmlUrl="https://bahamaschronicle.com/feed/"/>
+        </outline>
+    </body>
+</opml>

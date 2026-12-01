@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from San Marino (SMR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="San Marino (SMR)" title="San Marino (SMR)">
+            <outline type="rss" text="Libertas - Latest" title="Libertas - Latest" xmlUrl="https://www.libertas.sm/feed/"/>
+            <outline type="rss" text="GiornaleSM - Latest" title="GiornaleSM - Latest" xmlUrl="https://www.giornalesm.com/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Poland (POL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Poland (POL)" title="Poland (POL)">
+            <outline type="rss" text="Notes from Poland - All news" title="Notes from Poland - All news" xmlUrl="https://notesfrompoland.com/feed/"/>
+            <outline type="rss" text="TVN24 - Najnowsze" title="TVN24 - Najnowsze" xmlUrl="https://tvn24.pl/najnowsze.xml"/>
+            <outline type="rss" text="Rzeczpospolita - Najnowsze" title="Rzeczpospolita - Najnowsze" xmlUrl="https://www.rp.pl/rss_main"/>
+            <outline type="rss" text="Polsat News - Wszystkie" title="Polsat News - Wszystkie" xmlUrl="https://www.polsatnews.pl/rss/wszystkie.xml"/>
+            <outline type="rss" text="Polsat News - Polska" title="Polsat News - Polska" xmlUrl="https://www.polsatnews.pl/rss/polska.xml"/>
+            <outline type="rss" text="Polsat News - Świat" title="Polsat News - Świat" xmlUrl="https://www.polsatnews.pl/rss/swiat.xml"/>
+            <outline type="rss" text="Gazeta.pl - Wiadomości" title="Gazeta.pl - Wiadomości" xmlUrl="https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.htm"/>
+            <outline type="rss" text="Gazeta Wyborcza - Najnowsze" title="Gazeta Wyborcza - Najnowsze" xmlUrl="https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml"/>
+            <outline type="rss" text="Money.pl - Najnowsze" title="Money.pl - Najnowsze" xmlUrl="https://www.money.pl/rss/rss.xml"/>
+            <outline type="rss" text="Interia - Wydarzenia" title="Interia - Wydarzenia" xmlUrl="https://wydarzenia.interia.pl/feed"/>
+            <outline type="rss" text="wnp.pl - Wszystkie" title="wnp.pl - Wszystkie" xmlUrl="https://www.wnp.pl/rss/serwis_rss.xml"/>
+            <outline type="rss" text="OKO.press - Najnowsze" title="OKO.press - Najnowsze" xmlUrl="https://oko.press/feed/"/>
+        </outline>
+    </body>
+</opml>

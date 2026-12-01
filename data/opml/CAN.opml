@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Canada (CAN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Canada (CAN)" title="Canada (CAN)">
+            <outline type="rss" text="Canadian Broadcasting Corporation - World News" title="Canadian Broadcasting Corporation - World News" xmlUrl="http://www.cbc.ca/cmlink/rss-world"/>
+            <outline type="rss" text="Global News - Canada" title="Global News - Canada" xmlUrl="https://globalnews.ca/canada/feed/"/>
+            <outline type="rss" text="Global News - World" title="Global News - World" xmlUrl="https://globalnews.ca/world/feed/"/>
+            <outline type="rss" text="Global News - Politics" title="Global News - Politics" xmlUrl="https://globalnews.ca/politics/feed/"/>
+            <outline type="rss" text="Global News - Money" title="Global News - Money" xmlUrl="https://globalnews.ca/money/feed/"/>
+            <outline type="rss" text="Global News - Health" title="Global News - Health" xmlUrl="https://globalnews.ca/health/feed/"/>
+            <outline type="rss" text="Global News - Entertainment" title="Global News - Entertainment" xmlUrl="https://globalnews.ca/entertainment/feed/"/>
+            <outline type="rss" text="Global News - Environment" title="Global News - Environment" xmlUrl="https://globalnews.ca/environment/feed/"/>
+            <outline type="rss" text="Global News - Tech" title="Global News - Tech" xmlUrl="https://globalnews.ca/tech/feed/"/>
+            <outline type="rss" text="Global News - Sports" title="Global News - Sports" xmlUrl="https://globalnews.ca/sports/feed/"/>
+        </outline>
+    </body>
+</opml>

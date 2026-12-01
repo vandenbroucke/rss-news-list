@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Solomon Islands (SLB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Solomon Islands (SLB)" title="Solomon Islands (SLB)">
+            <outline type="rss" text="Solomon Islands Broadcasting Corporation - Latest" title="Solomon Islands Broadcasting Corporation - Latest" xmlUrl="https://www.sibconline.com.sb/feed/"/>
+            <outline type="rss" text="Island Sun - Latest" title="Island Sun - Latest" xmlUrl="https://theislandsun.com.sb/feed/"/>
+            <outline type="rss" text="In-Depth Solomons - Latest" title="In-Depth Solomons - Latest" xmlUrl="https://indepthsolomons.com.sb/feed/"/>
+            <outline type="rss" text="Solomon Islands Government - Latest" title="Solomon Islands Government - Latest" xmlUrl="https://solomons.gov.sb/feed/"/>
+        </outline>
+    </body>
+</opml>

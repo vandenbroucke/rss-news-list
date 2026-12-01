@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Jordan (JOR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Jordan (JOR)" title="Jordan (JOR)">
+            <outline type="rss" text="Jordan News - Latest" title="Jordan News - Latest" xmlUrl="https://www.jordannews.jo/rss"/>
+            <outline type="rss" text="Roya News - English" title="Roya News - English" xmlUrl="https://en.royanews.tv/rss"/>
+            <outline type="rss" text="Al Bawaba - Latest" title="Al Bawaba - Latest" xmlUrl="https://www.albawaba.com/rss/all"/>
+            <outline type="rss" text="Al Bawaba - Business" title="Al Bawaba - Business" xmlUrl="https://www.albawaba.com/rss/business"/>
+            <outline type="rss" text="Hala Akhbar - Latest" title="Hala Akhbar - Latest" xmlUrl="https://www.hala.jo/feed/"/>
+            <outline type="rss" text="7iber - Latest" title="7iber - Latest" xmlUrl="https://www.7iber.com/feed/"/>
+            <outline type="rss" text="Sawaleif - Latest" title="Sawaleif - Latest" xmlUrl="https://www.sawaleif.com/rss"/>
+        </outline>
+    </body>
+</opml>

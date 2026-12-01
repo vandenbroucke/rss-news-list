@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Barbados (BRB)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Barbados (BRB)" title="Barbados (BRB)">
+            <outline type="rss" text="Barbados Today - Latest" title="Barbados Today - Latest" xmlUrl="https://barbadostoday.bb/feed/"/>
+            <outline type="rss" text="Barbados Underground - Latest" title="Barbados Underground - Latest" xmlUrl="https://barbadosunderground.net/feed/"/>
+            <outline type="rss" text="Caribbean Broadcasting Corporation - Latest" title="Caribbean Broadcasting Corporation - Latest" xmlUrl="https://www.cbc.bb/feed"/>
+            <outline type="rss" text="Nation News - Latest" title="Nation News - Latest" xmlUrl="https://www.nationnews.com/feed/"/>
+        </outline>
+    </body>
+</opml>

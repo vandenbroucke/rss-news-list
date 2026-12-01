@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Netherlands (NLD)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Netherlands (NLD)" title="Netherlands (NLD)">
+            <outline type="rss" text="Nederlandse Omroep Stichting - Algemeen" title="Nederlandse Omroep Stichting - Algemeen" xmlUrl="https://feeds.nos.nl/nosnieuwsalgemeen"/>
+            <outline type="rss" text="Nederlandse Omroep Stichting - Binnenland" title="Nederlandse Omroep Stichting - Binnenland" xmlUrl="https://feeds.nos.nl/nosnieuwsbinnenland"/>
+            <outline type="rss" text="Nederlandse Omroep Stichting - Buitenland" title="Nederlandse Omroep Stichting - Buitenland" xmlUrl="https://feeds.nos.nl/nosnieuwsbuitenland"/>
+            <outline type="rss" text="Nederlandse Omroep Stichting - Politiek" title="Nederlandse Omroep Stichting - Politiek" xmlUrl="https://feeds.nos.nl/nosnieuwspolitiek"/>
+            <outline type="rss" text="Nederlandse Omroep Stichting - Economie" title="Nederlandse Omroep Stichting - Economie" xmlUrl="https://feeds.nos.nl/nosnieuwseconomie"/>
+            <outline type="rss" text="Nederlandse Omroep Stichting - Tech" title="Nederlandse Omroep Stichting - Tech" xmlUrl="https://feeds.nos.nl/nosnieuwstech"/>
+            <outline type="rss" text="Nederlandse Omroep Stichting - Cultuur en media" title="Nederlandse Omroep Stichting - Cultuur en media" xmlUrl="https://feeds.nos.nl/nosnieuwscultuurenmedia"/>
+            <outline type="rss" text="Nederlandse Omroep Stichting - Sport" title="Nederlandse Omroep Stichting - Sport" xmlUrl="https://feeds.nos.nl/nossportalgemeen"/>
+            <outline type="rss" text="NU.nl - Algemeen" title="NU.nl - Algemeen" xmlUrl="https://www.nu.nl/rss/Algemeen"/>
+            <outline type="rss" text="NU.nl - Binnenland" title="NU.nl - Binnenland" xmlUrl="https://www.nu.nl/rss/Binnenland"/>
+            <outline type="rss" text="NU.nl - Buitenland" title="NU.nl - Buitenland" xmlUrl="https://www.nu.nl/rss/Buitenland"/>
+            <outline type="rss" text="NU.nl - Economie" title="NU.nl - Economie" xmlUrl="https://www.nu.nl/rss/Economie"/>
+            <outline type="rss" text="NU.nl - Sport" title="NU.nl - Sport" xmlUrl="https://www.nu.nl/rss/Sport"/>
+            <outline type="rss" text="NU.nl - Tech" title="NU.nl - Tech" xmlUrl="https://www.nu.nl/rss/Tech"/>
+            <outline type="rss" text="de Volkskrant - Voorpagina" title="de Volkskrant - Voorpagina" xmlUrl="https://www.volkskrant.nl/voorpagina/rss.xml"/>
+            <outline type="rss" text="Trouw - Voorpagina" title="Trouw - Voorpagina" xmlUrl="https://www.trouw.nl/voorpagina/rss.xml"/>
+            <outline type="rss" text="NRC - Alle artikelen" title="NRC - Alle artikelen" xmlUrl="https://www.nrc.nl/rss/"/>
+            <outline type="rss" text="DutchNews.nl - All news" title="DutchNews.nl - All news" xmlUrl="https://www.dutchnews.nl/feed/"/>
+            <outline type="rss" text="RTL Nieuws - Nieuws" title="RTL Nieuws - Nieuws" xmlUrl="https://www.rtlnieuws.nl/rss.xml"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Eritrea (ERI)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Eritrea (ERI)" title="Eritrea (ERI)">
+            <outline type="rss" text="Shabait - Latest" title="Shabait - Latest" xmlUrl="https://shabait.com/feed/"/>
+            <outline type="rss" text="Awate - Latest" title="Awate - Latest" xmlUrl="https://awate.com/feed/"/>
+        </outline>
+    </body>
+</opml>

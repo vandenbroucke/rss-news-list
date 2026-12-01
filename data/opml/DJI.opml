@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Djibouti (DJI)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Djibouti (DJI)" title="Djibouti (DJI)">
+            <outline type="rss" text="Human Village - Latest" title="Human Village - Latest" xmlUrl="https://human-village.org/spip.php?page=backend"/>
+            <outline type="rss" text="La Nation - Latest" title="La Nation - Latest" xmlUrl="https://www.lanation.dj/feed/"/>
+            <outline type="rss" text="Radio Télévision de Djibouti - Latest" title="Radio Télévision de Djibouti - Latest" xmlUrl="https://www.rtd.dj/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Belgium (BEL)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Belgium (BEL)" title="Belgium (BEL)">
+            <outline type="rss" text="VRT NWS - All News" title="VRT NWS - All News" xmlUrl="https://www.vrt.be/vrtnieuws/en.rss.articles.xml"/>
+            <outline type="rss" text="VRT NWS - Nieuws (Nederlands)" title="VRT NWS - Nieuws (Nederlands)" xmlUrl="https://www.vrt.be/vrtnws/nl.rss.articles.xml"/>
+            <outline type="rss" text="Het Laatste Nieuws - Home" title="Het Laatste Nieuws - Home" xmlUrl="https://www.hln.be/home/rss.xml"/>
+            <outline type="rss" text="De Morgen - In het nieuws" title="De Morgen - In het nieuws" xmlUrl="https://www.demorgen.be/in-het-nieuws/rss.xml"/>
+            <outline type="rss" text="7sur7 - Home" title="7sur7 - Home" xmlUrl="https://www.7sur7.be/home/rss.xml"/>
+            <outline type="rss" text="Le Soir - À la une" title="Le Soir - À la une" xmlUrl="https://www.lesoir.be/rss2/2/cible_principale"/>
+            <outline type="rss" text="Radio-télévision belge de la Communauté française - Info" title="Radio-télévision belge de la Communauté française - Info" xmlUrl="https://rss.rtbf.be/article/rss/highlight_rtbfinfo_info.xml?source=internal"/>
+            <outline type="rss" text="La Libre Belgique - All articles" title="La Libre Belgique - All articles" xmlUrl="https://www.lalibre.be/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Politico Europe - All news" title="Politico Europe - All news" xmlUrl="https://www.politico.eu/feed/"/>
+            <outline type="rss" text="Euractiv - All news" title="Euractiv - All news" xmlUrl="https://www.euractiv.com/feed/"/>
+        </outline>
+    </body>
+</opml>

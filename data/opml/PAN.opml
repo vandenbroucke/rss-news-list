@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Panama (PAN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Panama (PAN)" title="Panama (PAN)">
+            <outline type="rss" text="La Prensa - Latest" title="La Prensa - Latest" xmlUrl="https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Crítica - Latest" title="Crítica - Latest" xmlUrl="https://www.critica.com.pa/rss.xml"/>
+            <outline type="rss" text="Panamá América - Latest" title="Panamá América - Latest" xmlUrl="https://www.panamaamerica.com.pa/rss.xml"/>
+            <outline type="rss" text="Destino Panamá - Latest" title="Destino Panamá - Latest" xmlUrl="https://www.destinopanama.com.pa/feed"/>
+        </outline>
+    </body>
+</opml>

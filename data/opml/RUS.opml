@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Russia (RUS)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Russia (RUS)" title="Russia (RUS)">
+            <outline type="rss" text="TASS - Latest (English)" title="TASS - Latest (English)" xmlUrl="https://tass.com/rss/v2.xml"/>
+            <outline type="rss" text="TASS - Latest" title="TASS - Latest" xmlUrl="https://tass.ru/rss/v2.xml"/>
+            <outline type="rss" text="Gazeta.ru - Latest" title="Gazeta.ru - Latest" xmlUrl="https://www.gazeta.ru/export/rss/first.xml"/>
+            <outline type="rss" text="Vedomosti - Latest" title="Vedomosti - Latest" xmlUrl="https://www.vedomosti.ru/rss/news"/>
+            <outline type="rss" text="Kommersant - Latest" title="Kommersant - Latest" xmlUrl="https://www.kommersant.ru/RSS/news.xml"/>
+            <outline type="rss" text="RBC - Latest" title="RBC - Latest" xmlUrl="https://rssexport.rbc.ru/rbcnews/news/30/full.rss"/>
+            <outline type="rss" text="Kommersant - Economy" title="Kommersant - Economy" xmlUrl="https://www.kommersant.ru/RSS/section-economics.xml"/>
+            <outline type="rss" text="Kommersant - World" title="Kommersant - World" xmlUrl="https://www.kommersant.ru/RSS/section-world.xml"/>
+        </outline>
+    </body>
+</opml>

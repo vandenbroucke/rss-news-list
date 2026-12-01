@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Suriname (SUR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Suriname (SUR)" title="Suriname (SUR)">
+            <outline type="rss" text="Starnieuws - Latest" title="Starnieuws - Latest" xmlUrl="https://www.starnieuws.com/rss/starnieuws.rss"/>
+            <outline type="rss" text="GFC Nieuws - Latest" title="GFC Nieuws - Latest" xmlUrl="https://www.gfcnieuws.com/feed/"/>
+            <outline type="rss" text="Suriname Herald - Latest" title="Suriname Herald - Latest" xmlUrl="https://www.srherald.com/feed/"/>
+            <outline type="rss" text="Waterkant - Latest" title="Waterkant - Latest" xmlUrl="https://www.waterkant.net/feed/"/>
+            <outline type="rss" text="De Ware Tijd - Latest" title="De Ware Tijd - Latest" xmlUrl="https://dwtonline.com/feed/"/>
+            <outline type="rss" text="Dagblad Suriname - Latest" title="Dagblad Suriname - Latest" xmlUrl="https://www.dbsuriname.com/feed/"/>
+            <outline type="rss" text="Culturu - Latest" title="Culturu - Latest" xmlUrl="https://culturu.com/feed/"/>
+            <outline type="rss" text="ABC Suriname - Latest" title="ABC Suriname - Latest" xmlUrl="https://abcsuriname.com/feed"/>
+        </outline>
+    </body>
+</opml>

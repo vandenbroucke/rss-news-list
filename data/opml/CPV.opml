@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Cabo Verde (CPV)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Cabo Verde (CPV)" title="Cabo Verde (CPV)">
+            <outline type="rss" text="Expresso das Ilhas - Latest" title="Expresso das Ilhas - Latest" xmlUrl="https://expressodasilhas.cv/rss"/>
+            <outline type="rss" text="Balai - Latest" title="Balai - Latest" xmlUrl="https://www.balai.cv/feed/"/>
+            <outline type="rss" text="Notícias do Norte - Latest" title="Notícias do Norte - Latest" xmlUrl="https://noticiasdonorte.publ.cv/feed/"/>
+            <outline type="rss" text="Mindelinsite - Latest" title="Mindelinsite - Latest" xmlUrl="https://www.mindelinsite.com/feed/"/>
+            <outline type="rss" text="A Nação - Latest" title="A Nação - Latest" xmlUrl="https://anacao.cv/feed/"/>
+        </outline>
+    </body>
+</opml>

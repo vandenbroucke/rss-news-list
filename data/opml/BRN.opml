@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Brunei (BRN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Brunei (BRN)" title="Brunei (BRN)">
+            <outline type="rss" text="The Scoop - Latest" title="The Scoop - Latest" xmlUrl="https://thescoop.co/feed/"/>
+            <outline type="rss" text="Biz Brunei - Latest" title="Biz Brunei - Latest" xmlUrl="https://www.bizbrunei.com/feed/"/>
+        </outline>
+    </body>
+</opml>

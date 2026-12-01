@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Mexico (MEX)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Mexico (MEX)" title="Mexico (MEX)">
+            <outline type="rss" text="El Universal - Latest" title="El Universal - Latest" xmlUrl="https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="La Jornada - World" title="La Jornada - World" xmlUrl="https://www.jornada.com.mx/rss/mundo.xml"/>
+            <outline type="rss" text="La Jornada - Economy" title="La Jornada - Economy" xmlUrl="https://www.jornada.com.mx/rss/economia.xml"/>
+            <outline type="rss" text="La Jornada - Edition" title="La Jornada - Edition" xmlUrl="https://www.jornada.com.mx/rss/edicion.xml"/>
+            <outline type="rss" text="La Jornada - Politics" title="La Jornada - Politics" xmlUrl="https://www.jornada.com.mx/rss/politica.xml"/>
+            <outline type="rss" text="El Financiero - Latest" title="El Financiero - Latest" xmlUrl="https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="Mexico News Daily - Latest" title="Mexico News Daily - Latest" xmlUrl="https://mexiconewsdaily.com/feed/"/>
+            <outline type="rss" text="El Economista - Latest" title="El Economista - Latest" xmlUrl="https://www.eleconomista.com.mx/rss/ultimas-noticias"/>
+            <outline type="rss" text="Expansión - Latest" title="Expansión - Latest" xmlUrl="https://expansion.mx/rss"/>
+            <outline type="rss" text="La Jornada - States" title="La Jornada - States" xmlUrl="https://www.jornada.com.mx/rss/estados.xml"/>
+            <outline type="rss" text="La Jornada - Culture" title="La Jornada - Culture" xmlUrl="https://www.jornada.com.mx/rss/cultura.xml"/>
+            <outline type="rss" text="El Financiero - Economy" title="El Financiero - Economy" xmlUrl="https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/category/economia/?outputType=xml"/>
+            <outline type="rss" text="El Sol de México - Latest" title="El Sol de México - Latest" xmlUrl="https://oem.com.mx/elsoldemexico/rss"/>
+            <outline type="rss" text="Excélsior - National" title="Excélsior - National" xmlUrl="https://www.excelsior.com.mx/rss/nacional"/>
+            <outline type="rss" text="Expansión - Economy" title="Expansión - Economy" xmlUrl="https://expansion.mx/rss/economia"/>
+            <outline type="rss" text="López-Dóriga Digital - Latest" title="López-Dóriga Digital - Latest" xmlUrl="https://lopezdoriga.com/feed/"/>
+        </outline>
+    </body>
+</opml>

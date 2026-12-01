@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from South Sudan (SSD)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="South Sudan (SSD)" title="South Sudan (SSD)">
+            <outline type="rss" text="Sudans Post - Latest" title="Sudans Post - Latest" xmlUrl="https://www.sudanspost.com/feed/"/>
+            <outline type="rss" text="Eye Radio - Latest" title="Eye Radio - Latest" xmlUrl="https://www.eyeradio.org/feed/"/>
+            <outline type="rss" text="Radio Tamazuj - Latest" title="Radio Tamazuj - Latest" xmlUrl="https://www.radiotamazuj.org/en/rss"/>
+            <outline type="rss" text="Hot in Juba - Latest" title="Hot in Juba - Latest" xmlUrl="https://hotinjuba.com/feed/"/>
+        </outline>
+    </body>
+</opml>

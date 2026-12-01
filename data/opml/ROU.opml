@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Romania (ROU)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Romania (ROU)" title="Romania (ROU)">
+            <outline type="rss" text="Digi24 - Ultimele știri" title="Digi24 - Ultimele știri" xmlUrl="https://www.digi24.ro/rss"/>
+            <outline type="rss" text="Romania Insider - All news" title="Romania Insider - All news" xmlUrl="https://www.romania-insider.com/feed"/>
+            <outline type="rss" text="HotNews.ro - Ultimele știri" title="HotNews.ro - Ultimele știri" xmlUrl="https://hotnews.ro/feed"/>
+            <outline type="rss" text="G4Media.ro - Ultimele știri" title="G4Media.ro - Ultimele știri" xmlUrl="https://www.g4media.ro/feed"/>
+            <outline type="rss" text="Adevărul - Ultimele știri" title="Adevărul - Ultimele știri" xmlUrl="https://adevarul.ro/rss/index"/>
+            <outline type="rss" text="Libertatea - Ultimele știri" title="Libertatea - Ultimele știri" xmlUrl="https://www.libertatea.ro/feed"/>
+            <outline type="rss" text="Știrile ProTV - Ultimele știri" title="Știrile ProTV - Ultimele știri" xmlUrl="https://stirileprotv.ro/rss/"/>
+            <outline type="rss" text="Mediafax - Ultimele știri" title="Mediafax - Ultimele știri" xmlUrl="https://www.mediafax.ro/feed"/>
+            <outline type="rss" text="Ziarul Financiar - Ultimele știri" title="Ziarul Financiar - Ultimele știri" xmlUrl="https://www.zf.ro/rss"/>
+            <outline type="rss" text="Euronews România - Toate știrile" title="Euronews România - Toate știrile" xmlUrl="https://www.euronews.ro/api/feed/toate-stirile"/>
+            <outline type="rss" text="Recorder - Toate" title="Recorder - Toate" xmlUrl="https://recorder.ro/feed/"/>
+            <outline type="rss" text="Edupedu.ro - Toate" title="Edupedu.ro - Toate" xmlUrl="https://www.edupedu.ro/feed/"/>
+        </outline>
+    </body>
+</opml>

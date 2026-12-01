@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Egypt (EGY)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Egypt (EGY)" title="Egypt (EGY)">
+            <outline type="rss" text="Mada Masr - English" title="Mada Masr - English" xmlUrl="https://www.madamasr.com/en/feed/"/>
+            <outline type="rss" text="Al-Masry Al-Youm - Latest" title="Al-Masry Al-Youm - Latest" xmlUrl="https://www.almasryalyoum.com/rss/rssfeeds"/>
+            <outline type="rss" text="Masrawy - Latest" title="Masrawy - Latest" xmlUrl="https://www.masrawy.com/rss/feed/25/news"/>
+            <outline type="rss" text="Egyptian Streets - Latest" title="Egyptian Streets - Latest" xmlUrl="https://egyptianstreets.com/feed/"/>
+            <outline type="rss" text="Daily News Egypt - Latest" title="Daily News Egypt - Latest" xmlUrl="https://www.dailynewsegypt.com/feed/"/>
+            <outline type="rss" text="Al Dostor - Latest" title="Al Dostor - Latest" xmlUrl="https://www.dostor.org/rss"/>
+            <outline type="rss" text="Vetogate - Latest" title="Vetogate - Latest" xmlUrl="https://www.vetogate.com/rss"/>
+            <outline type="rss" text="Mada Masr - Latest" title="Mada Masr - Latest" xmlUrl="https://www.madamasr.com/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Georgia (GEO)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Georgia (GEO)" title="Georgia (GEO)">
+            <outline type="rss" text="Civil.ge - Latest" title="Civil.ge - Latest" xmlUrl="https://civil.ge/feed"/>
+            <outline type="rss" text="Netgazeti - Latest" title="Netgazeti - Latest" xmlUrl="https://netgazeti.ge/feed/"/>
+            <outline type="rss" text="OC Media - Latest" title="OC Media - Latest" xmlUrl="https://oc-media.org/feed/"/>
+            <outline type="rss" text="Civil.ge - Latest (Georgian)" title="Civil.ge - Latest (Georgian)" xmlUrl="https://civil.ge/ka/feed"/>
+            <outline type="rss" text="JAMnews - Latest" title="JAMnews - Latest" xmlUrl="https://jam-news.net/feed/"/>
+            <outline type="rss" text="Publika - Latest" title="Publika - Latest" xmlUrl="https://publika.ge/feed/"/>
+        </outline>
+    </body>
+</opml>

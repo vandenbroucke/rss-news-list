@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from São Tomé and Príncipe (STP)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="São Tomé and Príncipe (STP)" title="São Tomé and Príncipe (STP)">
+            <outline type="rss" text="Téla Nón - Latest" title="Téla Nón - Latest" xmlUrl="https://www.telanon.info/feed/"/>
+            <outline type="rss" text="Jornal Tropical - Latest" title="Jornal Tropical - Latest" xmlUrl="https://jornaltropical.st/feed"/>
+            <outline type="rss" text="STP-Press - Latest" title="STP-Press - Latest" xmlUrl="https://www.stp-press.st/feed/"/>
+        </outline>
+    </body>
+</opml>

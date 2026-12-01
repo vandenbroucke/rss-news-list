@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Germany (DEU)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Germany (DEU)" title="Germany (DEU)">
+            <outline type="rss" text="Spiegel Online - All News" title="Spiegel Online - All News" xmlUrl="https://www.spiegel.de/international/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Germany News" title="Spiegel Online - Germany News" xmlUrl="http://www.spiegel.de/international/germany/index.rss"/>
+            <outline type="rss" text="Spiegel Online - European News" title="Spiegel Online - European News" xmlUrl="http://www.spiegel.de/international/europe/index.rss"/>
+            <outline type="rss" text="Spiegel Online - World News" title="Spiegel Online - World News" xmlUrl="http://www.spiegel.de/international/world/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Business News" title="Spiegel Online - Business News" xmlUrl="http://www.spiegel.de/international/business/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Zeitgeist" title="Spiegel Online - Zeitgeist" xmlUrl="http://www.spiegel.de/international/zeitgeist/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Politik" title="Spiegel Online - Politik" xmlUrl="https://www.spiegel.de/politik/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Ausland" title="Spiegel Online - Ausland" xmlUrl="https://www.spiegel.de/ausland/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Wirtschaft" title="Spiegel Online - Wirtschaft" xmlUrl="https://www.spiegel.de/wirtschaft/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Panorama" title="Spiegel Online - Panorama" xmlUrl="https://www.spiegel.de/panorama/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Sport" title="Spiegel Online - Sport" xmlUrl="https://www.spiegel.de/sport/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Kultur" title="Spiegel Online - Kultur" xmlUrl="https://www.spiegel.de/kultur/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Netzwelt" title="Spiegel Online - Netzwelt" xmlUrl="https://www.spiegel.de/netzwelt/index.rss"/>
+            <outline type="rss" text="Spiegel Online - Wissenschaft" title="Spiegel Online - Wissenschaft" xmlUrl="https://www.spiegel.de/wissenschaft/index.rss"/>
+            <outline type="rss" text="Deutsche Welle - All" title="Deutsche Welle - All" xmlUrl="https://rss.dw.com/rdf/rss-en-all"/>
+            <outline type="rss" text="Deutsche Welle - Top stories" title="Deutsche Welle - Top stories" xmlUrl="https://rss.dw.com/rdf/rss-en-top"/>
+            <outline type="rss" text="Deutsche Welle - World" title="Deutsche Welle - World" xmlUrl="https://rss.dw.com/rdf/rss-en-world"/>
+            <outline type="rss" text="Deutsche Welle - Europe" title="Deutsche Welle - Europe" xmlUrl="https://rss.dw.com/rdf/rss-en-eu"/>
+            <outline type="rss" text="Deutsche Welle - Germany" title="Deutsche Welle - Germany" xmlUrl="https://rss.dw.com/rdf/rss-en-ger"/>
+            <outline type="rss" text="Deutsche Welle - Business" title="Deutsche Welle - Business" xmlUrl="https://rss.dw.com/rdf/rss-en-bus"/>
+            <outline type="rss" text="Deutsche Welle - Culture" title="Deutsche Welle - Culture" xmlUrl="https://rss.dw.com/rdf/rss-en-cul"/>
+            <outline type="rss" text="Deutsche Welle - Sports" title="Deutsche Welle - Sports" xmlUrl="https://rss.dw.com/rdf/rss-en-sports"/>
+            <outline type="rss" text="Deutsche Welle - Nachrichten (Deutsch)" title="Deutsche Welle - Nachrichten (Deutsch)" xmlUrl="https://rss.dw.com/rdf/rss-de-all"/>
+            <outline type="rss" text="Tagesschau (ARD) - Startseite" title="Tagesschau (ARD) - Startseite" xmlUrl="https://www.tagesschau.de/index~rss2.xml"/>
+            <outline type="rss" text="Tagesschau (ARD) - Inland" title="Tagesschau (ARD) - Inland" xmlUrl="https://www.tagesschau.de/inland/index~rss2.xml"/>
+            <outline type="rss" text="Tagesschau (ARD) - Ausland" title="Tagesschau (ARD) - Ausland" xmlUrl="https://www.tagesschau.de/ausland/index~rss2.xml"/>
+            <outline type="rss" text="Tagesschau (ARD) - Wirtschaft" title="Tagesschau (ARD) - Wirtschaft" xmlUrl="https://www.tagesschau.de/wirtschaft/index~rss2.xml"/>
+            <outline type="rss" text="Tagesschau (ARD) - Wissen" title="Tagesschau (ARD) - Wissen" xmlUrl="https://www.tagesschau.de/wissen/index~rss2.xml"/>
+            <outline type="rss" text="Tagesschau (ARD) - Investigativ" title="Tagesschau (ARD) - Investigativ" xmlUrl="https://www.tagesschau.de/investigativ/index~rss2.xml"/>
+            <outline type="rss" text="Die Zeit - Startseite" title="Die Zeit - Startseite" xmlUrl="https://newsfeed.zeit.de/index"/>
+            <outline type="rss" text="Die Zeit - Politik" title="Die Zeit - Politik" xmlUrl="https://newsfeed.zeit.de/politik/index"/>
+            <outline type="rss" text="Die Zeit - Wirtschaft" title="Die Zeit - Wirtschaft" xmlUrl="https://newsfeed.zeit.de/wirtschaft/index"/>
+            <outline type="rss" text="Die Zeit - Gesellschaft" title="Die Zeit - Gesellschaft" xmlUrl="https://newsfeed.zeit.de/gesellschaft/index"/>
+            <outline type="rss" text="Die Zeit - Digital" title="Die Zeit - Digital" xmlUrl="https://newsfeed.zeit.de/digital/index"/>
+            <outline type="rss" text="Die Zeit - Sport" title="Die Zeit - Sport" xmlUrl="https://newsfeed.zeit.de/sport/index"/>
+            <outline type="rss" text="Frankfurter Allgemeine Zeitung - Aktuell" title="Frankfurter Allgemeine Zeitung - Aktuell" xmlUrl="https://www.faz.net/rss/aktuell/"/>
+            <outline type="rss" text="Frankfurter Allgemeine Zeitung - Politik" title="Frankfurter Allgemeine Zeitung - Politik" xmlUrl="https://www.faz.net/rss/aktuell/politik/"/>
+            <outline type="rss" text="Frankfurter Allgemeine Zeitung - Wirtschaft" title="Frankfurter Allgemeine Zeitung - Wirtschaft" xmlUrl="https://www.faz.net/rss/aktuell/wirtschaft/"/>
+            <outline type="rss" text="Frankfurter Allgemeine Zeitung - Feuilleton" title="Frankfurter Allgemeine Zeitung - Feuilleton" xmlUrl="https://www.faz.net/rss/aktuell/feuilleton/"/>
+            <outline type="rss" text="Frankfurter Allgemeine Zeitung - Sport" title="Frankfurter Allgemeine Zeitung - Sport" xmlUrl="https://www.faz.net/rss/aktuell/sport/"/>
+            <outline type="rss" text="Frankfurter Allgemeine Zeitung - Wissen" title="Frankfurter Allgemeine Zeitung - Wissen" xmlUrl="https://www.faz.net/rss/aktuell/wissen/"/>
+            <outline type="rss" text="Süddeutsche Zeitung - Topthemen" title="Süddeutsche Zeitung - Topthemen" xmlUrl="https://rss.sueddeutsche.de/rss/Topthemen"/>
+            <outline type="rss" text="Süddeutsche Zeitung - Politik" title="Süddeutsche Zeitung - Politik" xmlUrl="https://rss.sueddeutsche.de/rss/Politik"/>
+            <outline type="rss" text="Süddeutsche Zeitung - Wirtschaft" title="Süddeutsche Zeitung - Wirtschaft" xmlUrl="https://rss.sueddeutsche.de/rss/Wirtschaft"/>
+            <outline type="rss" text="Süddeutsche Zeitung - Sport" title="Süddeutsche Zeitung - Sport" xmlUrl="https://rss.sueddeutsche.de/rss/Sport"/>
+            <outline type="rss" text="Süddeutsche Zeitung - Kultur" title="Süddeutsche Zeitung - Kultur" xmlUrl="https://rss.sueddeutsche.de/rss/Kultur"/>
+            <outline type="rss" text="Die Welt - Topnews" title="Die Welt - Topnews" xmlUrl="https://www.welt.de/feeds/topnews.rss"/>
+            <outline type="rss" text="Die Welt - Politik" title="Die Welt - Politik" xmlUrl="https://www.welt.de/feeds/section/politik.rss"/>
+            <outline type="rss" text="Die Welt - Wirtschaft" title="Die Welt - Wirtschaft" xmlUrl="https://www.welt.de/feeds/section/wirtschaft.rss"/>
+            <outline type="rss" text="Die Welt - Sport" title="Die Welt - Sport" xmlUrl="https://www.welt.de/feeds/section/sport.rss"/>
+            <outline type="rss" text="Handelsblatt - Top-Themen" title="Handelsblatt - Top-Themen" xmlUrl="https://www.handelsblatt.com/contentexport/feed/top-themen"/>
+            <outline type="rss" text="n-tv - Nachrichten" title="n-tv - Nachrichten" xmlUrl="https://www.n-tv.de/rss"/>
+            <outline type="rss" text="heise online - News" title="heise online - News" xmlUrl="https://www.heise.de/rss/heise-atom.xml"/>
+            <outline type="rss" text="heise online - Top-News" title="heise online - Top-News" xmlUrl="https://www.heise.de/rss/heise-top-atom.xml"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Malawi (MWI)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Malawi (MWI)" title="Malawi (MWI)">
+            <outline type="rss" text="Nyasa Times - Latest" title="Nyasa Times - Latest" xmlUrl="https://www.nyasatimes.com/feed/"/>
+            <outline type="rss" text="Times 360 Malawi - Latest" title="Times 360 Malawi - Latest" xmlUrl="https://times.mw/feed/"/>
+            <outline type="rss" text="Malawi24 - Latest" title="Malawi24 - Latest" xmlUrl="https://malawi24.com/feed/"/>
+            <outline type="rss" text="Malawi Voice - Latest" title="Malawi Voice - Latest" xmlUrl="https://www.malawivoice.com/feed/"/>
+            <outline type="rss" text="The Maravi Post - Latest" title="The Maravi Post - Latest" xmlUrl="https://www.maravipost.com/feed/"/>
+            <outline type="rss" text="The Nation - Latest" title="The Nation - Latest" xmlUrl="https://mwnation.com/feed/"/>
+        </outline>
+    </body>
+</opml>

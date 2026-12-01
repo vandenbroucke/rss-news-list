@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Honduras (HND)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Honduras (HND)" title="Honduras (HND)">
+            <outline type="rss" text="Criterio.hn - Latest" title="Criterio.hn - Latest" xmlUrl="https://criterio.hn/feed/"/>
+            <outline type="rss" text="Proceso Digital - Latest" title="Proceso Digital - Latest" xmlUrl="https://proceso.hn/feed/"/>
+            <outline type="rss" text="HCH - Latest" title="HCH - Latest" xmlUrl="https://hch.tv/feed/"/>
+            <outline type="rss" text="El Pulso - Latest" title="El Pulso - Latest" xmlUrl="https://elpulso.hn/feed/"/>
+            <outline type="rss" text="Hondudiario - Latest" title="Hondudiario - Latest" xmlUrl="https://hondudiario.com/feed/"/>
+            <outline type="rss" text="Contracorriente - Latest" title="Contracorriente - Latest" xmlUrl="https://contracorriente.red/feed/"/>
+        </outline>
+    </body>
+</opml>

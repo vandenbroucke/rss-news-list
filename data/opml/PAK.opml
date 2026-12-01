@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Pakistan (PAK)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Pakistan (PAK)" title="Pakistan (PAK)">
+            <outline type="rss" text="Dawn - Home" title="Dawn - Home" xmlUrl="https://www.dawn.com/feeds/home"/>
+            <outline type="rss" text="Dawn - Business" title="Dawn - Business" xmlUrl="https://www.dawn.com/feeds/business"/>
+            <outline type="rss" text="The Express Tribune - Home" title="The Express Tribune - Home" xmlUrl="https://tribune.com.pk/feed/home"/>
+            <outline type="rss" text="Business Recorder - Latest" title="Business Recorder - Latest" xmlUrl="https://www.brecorder.com/feeds/latest-news"/>
+            <outline type="rss" text="Express News - Latest (Urdu)" title="Express News - Latest (Urdu)" xmlUrl="https://www.express.pk/feed/"/>
+            <outline type="rss" text="Associated Press of Pakistan - Latest" title="Associated Press of Pakistan - Latest" xmlUrl="https://www.app.com.pk/feed/"/>
+            <outline type="rss" text="ARY News - Latest" title="ARY News - Latest" xmlUrl="https://arynews.tv/feed/"/>
+            <outline type="rss" text="Daily Times - Latest" title="Daily Times - Latest" xmlUrl="https://dailytimes.com.pk/feed/"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Venezuela (VEN)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Venezuela (VEN)" title="Venezuela (VEN)">
+            <outline type="rss" text="Runrunes - Latest" title="Runrunes - Latest" xmlUrl="https://runrun.es/feed/"/>
+            <outline type="rss" text="El Estímulo - Latest" title="El Estímulo - Latest" xmlUrl="https://elestimulo.com/feed/"/>
+            <outline type="rss" text="El Nacional - Latest" title="El Nacional - Latest" xmlUrl="https://www.elnacional.com/feed/"/>
+            <outline type="rss" text="Crónica Uno - Latest" title="Crónica Uno - Latest" xmlUrl="https://cronica.uno/feed/"/>
+            <outline type="rss" text="Contrapunto - Latest" title="Contrapunto - Latest" xmlUrl="https://contrapunto.com/feed/"/>
+            <outline type="rss" text="Últimas Noticias - Latest" title="Últimas Noticias - Latest" xmlUrl="https://ultimasnoticias.com.ve/feed/"/>
+            <outline type="rss" text="Correo del Caroní - Latest" title="Correo del Caroní - Latest" xmlUrl="https://correodelcaroni.com/feed/"/>
+            <outline type="rss" text="El Pitazo - Latest" title="El Pitazo - Latest" xmlUrl="https://elpitazo.net/feed/"/>
+            <outline type="rss" text="TalCual - Latest" title="TalCual - Latest" xmlUrl="https://talcualdigital.com/feed/"/>
+            <outline type="rss" text="El Diario - Latest" title="El Diario - Latest" xmlUrl="https://eldiario.com/feed/"/>
+            <outline type="rss" text="Caracas Chronicles - Latest" title="Caracas Chronicles - Latest" xmlUrl="https://www.caracaschronicles.com/feed/"/>
+            <outline type="rss" text="Venezuelanalysis - Latest" title="Venezuelanalysis - Latest" xmlUrl="https://venezuelanalysis.com/feed"/>
+        </outline>
+    </body>
+</opml>

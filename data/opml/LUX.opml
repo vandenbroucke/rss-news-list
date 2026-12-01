@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Luxembourg (LUX)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Luxembourg (LUX)" title="Luxembourg (LUX)">
+            <outline type="rss" text="Luxemburger Wort - Latest" title="Luxemburger Wort - Latest" xmlUrl="https://www.wort.lu/rss"/>
+            <outline type="rss" text="Luxembourg Times - Latest" title="Luxembourg Times - Latest" xmlUrl="https://www.luxtimes.lu/rss"/>
+            <outline type="rss" text="Reporter.lu - Latest" title="Reporter.lu - Latest" xmlUrl="https://www.reporter.lu/feed/"/>
+            <outline type="rss" text="Virgule - Latest" title="Virgule - Latest" xmlUrl="https://www.virgule.lu/rss"/>
+            <outline type="rss" text="Woxx - Latest" title="Woxx - Latest" xmlUrl="https://www.woxx.lu/feed/"/>
+            <outline type="rss" text="d&apos;Lëtzebuerger Land - Latest" title="d&apos;Lëtzebuerger Land - Latest" xmlUrl="https://www.land.lu/feed/"/>
+            <outline type="rss" text="Contacto - Latest" title="Contacto - Latest" xmlUrl="https://www.contacto.lu/rss"/>
+        </outline>
+    </body>
+</opml>

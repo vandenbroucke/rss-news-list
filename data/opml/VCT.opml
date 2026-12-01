@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Saint Vincent and the Grenadines (VCT)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Saint Vincent and the Grenadines (VCT)" title="Saint Vincent and the Grenadines (VCT)">
+            <outline type="rss" text="St Vincent Times - Latest" title="St Vincent Times - Latest" xmlUrl="https://www.stvincenttimes.com/feed/"/>
+            <outline type="rss" text="iWitness News - Latest" title="iWitness News - Latest" xmlUrl="https://www.iwnsvg.com/feed/"/>
+            <outline type="rss" text="NBC Radio SVG - Latest" title="NBC Radio SVG - Latest" xmlUrl="https://nbcsvg.com/feed"/>
+        </outline>
+    </body>
+</opml>

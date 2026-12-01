@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Ecuador (ECU)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Ecuador (ECU)" title="Ecuador (ECU)">
+            <outline type="rss" text="El Universo - Latest" title="El Universo - Latest" xmlUrl="https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml"/>
+            <outline type="rss" text="El Comercio - Latest" title="El Comercio - Latest" xmlUrl="https://www.elcomercio.com/feed/"/>
+            <outline type="rss" text="El Mercurio - Latest" title="El Mercurio - Latest" xmlUrl="https://elmercurio.com.ec/feed/"/>
+            <outline type="rss" text="Ecuador Chequea - Latest" title="Ecuador Chequea - Latest" xmlUrl="https://ecuadorchequea.com/feed/"/>
+            <outline type="rss" text="El Diario - Latest" title="El Diario - Latest" xmlUrl="https://www.eldiario.ec/feed/"/>
+            <outline type="rss" text="La República - Latest" title="La República - Latest" xmlUrl="https://www.larepublica.ec/feed/"/>
+        </outline>
+    </body>
+</opml>

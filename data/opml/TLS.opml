@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Timor-Leste (TLS)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Timor-Leste (TLS)" title="Timor-Leste (TLS)">
+            <outline type="rss" text="Tatoli - English" title="Tatoli - English" xmlUrl="https://en.tatoli.tl/feed/"/>
+            <outline type="rss" text="Tatoli - Latest" title="Tatoli - Latest" xmlUrl="https://tatoli.tl/feed/"/>
+            <outline type="rss" text="Hatutan - Latest" title="Hatutan - Latest" xmlUrl="https://hatutan.com/feed/"/>
+            <outline type="rss" text="Government of Timor-Leste - Latest" title="Government of Timor-Leste - Latest" xmlUrl="https://timor-leste.gov.tl/?feed=rss2"/>
+        </outline>
+    </body>
+</opml>

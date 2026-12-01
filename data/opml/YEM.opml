@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Yemen (YEM)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Yemen (YEM)" title="Yemen (YEM)">
+            <outline type="rss" text="Al Masdar Online - Latest" title="Al Masdar Online - Latest" xmlUrl="https://almasdaronline.com/rss"/>
+            <outline type="rss" text="Yemen Monitor - English" title="Yemen Monitor - English" xmlUrl="https://www.yemenmonitor.com/en/rss"/>
+            <outline type="rss" text="Yemen Online - Latest" title="Yemen Online - Latest" xmlUrl="https://www.yemenonline.info/feed"/>
+            <outline type="rss" text="Yemen Shabab - Latest" title="Yemen Shabab - Latest" xmlUrl="https://www.yemenshabab.net/rss"/>
+            <outline type="rss" text="Al Sahwa - Latest" title="Al Sahwa - Latest" xmlUrl="https://alsahwa-yemen.net/rss"/>
+        </outline>
+    </body>
+</opml>

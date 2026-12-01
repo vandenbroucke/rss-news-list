@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Afghanistan (AFG)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Afghanistan (AFG)" title="Afghanistan (AFG)">
+            <outline type="rss" text="Ariana News - Latest" title="Ariana News - Latest" xmlUrl="https://www.ariananews.af/feed/"/>
+            <outline type="rss" text="Amu TV - Latest" title="Amu TV - Latest" xmlUrl="https://amu.tv/feed/"/>
+            <outline type="rss" text="KabulNow - Latest" title="KabulNow - Latest" xmlUrl="https://kabulnow.com/feed/"/>
+            <outline type="rss" text="Etilaatroz - Latest" title="Etilaatroz - Latest" xmlUrl="https://www.etilaatroz.com/feed/"/>
+            <outline type="rss" text="Hasht-e Subh - English" title="Hasht-e Subh - English" xmlUrl="https://8am.media/eng/feed/"/>
+            <outline type="rss" text="Rukhshana Media - Latest" title="Rukhshana Media - Latest" xmlUrl="https://rukhshana.com/en/feed/"/>
+            <outline type="rss" text="Zan Times - Latest" title="Zan Times - Latest" xmlUrl="https://zantimes.com/feed/"/>
+            <outline type="rss" text="Khaama Press - Latest" title="Khaama Press - Latest" xmlUrl="https://www.khaama.com/feed/"/>
+            <outline type="rss" text="Shamshad News - Latest" title="Shamshad News - Latest" xmlUrl="https://shamshadnews.com/feed"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Myanmar (MMR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Myanmar (MMR)" title="Myanmar (MMR)">
+            <outline type="rss" text="The Irrawaddy - English" title="The Irrawaddy - English" xmlUrl="https://www.irrawaddy.com/feed"/>
+            <outline type="rss" text="The Irrawaddy - Burmese" title="The Irrawaddy - Burmese" xmlUrl="https://burma.irrawaddy.com/feed"/>
+            <outline type="rss" text="Myanmar Now - English" title="Myanmar Now - English" xmlUrl="https://myanmar-now.org/en/feed/"/>
+            <outline type="rss" text="Myanmar Now - Burmese" title="Myanmar Now - Burmese" xmlUrl="https://myanmar-now.org/mm/feed/"/>
+            <outline type="rss" text="Democratic Voice of Burma - English" title="Democratic Voice of Burma - English" xmlUrl="https://english.dvb.no/feed/"/>
+            <outline type="rss" text="The Global New Light of Myanmar - Latest" title="The Global New Light of Myanmar - Latest" xmlUrl="https://www.gnlm.com.mm/feed/"/>
+        </outline>
+    </body>
+</opml>

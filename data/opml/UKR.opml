@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Ukraine (UKR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Ukraine (UKR)" title="Ukraine (UKR)">
+            <outline type="rss" text="Ukrainska Pravda (English) - All news" title="Ukrainska Pravda (English) - All news" xmlUrl="https://www.pravda.com.ua/eng/rss/"/>
+            <outline type="rss" text="The Kyiv Independent - News" title="The Kyiv Independent - News" xmlUrl="https://kyivindependent.com/news-archive/rss/"/>
+            <outline type="rss" text="Kyiv Post - All news" title="Kyiv Post - All news" xmlUrl="https://www.kyivpost.com/feed"/>
+            <outline type="rss" text="Euromaidan Press - All news" title="Euromaidan Press - All news" xmlUrl="https://euromaidanpress.com/feed/"/>
+            <outline type="rss" text="УНІАН (UNIAN) - Новини (All news)" title="УНІАН (UNIAN) - Новини (All news)" xmlUrl="https://www.unian.ua/rss"/>
+            <outline type="rss" text="ЛІГА.net (LIGA.net) - Новини (News)" title="ЛІГА.net (LIGA.net) - Новини (News)" xmlUrl="https://news.liga.net/ua/all/rss.xml"/>
+            <outline type="rss" text="ЛІГА.net (LIGA.net) - Бізнес (Business)" title="ЛІГА.net (LIGA.net) - Бізнес (Business)" xmlUrl="https://biz.liga.net/ua/all/rss.xml"/>
+            <outline type="rss" text="ЛІГА.net (LIGA.net) - Фінанси (Finance)" title="ЛІГА.net (LIGA.net) - Фінанси (Finance)" xmlUrl="https://finance.liga.net/ua/export/all/rss.xml"/>
+            <outline type="rss" text="Дзеркало тижня (ZN.ua) - Всі новини (All news)" title="Дзеркало тижня (ZN.ua) - Всі новини (All news)" xmlUrl="https://zn.ua/ukr/rss/full/"/>
+            <outline type="rss" text="РБК-Україна (RBC-Ukraine) - Всі новини (All news)" title="РБК-Україна (RBC-Ukraine) - Всі новини (All news)" xmlUrl="https://www.rbc.ua/static/rss/all.ukr.rss.xml"/>
+            <outline type="rss" text="Ukrinform - Latest news" title="Ukrinform - Latest news" xmlUrl="https://www.ukrinform.net/rss/block-lastnews"/>
+        </outline>
+    </body>
+</opml>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Mali (MLI)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Mali (MLI)" title="Mali (MLI)">
+            <outline type="rss" text="Bamada.net - Latest" title="Bamada.net - Latest" xmlUrl="https://bamada.net/feed"/>
+            <outline type="rss" text="Malijet - Latest" title="Malijet - Latest" xmlUrl="https://malijet.com/feed"/>
+            <outline type="rss" text="Studio Tamani - Latest" title="Studio Tamani - Latest" xmlUrl="https://www.studiotamani.org/feed/"/>
+            <outline type="rss" text="Mali Actu - Latest" title="Mali Actu - Latest" xmlUrl="https://maliactu.net/feed/"/>
+            <outline type="rss" text="Sahelien - Latest" title="Sahelien - Latest" xmlUrl="https://sahelien.com/feed/"/>
+            <outline type="rss" text="Journal du Mali - Latest" title="Journal du Mali - Latest" xmlUrl="https://www.journaldumali.com/feed/"/>
+        </outline>
+    </body>
+</opml>

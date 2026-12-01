@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Thailand (THA)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Thailand (THA)" title="Thailand (THA)">
+            <outline type="rss" text="Prachatai - Latest" title="Prachatai - Latest" xmlUrl="https://prachatai.com/rss.xml"/>
+            <outline type="rss" text="The Thaiger - Latest" title="The Thaiger - Latest" xmlUrl="https://thethaiger.com/feed"/>
+            <outline type="rss" text="Matichon - Latest" title="Matichon - Latest" xmlUrl="https://www.matichon.co.th/feed"/>
+            <outline type="rss" text="Khaosod - Latest" title="Khaosod - Latest" xmlUrl="https://www.khaosod.co.th/feed"/>
+            <outline type="rss" text="Khaosod English - Latest" title="Khaosod English - Latest" xmlUrl="https://www.khaosodenglish.com/feed/"/>
+            <outline type="rss" text="Bangkok Post - Top stories" title="Bangkok Post - Top stories" xmlUrl="https://www.bangkokpost.com/rss/data/topstories.xml"/>
+            <outline type="rss" text="The Standard - Latest" title="The Standard - Latest" xmlUrl="https://thestandard.co/feed/"/>
+            <outline type="rss" text="Prachachat Turakij - Latest" title="Prachachat Turakij - Latest" xmlUrl="https://www.prachachat.net/feed"/>
+            <outline type="rss" text="Prachatai - English" title="Prachatai - English" xmlUrl="https://prachataienglish.com/rss.xml"/>
+            <outline type="rss" text="Bangkok Post - Business" title="Bangkok Post - Business" xmlUrl="https://www.bangkokpost.com/rss/data/business.xml"/>
+            <outline type="rss" text="Bangkok Post - Thailand" title="Bangkok Post - Thailand" xmlUrl="https://www.bangkokpost.com/rss/data/thailand.xml"/>
+            <outline type="rss" text="Thai Enquirer - Latest" title="Thai Enquirer - Latest" xmlUrl="https://www.thaienquirer.com/feed/"/>
+        </outline>
+    </body>
+</opml>

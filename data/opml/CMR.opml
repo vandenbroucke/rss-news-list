@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+    <head>
+        <title>RSS-news-list: news feeds from Cameroon (CMR)</title>
+        <docs>https://opml.org/spec2.opml</docs>
+    </head>
+    <body>
+        <outline text="Cameroon (CMR)" title="Cameroon (CMR)">
+            <outline type="rss" text="Actu Cameroun - Latest" title="Actu Cameroun - Latest" xmlUrl="https://actucameroun.com/feed/"/>
+            <outline type="rss" text="Journal du Cameroun - Latest" title="Journal du Cameroun - Latest" xmlUrl="https://www.journalducameroun.com/feed/"/>
+            <outline type="rss" text="Data Cameroon - Latest" title="Data Cameroon - Latest" xmlUrl="https://datacameroon.com/feed/"/>
+            <outline type="rss" text="Cameroon News Agency - Latest" title="Cameroon News Agency - Latest" xmlUrl="https://cameroonnewsagency.com/feed/"/>
+            <outline type="rss" text="Mimi Mefo Info - Latest" title="Mimi Mefo Info - Latest" xmlUrl="https://mimimefoinfos.com/feed/"/>
+            <outline type="rss" text="Le Bled Parle - Latest" title="Le Bled Parle - Latest" xmlUrl="https://www.lebledparle.com/feed"/>
+        </outline>
+    </body>
+</opml>
