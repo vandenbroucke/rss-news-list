@@ -34,7 +34,11 @@ function generate_data_files(input_js){
     let JSON_data = JSON.stringify(input_js),
         YAML_data = json2yaml.stringify(input_js),
         CSV_data = json2csvParser.parse(input_js),
-        XML_data = json2xml.js2xml(input_js,{compact: true, ignoreComment: true, spaces: 4});    
+        // A valid XML document needs a single root element; every entry becomes a <feed> inside <feeds>.
+        XML_data = json2xml.js2xml({
+            _declaration: { _attributes: { version: "1.0", encoding: "UTF-8" } },
+            feeds: { feed: input_js }
+        },{compact: true, ignoreComment: true, spaces: 4});
 
     let filePath = output_path+output_file_name;
 
@@ -486,16 +490,15 @@ function generate_documentation(input_js){
 }
 
 /**
- * Will count the number of distinct news sources 
+ * Counts the feeds and the distinct news sources.
+ * A source is identified by its country and short name, because different outlets in different
+ * countries can share a short name (e.g. "Nation" in Kenya and in Malawi).
  * @param {Array} input_js  Array of objects containing RSS news source information.
- * @returns {Array} [0] => Count of unqiue URLS,[1] => count of unique sources by src_name_short.
+ * @returns {Array} [0] => count of feed URLs, [1] => count of distinct sources.
  */
 function get_metrics_from_list(input_js){
-    const source_names = input_js.map(s => s["src_name_short"]);
-    let unique_sources = source_names.filter(function (value, index, self) {
-        return self.indexOf(value) === index;
-      });
-    return [source_names.length,unique_sources.length]
+    let unique_sources = new Set(input_js.map(s => `${s.src_country}|${s.src_name_short.trim()}`));
+    return [input_js.length, unique_sources.size];
 }
 
 //Read in the input data and start conversion if there were no errors

@@ -1,7 +1,7 @@
 # RSS-news-list (Open Data)
 A carefully curated list of news sources that provide [RSS](https://en.wikipedia.org/wiki/RSS) news feeds.
 
-> Currently the list contains **1679** feed URLs from **1132** distinct news sources in **188** countries, and **you can help** to add even more!
+> Currently the list contains **1679** feed URLs from **1165** distinct news sources in **188** countries, and **you can help** to add even more!
 
 **Contents:** [Growth](#growth) · [Data URLs](#data-urls) · [Data properties](#data-properties) · [Contribute](#contribute) · [News list](#news-list)
 
