@@ -13430,5 +13430,13 @@
     "name": "Latest",
     "src_country": "ZWE",
     "date_added": "2026-12-01"
+  },
+  {
+    "URL": "https://turkishsourcing.com/news-feed.xml",
+    "src_name_short": "TSN",
+    "src_name_long": "Turkish Sourcing News",
+    "name": "Business & Trade News",
+    "src_country": "TUR",
+    "date_added": "2026-12-23"
   }
 ]
